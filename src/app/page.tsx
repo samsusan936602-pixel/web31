@@ -4,7 +4,6 @@ import CategoryGrid from "@/components/home/CategoryGrid";
 import FeaturedProducts from "@/components/home/FeaturedProducts";
 import GiftSection from "@/components/home/GiftSection";
 import Lifestyle from "@/components/home/Lifestyle";
-import Testimonials from "@/components/home/Testimonials";
 import CollectionProof from "@/components/home/CollectionProof";
 
 export default function Home() {
@@ -17,7 +16,6 @@ export default function Home() {
       <BrandStory />
       <GiftSection />
       <Lifestyle />
-      <Testimonials />
     </>
   );
 }

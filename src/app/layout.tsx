@@ -8,8 +8,8 @@ import CartDrawer from "@/components/cart/CartDrawer";
 
 export const metadata: Metadata = {
   title: {
-    default: "The Royal Board — Timeless Games. Crafted For Generations.",
-    template: "%s | The Royal Board",
+    default: "ZORVAN TRADING — Timeless Games. Crafted For Generations.",
+    template: "%s | ZORVAN TRADING",
   },
   description:
     "Premium chess sets, accessories, and collectible strategy games for modern collectors. Handcrafted wooden chess boards, luxury storage, and display pieces.",
@@ -23,19 +23,19 @@ export const metadata: Metadata = {
     "chess gift",
     "collector chess",
   ],
-  metadataBase: new URL("https://theroyalboard.com"),
+  metadataBase: new URL("https://zorvantrading.com"),
   openGraph: {
     type: "website",
     locale: "en_US",
-    url: "https://theroyalboard.com",
-    siteName: "The Royal Board",
-    title: "The Royal Board — Timeless Games. Crafted For Generations.",
+    url: "https://zorvantrading.com",
+    siteName: "ZORVAN TRADING",
+    title: "ZORVAN TRADING — Timeless Games. Crafted For Generations.",
     description:
       "Premium chess sets, accessories, and collectible strategy games for modern collectors.",
   },
   twitter: {
     card: "summary_large_image",
-    title: "The Royal Board",
+    title: "ZORVAN TRADING",
     description:
       "Premium chess sets, accessories, and collectible strategy games for modern collectors.",
   },

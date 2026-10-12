@@ -1,0 +1,10 @@
+[    1987ms] [INFO] %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold @ http://localhost:3100/_next/static/chunks/node_modules_next_dist_1ybzpk2._.js:2489
+[    2179ms] [LOG] [HMR] connected @ http://localhost:3100/_next/static/chunks/node_modules_next_dist_1ybzpk2._.js:2489
+[    2522ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:3100/_next/static/chunks/node_modules_next_dist_1ybzpk2._.js:2489
+[    2597ms] [LOG] [Fast Refresh] done in 183ms @ http://localhost:3100/_next/static/chunks/node_modules_next_dist_1ybzpk2._.js:2489
+[    3067ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:3100/_next/static/chunks/node_modules_next_dist_1ybzpk2._.js:2489
+[    4912ms] [LOG] [Fast Refresh] done in 1954ms @ http://localhost:3100/_next/static/chunks/node_modules_next_dist_1ybzpk2._.js:2489
+[    5141ms] [ERROR] Failed to load resource: the server responded with a status of 404 (Not Found) @ http://localhost:3100/images/products/RB-CS-S001-1.jpg:0
+[    5144ms] [ERROR] Failed to load resource: the server responded with a status of 404 (Not Found) @ http://localhost:3100/images/products/RB-CS-S002-1.jpg:0
+[    5172ms] [ERROR] Failed to load resource: the server responded with a status of 404 (Not Found) @ http://localhost:3100/images/products/RB-CS-S008-1.jpg:0
+[    5413ms] [ERROR] Failed to load resource: the server responded with a status of 404 (Not Found) @ http://localhost:3100/images/products/RB-CS-S009-1.jpg:0

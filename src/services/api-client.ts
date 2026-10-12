@@ -5,7 +5,7 @@ export async function apiClient<T>(
   options: RequestInit = {}
 ): Promise<T> {
   if (!API_BASE_URL) {
-    throw new Error("API URL not configured. Running in static/mock mode.");
+    throw new Error("This service is not available yet. Please contact support@zorvantrading.com.");
   }
 
   const response = await fetch(`${API_BASE_URL}${endpoint}`, {

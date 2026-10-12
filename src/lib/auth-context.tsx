@@ -22,18 +22,18 @@ export function AuthProvider({ children }: { children: React.ReactNode }) {
 
   useEffect(() => {
     try {
-      const stored = localStorage.getItem(AUTH_STORAGE_KEY);
-      if (stored) {
-        setUser(JSON.parse(stored));
-      }
+      localStorage.removeItem(AUTH_STORAGE_KEY);
     } catch {}
-    setIsLoading(false);
+    let active = true;
+    authService.getProfile().then((profile) => {
+      if (active) { setUser(profile); setIsLoading(false); }
+    });
+    return () => { active = false; };
   }, []);
 
   const login = async (email: string, password: string) => {
     const user = await authService.login(email, password);
     setUser(user);
-    localStorage.setItem(AUTH_STORAGE_KEY, JSON.stringify(user));
   };
 
   const register = async (data: {
@@ -44,7 +44,6 @@ export function AuthProvider({ children }: { children: React.ReactNode }) {
   }) => {
     const user = await authService.register(data);
     setUser(user);
-    localStorage.setItem(AUTH_STORAGE_KEY, JSON.stringify(user));
   };
 
   const logout = () => {

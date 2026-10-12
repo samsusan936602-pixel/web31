@@ -7,7 +7,6 @@ import type { Product } from "@/types";
 import { productService } from "@/services/product.service";
 import ProductCard from "@/components/product/ProductCard";
 import Breadcrumb from "@/components/product/Breadcrumb";
-import { hasProductMedia } from "@/lib/product-media";
 
 const SUGGESTED_SEARCHES = [
   "Walnut Chess Set",
@@ -29,7 +28,7 @@ export default function SearchPage() {
 
   useEffect(() => {
     productService.getProducts().then((p) => {
-      setAllProducts(p.filter(hasProductMedia));
+      setAllProducts(p);
       setLoading(false);
     });
   }, []);

@@ -1,0 +1,29 @@
+{
+  "cy1.node.check-host.net": [
+    [
+      1,
+      0.624822854995728,
+      "Moved Permanently",
+      "301",
+      "47.253.4.131"
+    ]
+  ],
+  "id1.node.check-host.net": [
+    [
+      1,
+      0.511966943740845,
+      "Moved Permanently",
+      "301",
+      "47.253.4.131"
+    ]
+  ],
+  "nl1.node.check-host.net": [
+    [
+      1,
+      0.182009935379028,
+      "Moved Permanently",
+      "301",
+      "47.253.4.131"
+    ]
+  ]
+}

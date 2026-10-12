@@ -1,0 +1,631 @@
+- generic [active] [ref=e1]:
+  - generic [ref=e2]: Free Shipping on Orders Over $150 — Handcrafted For Generations
+  - banner [ref=e3]:
+    - generic [ref=e5]:
+      - link "The Royal Board" [ref=e6] [cursor=pointer]:
+        - /url: /
+        - generic [ref=e7]: The Royal
+        - generic [ref=e8]: Board
+      - navigation [ref=e9]:
+        - link "Chess Sets" [ref=e10] [cursor=pointer]:
+          - /url: /shop/chess-sets/
+        - link "Premium Games" [ref=e11] [cursor=pointer]:
+          - /url: /shop/strategy-games/
+        - link "Accessories" [ref=e12] [cursor=pointer]:
+          - /url: /shop/accessories/
+        - link "Display" [ref=e13] [cursor=pointer]:
+          - /url: /shop/display/
+        - link "Game Room" [ref=e14] [cursor=pointer]:
+          - /url: /shop/game-room/
+        - link "Gifts" [ref=e15] [cursor=pointer]:
+          - /url: /shop/gifts/
+        - link "Learn" [ref=e16] [cursor=pointer]:
+          - /url: /learn/
+        - link "About" [ref=e17] [cursor=pointer]:
+          - /url: /about/
+      - generic [ref=e18]:
+        - link "Search" [ref=e19] [cursor=pointer]:
+          - /url: /search/
+        - link "Account" [ref=e23] [cursor=pointer]:
+          - /url: /auth/login/
+        - button "Cart" [ref=e27]
+  - main [ref=e31]:
+    - generic [ref=e32]:
+      - navigation [ref=e33]:
+        - link "Home" [ref=e35] [cursor=pointer]:
+          - /url: /
+        - link "Shop" [ref=e39] [cursor=pointer]:
+          - /url: /shop/chess-sets/
+        - generic [ref=e42]: Chess Sets
+      - generic [ref=e44]:
+        - heading "Premium Chess Sets" [level=1] [ref=e45]
+        - paragraph [ref=e46]: Handcrafted wooden chess sets, luxury marble boards, and artisan pieces for the discerning collector.
+      - generic [ref=e48]:
+        - complementary [ref=e49]:
+          - generic [ref=e51]:
+            - generic [ref=e52]:
+              - generic [ref=e53]: Sort by
+              - combobox "Sort by" [ref=e54]:
+                - 'option "Price: Low to High" [selected]'
+                - 'option "Price: High to Low"'
+                - option "Top Rated"
+            - generic [ref=e55]:
+              - heading "Price range" [level=3] [ref=e56]
+              - generic [ref=e57]:
+                - generic [ref=e58]:
+                  - generic [ref=e59]: $0.00
+                  - generic [ref=e60]: —
+                  - generic [ref=e61]: $4,900.00
+                - slider "Maximum price" [ref=e62]: "4900"
+            - generic [ref=e63]:
+              - heading "Refine" [level=3] [ref=e64]
+              - generic [ref=e65]:
+                - button "chess-sets" [ref=e66]
+                - button "collector" [ref=e67]
+                - button "gift" [ref=e68]
+                - button "wooden" [ref=e69]
+                - button "chess boards" [ref=e70]
+                - button "default category migrated" [ref=e71]
+                - button "luxury chess boards in bud rosewood" [ref=e72]
+                - button "luxury" [ref=e73]
+                - button "bud rosewood" [ref=e74]
+                - button "luxury chess boards in ebony wood" [ref=e75]
+            - paragraph [ref=e76]: 37 curated products
+        - generic [ref=e78]:
+          - generic [ref=e79]:
+            - link [ref=e80] [cursor=pointer]:
+              - /url: /product/deal-item-20-tournament-no-6-chess-set-with-double-queens/
+              - 'img "DEAL ITEM: 20\" Tournament No 6 Chess Set with Double Queens" [ref=e81]'
+            - generic [ref=e82]:
+              - generic [ref=e83]: (5)
+              - link [ref=e96] [cursor=pointer]:
+                - /url: /product/deal-item-20-tournament-no-6-chess-set-with-double-queens/
+                - 'heading "DEAL ITEM: 20\" Tournament No 6 Chess Set with Double Queens" [level=3] [ref=e97]'
+              - generic [ref=e98]:
+                - generic [ref=e99]: $89.00
+                - button "Add to cart" [ref=e100]
+          - generic [ref=e104]:
+            - link "White and Black Romans vs. Egyptian Pieces Sale Featured" [ref=e105] [cursor=pointer]:
+              - /url: /product/white-and-black-romans-vs-egyptian-pieces/
+              - img "White and Black Romans vs. Egyptian Pieces" [ref=e106]
+              - generic [ref=e107]: Sale
+              - generic [ref=e108]: Featured
+            - generic [ref=e109]:
+              - generic [ref=e110]: (47)
+              - link [ref=e123] [cursor=pointer]:
+                - /url: /product/white-and-black-romans-vs-egyptian-pieces/
+                - heading "White and Black Romans vs. Egyptian Pieces" [level=3] [ref=e124]
+              - generic [ref=e125]:
+                - generic [ref=e126]: $159.00$183.00
+                - button "Add to cart" [ref=e127]
+          - generic [ref=e131]:
+            - link "Brown Leatherette Chess Coffer Hi-Gloss Crocodile Finish 3.6\"-4.1\"- King Sale Featured" [ref=e132] [cursor=pointer]:
+              - /url: /product/brown-leatherette-chess-coffer-hi-gloss-crocodile-finish-36-41-king/
+              - img "Brown Leatherette Chess Coffer Hi-Gloss Crocodile Finish 3.6\"-4.1\"- King" [ref=e133]
+              - generic [ref=e134]: Sale
+              - generic [ref=e135]: Featured
+            - generic [ref=e136]:
+              - generic [ref=e137]: (48)
+              - link [ref=e150] [cursor=pointer]:
+                - /url: /product/brown-leatherette-chess-coffer-hi-gloss-crocodile-finish-36-41-king/
+                - heading "Brown Leatherette Chess Coffer Hi-Gloss Crocodile Finish 3.6\"-4.1\"- King" [level=3] [ref=e151]
+              - generic [ref=e152]:
+                - generic [ref=e153]: $224.99$270.00
+                - button "Add to cart" [ref=e154]
+          - generic [ref=e158]:
+            - link "Winchester Series Luxury 4\" Staunton Chess set in Golden Rosewood Sale" [ref=e159] [cursor=pointer]:
+              - /url: /product/winchester-series-luxury-4-staunton-chess-set-in-golden-rosewood/
+              - img "Winchester Series Luxury 4\" Staunton Chess set in Golden Rosewood" [ref=e160]
+              - generic [ref=e161]: Sale
+            - generic [ref=e162]:
+              - generic [ref=e163]: (62)
+              - link [ref=e176] [cursor=pointer]:
+                - /url: /product/winchester-series-luxury-4-staunton-chess-set-in-golden-rosewood/
+                - heading "Winchester Series Luxury 4\" Staunton Chess set in Golden Rosewood" [level=3] [ref=e177]
+              - generic [ref=e178]:
+                - generic [ref=e179]: $260.00$312.00
+                - button "Add to cart" [ref=e180]
+          - generic [ref=e184]:
+            - link "Wooden Ebony & Maple Chess Board 21\" (55mm Squares) Sale" [ref=e185] [cursor=pointer]:
+              - /url: /product/wooden-ebony-maple-chess-board-21-55mm-squares/
+              - img "Wooden Ebony & Maple Chess Board 21\" (55mm Squares)" [ref=e186]
+              - generic [ref=e187]: Sale
+            - generic [ref=e188]:
+              - generic [ref=e189]: (48)
+              - link [ref=e202] [cursor=pointer]:
+                - /url: /product/wooden-ebony-maple-chess-board-21-55mm-squares/
+                - heading "Wooden Ebony & Maple Chess Board 21\" (55mm Squares)" [level=3] [ref=e203]
+              - generic [ref=e204]:
+                - generic [ref=e205]: $262.49$315.00
+                - button "Add to cart" [ref=e206]
+          - generic [ref=e210]:
+            - link "Luxury Chess Board 2.25\" Square made in Burl Greenwood and Burl Maple Wood Look Sale" [ref=e211] [cursor=pointer]:
+              - /url: /product/luxury-chess-board-225-square-made-in-burl-greenwood-and-burl-maple-wood-look/
+              - img "Luxury Chess Board 2.25\" Square made in Burl Greenwood and Burl Maple Wood Look" [ref=e212]
+              - generic [ref=e213]: Sale
+            - generic [ref=e214]:
+              - generic [ref=e215]: (36)
+              - link [ref=e228] [cursor=pointer]:
+                - /url: /product/luxury-chess-board-225-square-made-in-burl-greenwood-and-burl-maple-wood-look/
+                - heading "Luxury Chess Board 2.25\" Square made in Burl Greenwood and Burl Maple Wood Look" [level=3] [ref=e229]
+              - generic [ref=e230]:
+                - generic [ref=e231]: $280.00$336.00
+                - button "Add to cart" [ref=e232]
+          - generic [ref=e236]:
+            - link "Chess Board square size 2.25\" X 2.25\" in Burl Padouk and Burl Maple Wood Look for 4\" to 4.125\" Chess Set Sale" [ref=e237] [cursor=pointer]:
+              - /url: /product/chess-board-square-size-225-x-225-in-burl-padouk-and-burl-maple-wood-look-for-4-/
+              - img "Chess Board square size 2.25\" X 2.25\" in Burl Padouk and Burl Maple Wood Look for 4\" to 4.125\" Chess Set" [ref=e238]
+              - generic [ref=e239]: Sale
+            - generic [ref=e240]:
+              - generic [ref=e241]: (47)
+              - link [ref=e254] [cursor=pointer]:
+                - /url: /product/chess-board-square-size-225-x-225-in-burl-padouk-and-burl-maple-wood-look-for-4-/
+                - heading "Chess Board square size 2.25\" X 2.25\" in Burl Padouk and Burl Maple Wood Look for 4\" to 4.125\" Chess Set" [level=3] [ref=e255]
+              - generic [ref=e256]:
+                - generic [ref=e257]: $280.00$336.00
+                - button "Add to cart" [ref=e258]
+          - generic [ref=e262]:
+            - link "Chess Board square size 2.5\" X 2.5\" in Burl Padouk and Burl Maple Wood Look for 4.25\" to 4.5\" Chess Set Sale" [ref=e263] [cursor=pointer]:
+              - /url: /product/chess-board-square-size-25-x-25-in-burl-padouk-and-burl-maple-wood-look-for-425-/
+              - img "Chess Board square size 2.5\" X 2.5\" in Burl Padouk and Burl Maple Wood Look for 4.25\" to 4.5\" Chess Set" [ref=e264]
+              - generic [ref=e265]: Sale
+            - generic [ref=e266]:
+              - generic [ref=e267]: (17)
+              - link [ref=e280] [cursor=pointer]:
+                - /url: /product/chess-board-square-size-25-x-25-in-burl-padouk-and-burl-maple-wood-look-for-425-/
+                - heading "Chess Board square size 2.5\" X 2.5\" in Burl Padouk and Burl Maple Wood Look for 4.25\" to 4.5\" Chess Set" [level=3] [ref=e281]
+              - generic [ref=e282]:
+                - generic [ref=e283]: $290.00$348.00
+                - button "Add to cart" [ref=e284]
+          - generic [ref=e288]:
+            - link "Luxury Chess Board Bud Rosewood (Padauk) & Maple - 21\" 55 mm square Sale" [ref=e289] [cursor=pointer]:
+              - /url: /product/luxury-chess-board-bud-rosewood-padauk-maple-21-55-mm-square/
+              - img "Luxury Chess Board Bud Rosewood (Padauk) & Maple - 21\" 55 mm square" [ref=e290]
+              - generic [ref=e291]: Sale
+            - generic [ref=e292]:
+              - generic [ref=e293]: (10)
+              - link [ref=e306] [cursor=pointer]:
+                - /url: /product/luxury-chess-board-bud-rosewood-padauk-maple-21-55-mm-square/
+                - heading "Luxury Chess Board Bud Rosewood (Padauk) & Maple - 21\" 55 mm square" [level=3] [ref=e307]
+              - generic [ref=e308]:
+                - generic [ref=e309]: $314.99$378.00
+                - button "Add to cart" [ref=e310]
+          - generic [ref=e314]:
+            - link "The Barcelona Grandmaster Chess Set Sale" [ref=e315] [cursor=pointer]:
+              - /url: /product/the-barcelona-grandmaster-chess-set/
+              - img "The Barcelona Grandmaster Chess Set" [ref=e316]
+              - generic [ref=e317]: Sale
+            - generic [ref=e318]:
+              - generic [ref=e319]: (39)
+              - link [ref=e332] [cursor=pointer]:
+                - /url: /product/the-barcelona-grandmaster-chess-set/
+                - heading "The Barcelona Grandmaster Chess Set" [level=3] [ref=e333]
+              - generic [ref=e334]:
+                - generic [ref=e335]: $369.00$443.00
+                - button "Add to cart" [ref=e336]
+          - generic [ref=e340]:
+            - link "Old Vienna Style Coffee House 1900 Reproduction 4.5\" Distressed /Mahogany Stained Chess set Sale" [ref=e341] [cursor=pointer]:
+              - /url: /product/old-vienna-style-coffee-house-1900-reproduction-45-distressed-mahogany-stained-c/
+              - img "Old Vienna Style Coffee House 1900 Reproduction 4.5\" Distressed /Mahogany Stained Chess set" [ref=e342]
+              - generic [ref=e343]: Sale
+            - generic [ref=e344]:
+              - generic [ref=e345]: (16)
+              - link [ref=e358] [cursor=pointer]:
+                - /url: /product/old-vienna-style-coffee-house-1900-reproduction-45-distressed-mahogany-stained-c/
+                - heading "Old Vienna Style Coffee House 1900 Reproduction 4.5\" Distressed /Mahogany Stained Chess set" [level=3] [ref=e359]
+              - generic [ref=e360]:
+                - generic [ref=e361]: $412.00$494.00
+                - button "Add to cart" [ref=e362]
+          - generic [ref=e366]:
+            - link "Early Old Vienna Style Coffee House 1900 Reproduction 4.5\" Distressed /Mahogany Stained Chess set Sale" [ref=e367] [cursor=pointer]:
+              - /url: /product/early-old-vienna-style-coffee-house-1900-reproduction-45-distressed-mahogany-sta/
+              - img "Early Old Vienna Style Coffee House 1900 Reproduction 4.5\" Distressed /Mahogany Stained Chess set" [ref=e368]
+              - generic [ref=e369]: Sale
+            - generic [ref=e370]:
+              - generic [ref=e371]: (27)
+              - link [ref=e384] [cursor=pointer]:
+                - /url: /product/early-old-vienna-style-coffee-house-1900-reproduction-45-distressed-mahogany-sta/
+                - heading "Early Old Vienna Style Coffee House 1900 Reproduction 4.5\" Distressed /Mahogany Stained Chess set" [level=3] [ref=e385]
+              - generic [ref=e386]:
+                - generic [ref=e387]: $420.00$504.00
+                - button "Add to cart" [ref=e388]
+          - generic [ref=e392]:
+            - link "Nathaniel 1849 Antique Reproduction Vintage 4.4\" Distressed/Mahogany Wood Chess Pieces Sale" [ref=e393] [cursor=pointer]:
+              - /url: /product/nathaniel-1849-antique-reproduction-vintage-44-distressedmahogany-wood-chess-pie/
+              - img "Nathaniel 1849 Antique Reproduction Vintage 4.4\" Distressed/Mahogany Wood Chess Pieces" [ref=e394]
+              - generic [ref=e395]: Sale
+            - generic [ref=e396]:
+              - generic [ref=e397]: (11)
+              - link [ref=e410] [cursor=pointer]:
+                - /url: /product/nathaniel-1849-antique-reproduction-vintage-44-distressedmahogany-wood-chess-pie/
+                - heading "Nathaniel 1849 Antique Reproduction Vintage 4.4\" Distressed/Mahogany Wood Chess Pieces" [level=3] [ref=e411]
+              - generic [ref=e412]:
+                - generic [ref=e413]: $492.00$590.00
+                - button "Add to cart" [ref=e414]
+          - generic [ref=e418]:
+            - link "Chess Set Stainless Steel CHICAGO Edition with Chicago Wood Map Board Sale" [ref=e419] [cursor=pointer]:
+              - /url: /product/chess-set-stainless-steel-chicago-edition-with-chicago-wood-map-board/
+              - img "Chess Set Stainless Steel CHICAGO Edition with Chicago Wood Map Board" [ref=e420]
+              - generic [ref=e421]: Sale
+            - generic [ref=e422]:
+              - generic [ref=e423]: (8)
+              - link [ref=e436] [cursor=pointer]:
+                - /url: /product/chess-set-stainless-steel-chicago-edition-with-chicago-wood-map-board/
+                - heading "Chess Set Stainless Steel CHICAGO Edition with Chicago Wood Map Board" [level=3] [ref=e437]
+              - generic [ref=e438]:
+                - generic [ref=e439]: $775.00$930.00
+                - button "Add to cart" [ref=e440]
+          - generic [ref=e444]:
+            - 'link "The Natural - Sydney Gruber Painted 20\" Large Kings Chess Set #15 Sale Featured" [ref=e445] [cursor=pointer]':
+              - /url: /product/the-natural-sydney-gruber-painted-20-large-kings-chess-set-15/
+              - 'img "The Natural - Sydney Gruber Painted 20\" Large Kings Chess Set #15" [ref=e446]'
+              - generic [ref=e447]: Sale
+              - generic [ref=e448]: Featured
+            - generic [ref=e449]:
+              - generic [ref=e450]: (60)
+              - link [ref=e463] [cursor=pointer]:
+                - /url: /product/the-natural-sydney-gruber-painted-20-large-kings-chess-set-15/
+                - 'heading "The Natural - Sydney Gruber Painted 20\" Large Kings Chess Set #15" [level=3] [ref=e464]'
+              - generic [ref=e465]:
+                - generic [ref=e466]: $970.00$1,164.00
+                - button "Add to cart" [ref=e467]
+          - generic [ref=e471]:
+            - link "Reproduction Vintage 1930 German Knubbel 3.5\" Chess Set in Antique and Red Stained Box wood Sale" [ref=e472] [cursor=pointer]:
+              - /url: /product/reproduction-vintage-1930-german-knubbel-3-5-chess-set-in-antique-and-red-stained-box-wood/
+              - img "Reproduction Vintage 1930 German Knubbel 3.5\" Chess Set in Antique and Red Stained Box wood" [ref=e473]
+              - generic [ref=e474]: Sale
+            - generic [ref=e475]:
+              - link [ref=e477] [cursor=pointer]:
+                - /url: /product/reproduction-vintage-1930-german-knubbel-3-5-chess-set-in-antique-and-red-stained-box-wood/
+                - heading "Reproduction Vintage 1930 German Knubbel 3.5\" Chess Set in Antique and Red Stained Box wood" [level=3] [ref=e478]
+              - generic [ref=e479]:
+                - generic [ref=e480]: $1,033.00$1,468.00
+                - button "Add to cart" [ref=e481]
+          - generic [ref=e485]:
+            - link "Walter Grimshaw 1854 Reproduced Staunton 3.25\" Distressed/Mahogany Stained Boxwood Chessmen Sale" [ref=e486] [cursor=pointer]:
+              - /url: /product/walter-grimshaw-1854-reproduced-staunton-3-5-distressed-mahogany-stained-boxwood-chessmen/
+              - img "Walter Grimshaw 1854 Reproduced Staunton 3.25\" Distressed/Mahogany Stained Boxwood Chessmen" [ref=e487]
+              - generic [ref=e488]: Sale
+            - generic [ref=e489]:
+              - link [ref=e491] [cursor=pointer]:
+                - /url: /product/walter-grimshaw-1854-reproduced-staunton-3-5-distressed-mahogany-stained-boxwood-chessmen/
+                - heading "Walter Grimshaw 1854 Reproduced Staunton 3.25\" Distressed/Mahogany Stained Boxwood Chessmen" [level=3] [ref=e492]
+              - generic [ref=e493]:
+                - generic [ref=e494]: $1,371.00$1,960.00
+                - button "Add to cart" [ref=e495]
+          - generic [ref=e499]:
+            - link "Fischer-Spassky / 1972 World Championship 3.75\" Distressed Boxwood/Mahogany Stained Chessmen Sale" [ref=e500] [cursor=pointer]:
+              - /url: /product/fischer-spassky-1972-world-championship-3-75-distressed-boxwood-mahogany-stained-chessmen/
+              - img "Fischer-Spassky / 1972 World Championship 3.75\" Distressed Boxwood/Mahogany Stained Chessmen" [ref=e501]
+              - generic [ref=e502]: Sale
+            - generic [ref=e503]:
+              - link [ref=e505] [cursor=pointer]:
+                - /url: /product/fischer-spassky-1972-world-championship-3-75-distressed-boxwood-mahogany-stained-chessmen/
+                - heading "Fischer-Spassky / 1972 World Championship 3.75\" Distressed Boxwood/Mahogany Stained Chessmen" [level=3] [ref=e506]
+              - generic [ref=e507]:
+                - generic [ref=e508]: $1,398.00$1,991.00
+                - button "Add to cart" [ref=e509]
+          - generic [ref=e513]:
+            - link "Vintage Continental Club Reproduction 3.25\" Ebony & Original Aged Look Boxwood Chess Set Sale" [ref=e514] [cursor=pointer]:
+              - /url: /product/vintage-continental-club-reproduction-3-25-ebony-original-aged-look-boxwood-chess-set/
+              - img "Vintage Continental Club Reproduction 3.25\" Ebony & Original Aged Look Boxwood Chess Set" [ref=e515]
+              - generic [ref=e516]: Sale
+            - generic [ref=e517]:
+              - link [ref=e519] [cursor=pointer]:
+                - /url: /product/vintage-continental-club-reproduction-3-25-ebony-original-aged-look-boxwood-chess-set/
+                - heading "Vintage Continental Club Reproduction 3.25\" Ebony & Original Aged Look Boxwood Chess Set" [level=3] [ref=e520]
+              - generic [ref=e521]:
+                - generic [ref=e522]: $1,412.00$2,032.00
+                - button "Add to cart" [ref=e523]
+          - generic [ref=e527]:
+            - link "Queens Gambit Fierce Series Chess Set 4\" Staunton Chess Set - Ebony & Boxwood Sale" [ref=e528] [cursor=pointer]:
+              - /url: /product/fierce-series-chess-set-4-king-height-ebony-boxwood/
+              - img "Queens Gambit Fierce Series Chess Set 4\" Staunton Chess Set - Ebony & Boxwood" [ref=e529]
+              - generic [ref=e530]: Sale
+            - generic [ref=e531]:
+              - link [ref=e533] [cursor=pointer]:
+                - /url: /product/fierce-series-chess-set-4-king-height-ebony-boxwood/
+                - heading "Queens Gambit Fierce Series Chess Set 4\" Staunton Chess Set - Ebony & Boxwood" [level=3] [ref=e534]
+              - generic [ref=e535]:
+                - generic [ref=e536]: $1,480.00$2,113.00
+                - button "Add to cart" [ref=e537]
+          - generic [ref=e541]:
+            - link "Leningrad Series 4\" Luxury Staunton Chess Set in Lacquered Black Burnt Boxwood Sale" [ref=e542] [cursor=pointer]:
+              - /url: /product/leningrad-series-4-luxury-staunton-chess-set-in-lacquered-black-burnt-boxwood/
+              - img "Leningrad Series 4\" Luxury Staunton Chess Set in Lacquered Black Burnt Boxwood" [ref=e543]
+              - generic [ref=e544]: Sale
+            - generic [ref=e545]:
+              - link [ref=e547] [cursor=pointer]:
+                - /url: /product/leningrad-series-4-luxury-staunton-chess-set-in-lacquered-black-burnt-boxwood/
+                - heading "Leningrad Series 4\" Luxury Staunton Chess Set in Lacquered Black Burnt Boxwood" [level=3] [ref=e548]
+              - generic [ref=e549]:
+                - generic [ref=e550]: $1,500.00$2,146.00
+                - button "Add to cart" [ref=e551]
+          - generic [ref=e555]:
+            - link "Dubrovnik 1950 Vintage Reproduction 3.75\" Chess set in Natural Boxwood & Golden Rosewood Sale" [ref=e556] [cursor=pointer]:
+              - /url: /product/dubrovnik-1950-vintage-reproduction-3-75-chess-set-in-natural-boxwood-golden-rosewood/
+              - img "Dubrovnik 1950 Vintage Reproduction 3.75\" Chess set in Natural Boxwood & Golden Rosewood" [ref=e557]
+              - generic [ref=e558]: Sale
+            - generic [ref=e559]:
+              - link [ref=e561] [cursor=pointer]:
+                - /url: /product/dubrovnik-1950-vintage-reproduction-3-75-chess-set-in-natural-boxwood-golden-rosewood/
+                - heading "Dubrovnik 1950 Vintage Reproduction 3.75\" Chess set in Natural Boxwood & Golden Rosewood" [level=3] [ref=e562]
+              - generic [ref=e563]:
+                - generic [ref=e564]: $1,612.00$2,304.00
+                - button "Add to cart" [ref=e565]
+          - generic [ref=e569]:
+            - link "William Leuchars Series 1849 Historical Reproduction 3.5\" Chess set - Natural Boxwood/Ebony Sale" [ref=e570] [cursor=pointer]:
+              - /url: /product/william-leuchars-series-1849-historical-reproduction-3-5-chess-set-natural-boxwood-ebony/
+              - img "William Leuchars Series 1849 Historical Reproduction 3.5\" Chess set - Natural Boxwood/Ebony" [ref=e571]
+              - generic [ref=e572]: Sale
+            - generic [ref=e573]:
+              - link [ref=e575] [cursor=pointer]:
+                - /url: /product/william-leuchars-series-1849-historical-reproduction-3-5-chess-set-natural-boxwood-ebony/
+                - heading "William Leuchars Series 1849 Historical Reproduction 3.5\" Chess set - Natural Boxwood/Ebony" [level=3] [ref=e576]
+              - generic [ref=e577]:
+                - generic [ref=e578]: $1,783.00$2,547.00
+                - button "Add to cart" [ref=e579]
+          - generic [ref=e583]:
+            - link "The Fischer Dubrovnik 1970 Upgraded Version Chess set in Padouk & Natural Boxwood Sale" [ref=e584] [cursor=pointer]:
+              - /url: /product/the-fischer-dubrovnik-1970-upgraded-version-chess-set-in-padouk-natural-boxwood/
+              - img "The Fischer Dubrovnik 1970 Upgraded Version Chess set in Padouk & Natural Boxwood" [ref=e585]
+              - generic [ref=e586]: Sale
+            - generic [ref=e587]:
+              - link [ref=e589] [cursor=pointer]:
+                - /url: /product/the-fischer-dubrovnik-1970-upgraded-version-chess-set-in-padouk-natural-boxwood/
+                - heading "The Fischer Dubrovnik 1970 Upgraded Version Chess set in Padouk & Natural Boxwood" [level=3] [ref=e590]
+              - generic [ref=e591]:
+                - generic [ref=e592]: $1,817.00$2,591.00
+                - button "Add to cart" [ref=e593]
+          - generic [ref=e597]:
+            - link "Soviet USSR 1970 Reproduced 4\" Chess set in Ebony and Antiqued Boxwood Sale" [ref=e598] [cursor=pointer]:
+              - /url: /product/soviet-ussr-1970-reproduced-4-chess-set-in-ebony-and-antiqued-boxwood/
+              - img "Soviet USSR 1970 Reproduced 4\" Chess set in Ebony and Antiqued Boxwood" [ref=e599]
+              - generic [ref=e600]: Sale
+            - generic [ref=e601]:
+              - link [ref=e603] [cursor=pointer]:
+                - /url: /product/soviet-ussr-1970-reproduced-4-chess-set-in-ebony-and-antiqued-boxwood/
+                - heading "Soviet USSR 1970 Reproduced 4\" Chess set in Ebony and Antiqued Boxwood" [level=3] [ref=e604]
+              - generic [ref=e605]:
+                - generic [ref=e606]: $1,817.00$2,591.00
+                - button "Add to cart" [ref=e607]
+          - generic [ref=e611]:
+            - link "The Austrian Coffehouse Series Luxury 4\" Chessmen in Natural Boxwood & Ebony Sale" [ref=e612] [cursor=pointer]:
+              - /url: /product/the-austrian-coffehouse-series-luxury-4-chessmen-in-natural-boxwood-ebony/
+              - img "The Austrian Coffehouse Series Luxury 4\" Chessmen in Natural Boxwood & Ebony" [ref=e613]
+              - generic [ref=e614]: Sale
+            - generic [ref=e615]:
+              - link [ref=e617] [cursor=pointer]:
+                - /url: /product/the-austrian-coffehouse-series-luxury-4-chessmen-in-natural-boxwood-ebony/
+                - heading "The Austrian Coffehouse Series Luxury 4\" Chessmen in Natural Boxwood & Ebony" [level=3] [ref=e618]
+              - generic [ref=e619]:
+                - generic [ref=e620]: $2,059.00$2,944.00
+                - button "Add to cart" [ref=e621]
+          - generic [ref=e625]:
+            - link "THE 1951-1954 \"ČESKÁ KLUBOVKA\" FIDE TOURNAMENT CZECH REPRODUCED CHESSMEN IN DISTRESSED/MAHOGANY STAINED BOXWOOD - 4.0\" KING Sale" [ref=e626] [cursor=pointer]:
+              - /url: /product/the-1951-1954-ceska-klubovka-fide-tournament-czech-reproduced-chessmen-in-distressed-mahogany-stained-boxwood-4-0-king/
+              - img "THE 1951-1954 \"ČESKÁ KLUBOVKA\" FIDE TOURNAMENT CZECH REPRODUCED CHESSMEN IN DISTRESSED/MAHOGANY STAINED BOXWOOD - 4.0\" KING" [ref=e627]
+              - generic [ref=e628]: Sale
+            - generic [ref=e629]:
+              - link [ref=e631] [cursor=pointer]:
+                - /url: /product/the-1951-1954-ceska-klubovka-fide-tournament-czech-reproduced-chessmen-in-distressed-mahogany-stained-boxwood-4-0-king/
+                - heading "THE 1951-1954 \"ČESKÁ KLUBOVKA\" FIDE TOURNAMENT CZECH REPRODUCED CHESSMEN IN DISTRESSED/MAHOGANY STAINED BOXWOOD - 4.0\" KING" [level=3] [ref=e632]
+              - generic [ref=e633]:
+                - generic [ref=e634]: $2,121.00$3,030.00
+                - button "Add to cart" [ref=e635]
+          - generic [ref=e639]:
+            - link "Early Old Vienna Style Coffee House 1900 Reproduction 4.5\" Antiqued Boxwood/Ebony Wood Chess set Sale" [ref=e640] [cursor=pointer]:
+              - /url: /product/early-old-vienna-style-coffee-house-1900-reproduction-4-5-antiqued-boxwood-ebony-wood-chess-set/
+              - img "Early Old Vienna Style Coffee House 1900 Reproduction 4.5\" Antiqued Boxwood/Ebony Wood Chess set" [ref=e641]
+              - generic [ref=e642]: Sale
+            - generic [ref=e643]:
+              - link [ref=e645] [cursor=pointer]:
+                - /url: /product/early-old-vienna-style-coffee-house-1900-reproduction-4-5-antiqued-boxwood-ebony-wood-chess-set/
+                - heading "Early Old Vienna Style Coffee House 1900 Reproduction 4.5\" Antiqued Boxwood/Ebony Wood Chess set" [level=3] [ref=e646]
+              - generic [ref=e647]:
+                - generic [ref=e648]: $2,183.00$3,116.00
+                - button "Add to cart" [ref=e649]
+          - generic [ref=e653]:
+            - link "B & Company Reproduced Staunton 4.4\" Chess Set in Distressed Boxwood and Mahogany Sale" [ref=e654] [cursor=pointer]:
+              - /url: /product/b-company-reproduced-staunton-4-4-chess-set-in-distressed-boxwood-and-mahogany/
+              - img "B & Company Reproduced Staunton 4.4\" Chess Set in Distressed Boxwood and Mahogany" [ref=e655]
+              - generic [ref=e656]: Sale
+            - generic [ref=e657]:
+              - link [ref=e659] [cursor=pointer]:
+                - /url: /product/b-company-reproduced-staunton-4-4-chess-set-in-distressed-boxwood-and-mahogany/
+                - heading "B & Company Reproduced Staunton 4.4\" Chess Set in Distressed Boxwood and Mahogany" [level=3] [ref=e660]
+              - generic [ref=e661]:
+                - generic [ref=e662]: $2,321.00$3,350.00
+                - button "Add to cart" [ref=e663]
+          - generic [ref=e667]:
+            - link "Morphy Cooke 1849-50 Vintage 4.4\" Reproduction Chess Set in Non-Antiqued/Mahogany Stained Boxwood Sale" [ref=e668] [cursor=pointer]:
+              - /url: /product/morphy-cooke-1849-50-vintage-4-4-reproduction-chess-set-in-non-antiqued-mahogany-stained-boxwood/
+              - img "Morphy Cooke 1849-50 Vintage 4.4\" Reproduction Chess Set in Non-Antiqued/Mahogany Stained Boxwood" [ref=e669]
+              - generic [ref=e670]: Sale
+            - generic [ref=e671]:
+              - link [ref=e673] [cursor=pointer]:
+                - /url: /product/morphy-cooke-1849-50-vintage-4-4-reproduction-chess-set-in-non-antiqued-mahogany-stained-boxwood/
+                - heading "Morphy Cooke 1849-50 Vintage 4.4\" Reproduction Chess Set in Non-Antiqued/Mahogany Stained Boxwood" [level=3] [ref=e674]
+              - generic [ref=e675]:
+                - generic [ref=e676]: $2,348.00$3,358.00
+                - button "Add to cart" [ref=e677]
+          - generic [ref=e681]:
+            - link "Anderson 1855-60 Reproduced 4.4\" Staunton Chessmen in Distressed Boxwood & Ebony Sale" [ref=e682] [cursor=pointer]:
+              - /url: /product/anderson-1855-60-reproduced-4-4-staunton-chessmen-in-distressed-boxwood-ebony/
+              - img "Anderson 1855-60 Reproduced 4.4\" Staunton Chessmen in Distressed Boxwood & Ebony" [ref=e683]
+              - generic [ref=e684]: Sale
+            - generic [ref=e685]:
+              - link [ref=e687] [cursor=pointer]:
+                - /url: /product/anderson-1855-60-reproduced-4-4-staunton-chessmen-in-distressed-boxwood-ebony/
+                - heading "Anderson 1855-60 Reproduced 4.4\" Staunton Chessmen in Distressed Boxwood & Ebony" [level=3] [ref=e688]
+              - generic [ref=e689]:
+                - generic [ref=e690]: $2,376.00$3,389.00
+                - button "Add to cart" [ref=e691]
+          - generic [ref=e695]:
+            - link "Javis Series Luxury Staunton 4.4\" Chess set in Boxwood and Padouk Wood Sale" [ref=e696] [cursor=pointer]:
+              - /url: /product/javis-series-luxury-staunton-4-4-chess-set-in-boxwood-and-padouk-wood/
+              - img "Javis Series Luxury Staunton 4.4\" Chess set in Boxwood and Padouk Wood" [ref=e697]
+              - generic [ref=e698]: Sale
+            - generic [ref=e699]:
+              - link [ref=e701] [cursor=pointer]:
+                - /url: /product/javis-series-luxury-staunton-4-4-chess-set-in-boxwood-and-padouk-wood/
+                - heading "Javis Series Luxury Staunton 4.4\" Chess set in Boxwood and Padouk Wood" [level=3] [ref=e702]
+              - generic [ref=e703]:
+                - generic [ref=e704]: $2,397.00$3,430.00
+                - button "Add to cart" [ref=e705]
+          - generic [ref=e709]:
+            - link "Regal Series Luxury Staunton 4.4\" Chess Set in Ebony & Boxwood Sale" [ref=e710] [cursor=pointer]:
+              - /url: /product/regal-series-premium-staunton-4a-chess-set/
+              - img "Regal Series Luxury Staunton 4.4\" Chess Set in Ebony & Boxwood" [ref=e711]
+              - generic [ref=e712]: Sale
+            - generic [ref=e713]:
+              - link [ref=e715] [cursor=pointer]:
+                - /url: /product/regal-series-premium-staunton-4a-chess-set/
+                - heading "Regal Series Luxury Staunton 4.4\" Chess Set in Ebony & Boxwood" [level=3] [ref=e716]
+              - generic [ref=e717]:
+                - generic [ref=e718]: $2,464.00$3,717.00
+                - button "Add to cart" [ref=e719]
+          - generic [ref=e723]:
+            - link "1849 Early Version Reproduced 4.4\" Chess Set in Original Aged Antiqued Boxwood/Ebony Sale" [ref=e724] [cursor=pointer]:
+              - /url: /product/1849-early-version-reproduced-4-4-chess-set-in-original-aged-antiqued-boxwood-ebony/
+              - img "1849 Early Version Reproduced 4.4\" Chess Set in Original Aged Antiqued Boxwood/Ebony" [ref=e725]
+              - generic [ref=e726]: Sale
+            - generic [ref=e727]:
+              - link [ref=e729] [cursor=pointer]:
+                - /url: /product/1849-early-version-reproduced-4-4-chess-set-in-original-aged-antiqued-boxwood-ebony/
+                - heading "1849 Early Version Reproduced 4.4\" Chess Set in Original Aged Antiqued Boxwood/Ebony" [level=3] [ref=e730]
+              - generic [ref=e731]:
+                - generic [ref=e732]: $2,567.00$3,668.00
+                - button "Add to cart" [ref=e733]
+          - generic [ref=e737]:
+            - link "The Grand Merlin Series 4.4\" Luxury Staunton Chess Set in Genuine Ebony & Boxwood Sale" [ref=e738] [cursor=pointer]:
+              - /url: /product/the-grand-merlin-series-4-4-luxury-staunton-chess-set-in-genuine-ebony-boxwood/
+              - img "The Grand Merlin Series 4.4\" Luxury Staunton Chess Set in Genuine Ebony & Boxwood" [ref=e739]
+              - generic [ref=e740]: Sale
+            - generic [ref=e741]:
+              - link [ref=e743] [cursor=pointer]:
+                - /url: /product/the-grand-merlin-series-4-4-luxury-staunton-chess-set-in-genuine-ebony-boxwood/
+                - heading "The Grand Merlin Series 4.4\" Luxury Staunton Chess Set in Genuine Ebony & Boxwood" [level=3] [ref=e744]
+              - generic [ref=e745]:
+                - generic [ref=e746]: $2,672.00$3,811.00
+                - button "Add to cart" [ref=e747]
+          - generic [ref=e751]:
+            - link "The Roman Britons Artisans Series 4.4\" Luxury Staunton Chess Set in African Padouk/Boxwood Sale" [ref=e752] [cursor=pointer]:
+              - /url: /product/the-roman-britons-artisans-series-4-4-luxury-staunton-chess-set-in-african-padouk-boxwood/
+              - img "The Roman Britons Artisans Series 4.4\" Luxury Staunton Chess Set in African Padouk/Boxwood" [ref=e753]
+              - generic [ref=e754]: Sale
+            - generic [ref=e755]:
+              - link [ref=e757] [cursor=pointer]:
+                - /url: /product/the-roman-britons-artisans-series-4-4-luxury-staunton-chess-set-in-african-padouk-boxwood/
+                - heading "The Roman Britons Artisans Series 4.4\" Luxury Staunton Chess Set in African Padouk/Boxwood" [level=3] [ref=e758]
+              - generic [ref=e759]:
+                - generic [ref=e760]: $2,892.00$4,132.00
+                - button "Add to cart" [ref=e761]
+          - generic [ref=e765]:
+            - link "Anglo-Persian Artisan Series 4.75\" Luxury Chess set by Mandeep Saggu in Ebony and Antiqued Boxwood Sale" [ref=e766] [cursor=pointer]:
+              - /url: /product/anglo-persian-4-75-luxury-chess-set-by-mandeep-saggu-in-ebony-and-antiqued-boxwood/
+              - img "Anglo-Persian Artisan Series 4.75\" Luxury Chess set by Mandeep Saggu in Ebony and Antiqued Boxwood" [ref=e767]
+              - generic [ref=e768]: Sale
+            - generic [ref=e769]:
+              - link [ref=e771] [cursor=pointer]:
+                - /url: /product/anglo-persian-4-75-luxury-chess-set-by-mandeep-saggu-in-ebony-and-antiqued-boxwood/
+                - heading "Anglo-Persian Artisan Series 4.75\" Luxury Chess set by Mandeep Saggu in Ebony and Antiqued Boxwood" [level=3] [ref=e772]
+              - generic [ref=e773]:
+                - generic [ref=e774]: $4,900.00$8,555.00
+                - button "Add to cart" [ref=e775]
+  - contentinfo [ref=e779]:
+    - generic [ref=e782]:
+      - generic [ref=e783]:
+        - heading "Join The Royal Circle" [level=3] [ref=e784]
+        - paragraph [ref=e785]: Collector news and new arrivals, coming with our email service.
+      - paragraph [ref=e786]: Newsletter enrollment will open with our email service.
+    - generic [ref=e788]:
+      - generic [ref=e789]:
+        - link "The Royal Board" [ref=e790] [cursor=pointer]:
+          - /url: /
+          - generic [ref=e791]: The Royal
+          - generic [ref=e792]: Board
+        - paragraph [ref=e793]: Timeless Games. Crafted For Generations.
+        - paragraph [ref=e794]:
+          - text: The Royal Board LLC1234 Pearl StreetDenver, CO 80203, USA
+          - link "hello@theroyalboard.com" [ref=e795] [cursor=pointer]:
+            - /url: mailto:hello@theroyalboard.com
+      - generic [ref=e796]:
+        - heading "Shop" [level=4] [ref=e797]
+        - list [ref=e798]:
+          - listitem [ref=e799]:
+            - link "Chess Sets" [ref=e800] [cursor=pointer]:
+              - /url: /shop/chess-sets/
+          - listitem [ref=e801]:
+            - link "Accessories" [ref=e802] [cursor=pointer]:
+              - /url: /shop/accessories/
+          - listitem [ref=e803]:
+            - link "Display & Storage" [ref=e804] [cursor=pointer]:
+              - /url: /shop/display/
+          - listitem [ref=e805]:
+            - link "Premium Games" [ref=e806] [cursor=pointer]:
+              - /url: /shop/strategy-games/
+          - listitem [ref=e807]:
+            - link "Game Room" [ref=e808] [cursor=pointer]:
+              - /url: /shop/game-room/
+          - listitem [ref=e809]:
+            - link "Gifts" [ref=e810] [cursor=pointer]:
+              - /url: /shop/gifts/
+      - generic [ref=e811]:
+        - heading "Learn" [level=4] [ref=e812]
+        - list [ref=e813]:
+          - listitem [ref=e814]:
+            - link "Chess Guide" [ref=e815] [cursor=pointer]:
+              - /url: /learn/chess-guide/
+          - listitem [ref=e816]:
+            - link "Care Guide" [ref=e817] [cursor=pointer]:
+              - /url: /learn/care-guide/
+          - listitem [ref=e818]:
+            - link "Collection Ideas" [ref=e819] [cursor=pointer]:
+              - /url: /learn/collection-ideas/
+          - listitem [ref=e820]:
+            - link "About Us" [ref=e821] [cursor=pointer]:
+              - /url: /about/
+          - listitem [ref=e822]:
+            - link "FAQ" [ref=e823] [cursor=pointer]:
+              - /url: /faq/
+      - generic [ref=e824]:
+        - heading "Customer Service" [level=4] [ref=e825]
+        - list [ref=e826]:
+          - listitem [ref=e827]:
+            - link "Contact Us" [ref=e828] [cursor=pointer]:
+              - /url: /contact/
+          - listitem [ref=e829]:
+            - link "Track Your Order" [ref=e830] [cursor=pointer]:
+              - /url: /track-order/
+          - listitem [ref=e831]:
+            - link "Shipping Policy" [ref=e832] [cursor=pointer]:
+              - /url: /shipping-policy/
+          - listitem [ref=e833]:
+            - link "Return Policy" [ref=e834] [cursor=pointer]:
+              - /url: /return-policy/
+          - listitem [ref=e835]:
+            - link "Warranty" [ref=e836] [cursor=pointer]:
+              - /url: /warranty/
+          - listitem [ref=e837]:
+            - link "Payment Methods" [ref=e838] [cursor=pointer]:
+              - /url: /payment-methods/
+      - generic [ref=e839]:
+        - heading "Legal" [level=4] [ref=e840]
+        - list [ref=e841]:
+          - listitem [ref=e842]:
+            - link "Privacy Policy" [ref=e843] [cursor=pointer]:
+              - /url: /privacy-policy/
+          - listitem [ref=e844]:
+            - link "Terms of Service" [ref=e845] [cursor=pointer]:
+              - /url: /terms-of-service/
+          - listitem [ref=e846]:
+            - link "Cookie Policy" [ref=e847] [cursor=pointer]:
+              - /url: /cookie-policy/
+          - listitem [ref=e848]:
+            - link "Accessibility" [ref=e849] [cursor=pointer]:
+              - /url: /accessibility/
+    - generic [ref=e852]:
+      - paragraph [ref=e853]: © 2026 The Royal Board LLC. All rights reserved.
+      - link "Payment availability" [ref=e854] [cursor=pointer]:
+        - /url: /payment-methods/

@@ -3,15 +3,15 @@ import PolicyLayout from "@/components/layout/PolicyLayout";
 
 export const metadata: Metadata = {
   title: "Warranty Policy",
-  description: "Warranty information for The Royal Board products.",
+  description: "Warranty information for ZORVAN TRADING products.",
 };
 
 export default function WarrantyPage() {
   return (
-    <PolicyLayout title="Warranty Policy" lastUpdated="July 30, 2026">
-      <p><strong>Effective Date:</strong> July 30, 2026</p>
-      <p><strong>Current status:</strong> This warranty is intended for future live purchases. The static storefront preview is not currently accepting orders.</p>
-      <p>The Royal Board LLC stands behind the quality of our products. This Limited Warranty covers manufacturing defects in materials and workmanship.</p>
+    <PolicyLayout title="Warranty Policy" lastUpdated="September 20, 2026">
+      <p><strong>Effective Date:</strong> September 20, 2026</p>
+      <p>This warranty applies to eligible purchases from ZORVAN TRADING LLC. Keep your order reference for support.</p>
+      <p>ZORVAN TRADING LLC stands behind the quality of our products. This Limited Warranty covers manufacturing defects in materials and workmanship.</p>
 
       <h2>1. Warranty Period</h2>
       <ul>
@@ -41,7 +41,7 @@ export default function WarrantyPage() {
 
       <h2>4. Warranty Claim Process</h2>
       <ol className="list-decimal pl-6 space-y-2 text-ivory/60 mb-4">
-        <li>Email <a href="mailto:warranty@theroyalboard.com">warranty@theroyalboard.com</a> with your order number and a description of the defect.</li>
+        <li>Email <a href="mailto:support@zorvantrading.com">support@zorvantrading.com</a> with your order number and a description of the defect.</li>
         <li>Attach clear photos of the defect and proof of purchase.</li>
         <li>We will review your claim within 3-5 business days.</li>
         <li>If approved, we will repair, replace, or refund the product at our discretion.</li>
@@ -55,7 +55,7 @@ export default function WarrantyPage() {
       <p>This warranty is non-transferable and applies only to the original purchaser. This warranty is in lieu of all other warranties, express or implied, including merchantability and fitness for a particular purpose. Our total liability shall not exceed the original purchase price of the product.</p>
 
       <h2>7. Contact</h2>
-      <p>The Royal Board LLC<br />1234 Pearl Street, Denver, CO 80203, USA<br />Email: <a href="mailto:warranty@theroyalboard.com">warranty@theroyalboard.com</a></p>
+      <p>ZORVAN TRADING LLC<br />460 W 50 N STE 100, SALT LAKE CITY, UT 84101, USA<br />Email: <a href="mailto:support@zorvantrading.com">support@zorvantrading.com</a></p>
     </PolicyLayout>
   );
 }

@@ -5,7 +5,7 @@ import Link from "next/link";
 
 export default function BrandStory() {
   return (
-    <section className="py-20 px-4 sm:px-6 lg:px-8 bg-walnut/30">
+    <section className="overflow-hidden py-20 px-4 sm:px-6 lg:px-8 bg-walnut/30">
       <div className="max-w-7xl mx-auto grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
         {/* Image */}
         <motion.div
@@ -39,7 +39,7 @@ export default function BrandStory() {
             <span className="text-gold-gradient">Crafted For Generations.</span>
           </h2>
           <p className="text-ivory/70 leading-relaxed mb-4">
-            Born from a passion for strategy and a reverence for craftsmanship, The Royal Board
+            Born from a passion for strategy and a reverence for craftsmanship, ZORVAN TRADING
             curates premium chess sets and collectible games for those who appreciate the finer
             things in life.
           </p>

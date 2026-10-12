@@ -1,0 +1,256 @@
+[    7359ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://127.0.0.1:3100/:0
+[    8351ms] [INFO] %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold @ http://127.0.0.1:3100/_next/static/chunks/node_modules_react-dom_0kla17-._.js:15305
+[    8799ms] Error: ./src/app/globals.css:1340:8
+Parsing CSS source code failed
+  1338 |   }
+  1339 | }
+> 1340 | @import url("https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@300;400;50...
+       |        ^
+  1341 | :root {
+  1342 |   --background: #1A0F0A;
+  1343 |   --foreground: #F5F0E1;
+
+@import rules must precede all rules aside from @charset and @layer statements
+
+Generated code of PostCSS transform of file content of src/app/globals.css:
+./src/app/globals.css:1340:8
+  1338 |   }
+  1339 | }
+> 1340 | @import url("https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@300;400;50...
+       |        ^
+  1341 | :root {
+  1342 |   --background: #1A0F0A;
+  1343 |   --foreground: #F5F0E1;
+
+Import trace:
+  Client Component Browser:
+    ./src/app/globals.css [Client Component Browser]
+    ./src/app/layout.tsx [Server Component]
+
+
+    at <unknown> (Error: ./src/app/globals.css:1340:8)
+    at <unknown> (./src/app/globals.css:1340:8)
+    at Object.getCompilationErrors (file://E:\web\web31\node_modules\next\dist\server\dev\hot-reloader-turbopack.js:1186:59)
+    at DevBundlerService.getCompilationError (file://E:\web\web31\node_modules\next\dist\server\lib\dev-bundler-service.js:44:55)
+    at DevServer.getCompilationError (file://E:\web\web31\node_modules\next\dist\server\dev\next-dev-server.js:720:42)
+    at DevServer.findPageComponents (file://E:\web\web31\node_modules\next\dist\server\dev\next-dev-server.js:690:43)
+    at async DevServer.renderErrorToResponseImpl (file://E:\web\web31\node_modules\next\dist\server\base-server.js:1753:26)
+[    8527ms] [ERROR] WebSocket connection to 'ws://127.0.0.1:3100/_next/webpack-hmr' failed: Error during WebSocket handshake: net::ERR_INVALID_HTTP_RESPONSE @ http://127.0.0.1:3100/_next/static/chunks/node_modules_next_dist_client_16lnmlo._.js:2351
+[    8740ms] [ERROR] Failed to load resource: the server responded with a status of 403 (Forbidden) @ http://127.0.0.1:3100/__nextjs_original-stack-frames:0
+[    9537ms] [ERROR] WebSocket connection to 'ws://127.0.0.1:3100/_next/webpack-hmr' failed: Error during WebSocket handshake: net::ERR_INVALID_HTTP_RESPONSE @ http://127.0.0.1:3100/_next/static/chunks/node_modules_next_dist_client_16lnmlo._.js:2351
+[   10545ms] [ERROR] WebSocket connection to 'ws://127.0.0.1:3100/_next/webpack-hmr' failed: Error during WebSocket handshake: net::ERR_INVALID_HTTP_RESPONSE @ http://127.0.0.1:3100/_next/static/chunks/node_modules_next_dist_client_16lnmlo._.js:2351
+[   11558ms] [ERROR] WebSocket connection to 'ws://127.0.0.1:3100/_next/webpack-hmr' failed: Error during WebSocket handshake: net::ERR_INVALID_HTTP_RESPONSE @ http://127.0.0.1:3100/_next/static/chunks/node_modules_next_dist_client_16lnmlo._.js:2351
+[   12563ms] [ERROR] WebSocket connection to 'ws://127.0.0.1:3100/_next/webpack-hmr' failed: Error during WebSocket handshake: net::ERR_INVALID_HTTP_RESPONSE @ http://127.0.0.1:3100/_next/static/chunks/node_modules_next_dist_client_16lnmlo._.js:2351
+[   13590ms] [ERROR] WebSocket connection to 'ws://127.0.0.1:3100/_next/webpack-hmr' failed: Error during WebSocket handshake: net::ERR_INVALID_HTTP_RESPONSE @ http://127.0.0.1:3100/_next/static/chunks/node_modules_next_dist_client_16lnmlo._.js:2351
+[   18626ms] [ERROR] WebSocket connection to 'ws://127.0.0.1:3100/_next/webpack-hmr' failed: Error during WebSocket handshake: net::ERR_INVALID_HTTP_RESPONSE @ http://127.0.0.1:3100/_next/static/chunks/node_modules_next_dist_client_16lnmlo._.js:2351
+[   23653ms] [ERROR] WebSocket connection to 'ws://127.0.0.1:3100/_next/webpack-hmr' failed: Error during WebSocket handshake: net::ERR_INVALID_HTTP_RESPONSE @ http://127.0.0.1:3100/_next/static/chunks/node_modules_next_dist_client_16lnmlo._.js:2351
+[   28683ms] [ERROR] WebSocket connection to 'ws://127.0.0.1:3100/_next/webpack-hmr' failed: Error during WebSocket handshake: net::ERR_INVALID_HTTP_RESPONSE @ http://127.0.0.1:3100/_next/static/chunks/node_modules_next_dist_client_16lnmlo._.js:2351
+[   33735ms] [ERROR] WebSocket connection to 'ws://127.0.0.1:3100/_next/webpack-hmr' failed: Error during WebSocket handshake: net::ERR_INVALID_HTTP_RESPONSE @ http://127.0.0.1:3100/_next/static/chunks/node_modules_next_dist_client_16lnmlo._.js:2351
+[   38820ms] [ERROR] WebSocket connection to 'ws://127.0.0.1:3100/_next/webpack-hmr' failed: Error during WebSocket handshake: net::ERR_INVALID_HTTP_RESPONSE @ http://127.0.0.1:3100/_next/static/chunks/node_modules_next_dist_client_16lnmlo._.js:2351
+[   43937ms] [ERROR] WebSocket connection to 'ws://127.0.0.1:3100/_next/webpack-hmr' failed: Error during WebSocket handshake: net::ERR_INVALID_HTTP_RESPONSE @ http://127.0.0.1:3100/_next/static/chunks/node_modules_next_dist_client_16lnmlo._.js:2351
+[   49072ms] [ERROR] WebSocket connection to 'ws://127.0.0.1:3100/_next/webpack-hmr' failed: Error during WebSocket handshake: net::ERR_INVALID_HTTP_RESPONSE @ http://127.0.0.1:3100/_next/static/chunks/node_modules_next_dist_client_16lnmlo._.js:2351
+[   49681ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://127.0.0.1:3100/:0
+[   49804ms] [INFO] %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold @ http://127.0.0.1:3100/_next/static/chunks/node_modules_react-dom_0kla17-._.js:15305
+[   49852ms] Error: ./src/app/globals.css:1340:8
+Parsing CSS source code failed
+  1338 |   }
+  1339 | }
+> 1340 | @import url("https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@300;400;50...
+       |        ^
+  1341 | :root {
+  1342 |   --background: #1A0F0A;
+  1343 |   --foreground: #F5F0E1;
+
+@import rules must precede all rules aside from @charset and @layer statements
+
+Generated code of PostCSS transform of file content of src/app/globals.css:
+./src/app/globals.css:1340:8
+  1338 |   }
+  1339 | }
+> 1340 | @import url("https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@300;400;50...
+       |        ^
+  1341 | :root {
+  1342 |   --background: #1A0F0A;
+  1343 |   --foreground: #F5F0E1;
+
+Import trace:
+  Client Component Browser:
+    ./src/app/globals.css [Client Component Browser]
+    ./src/app/layout.tsx [Server Component]
+
+
+    at <unknown> (Error: ./src/app/globals.css:1340:8)
+    at <unknown> (./src/app/globals.css:1340:8)
+    at Object.getCompilationErrors (file://E:\web\web31\node_modules\next\dist\server\dev\hot-reloader-turbopack.js:1186:59)
+    at DevBundlerService.getCompilationError (file://E:\web\web31\node_modules\next\dist\server\lib\dev-bundler-service.js:44:55)
+    at DevServer.getCompilationError (file://E:\web\web31\node_modules\next\dist\server\dev\next-dev-server.js:720:42)
+    at DevServer.findPageComponents (file://E:\web\web31\node_modules\next\dist\server\dev\next-dev-server.js:690:43)
+    at async DevServer.renderErrorToResponseImpl (file://E:\web\web31\node_modules\next\dist\server\base-server.js:1753:26)
+[   50219ms] [ERROR] Failed to load resource: the server responded with a status of 403 (Forbidden) @ http://127.0.0.1:3100/__nextjs_original-stack-frames:0
+[   50422ms] [ERROR] WebSocket connection to 'ws://127.0.0.1:3100/_next/webpack-hmr' failed: Error during WebSocket handshake: net::ERR_INVALID_HTTP_RESPONSE @ http://127.0.0.1:3100/_next/static/chunks/node_modules_next_dist_client_16lnmlo._.js:2351
+[   52278ms] [ERROR] WebSocket connection to 'ws://127.0.0.1:3100/_next/webpack-hmr' failed: Error during WebSocket handshake: net::ERR_INVALID_HTTP_RESPONSE @ http://127.0.0.1:3100/_next/static/chunks/node_modules_next_dist_client_16lnmlo._.js:2351
+[   55306ms] [ERROR] WebSocket connection to 'ws://127.0.0.1:3100/_next/webpack-hmr' failed: Error during WebSocket handshake: net::ERR_INVALID_HTTP_RESPONSE @ http://127.0.0.1:3100/_next/static/chunks/node_modules_next_dist_client_16lnmlo._.js:2351
+[   60262ms] [ERROR] WebSocket connection to 'ws://127.0.0.1:3100/_next/webpack-hmr' failed: Error during WebSocket handshake: net::ERR_INVALID_HTTP_RESPONSE @ http://127.0.0.1:3100/_next/static/chunks/node_modules_next_dist_client_16lnmlo._.js:2351
+[   63664ms] [ERROR] WebSocket connection to 'ws://127.0.0.1:3100/_next/webpack-hmr' failed: Error during WebSocket handshake: net::ERR_INVALID_HTTP_RESPONSE @ http://127.0.0.1:3100/_next/static/chunks/node_modules_next_dist_client_16lnmlo._.js:2351
+[   68209ms] [ERROR] WebSocket connection to 'ws://127.0.0.1:3100/_next/webpack-hmr' failed: Error during WebSocket handshake: net::ERR_INVALID_HTTP_RESPONSE @ http://127.0.0.1:3100/_next/static/chunks/node_modules_next_dist_client_16lnmlo._.js:2351
+[   75667ms] [ERROR] WebSocket connection to 'ws://127.0.0.1:3100/_next/webpack-hmr' failed: Error during WebSocket handshake: net::ERR_INVALID_HTTP_RESPONSE @ http://127.0.0.1:3100/_next/static/chunks/node_modules_next_dist_client_16lnmlo._.js:2351
+[   83592ms] [ERROR] WebSocket connection to 'ws://127.0.0.1:3100/_next/webpack-hmr' failed: Error during WebSocket handshake: net::ERR_INVALID_HTTP_RESPONSE @ http://127.0.0.1:3100/_next/static/chunks/node_modules_next_dist_client_16lnmlo._.js:2351
+[   90307ms] [ERROR] WebSocket connection to 'ws://127.0.0.1:3100/_next/webpack-hmr' failed: Error during WebSocket handshake: net::ERR_INVALID_HTTP_RESPONSE @ http://127.0.0.1:3100/_next/static/chunks/node_modules_next_dist_client_16lnmlo._.js:2351
+[   97516ms] [ERROR] WebSocket connection to 'ws://127.0.0.1:3100/_next/webpack-hmr' failed: Error during WebSocket handshake: net::ERR_INVALID_HTTP_RESPONSE @ http://127.0.0.1:3100/_next/static/chunks/node_modules_next_dist_client_16lnmlo._.js:2351
+[  103866ms] [ERROR] WebSocket connection to 'ws://127.0.0.1:3100/_next/webpack-hmr' failed: Error during WebSocket handshake: net::ERR_INVALID_HTTP_RESPONSE @ http://127.0.0.1:3100/_next/static/chunks/node_modules_next_dist_client_16lnmlo._.js:2351
+[  111823ms] [ERROR] WebSocket connection to 'ws://127.0.0.1:3100/_next/webpack-hmr' failed: Error during WebSocket handshake: net::ERR_INVALID_HTTP_RESPONSE @ http://127.0.0.1:3100/_next/static/chunks/node_modules_next_dist_client_16lnmlo._.js:2351
+[  119319ms] [ERROR] WebSocket connection to 'ws://127.0.0.1:3100/_next/webpack-hmr' failed: Error during WebSocket handshake: net::ERR_INVALID_HTTP_RESPONSE @ http://127.0.0.1:3100/_next/static/chunks/node_modules_next_dist_client_16lnmlo._.js:2351
+[  119837ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://127.0.0.1:3100/:0
+[  120189ms] [INFO] %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold @ http://127.0.0.1:3100/_next/static/chunks/node_modules_react-dom_0kla17-._.js:15305
+[  120208ms] Error: ./src/app/globals.css:1340:8
+Parsing CSS source code failed
+  1338 |   }
+  1339 | }
+> 1340 | @import url("https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@300;400;50...
+       |        ^
+  1341 | :root {
+  1342 |   --background: #1A0F0A;
+  1343 |   --foreground: #F5F0E1;
+
+@import rules must precede all rules aside from @charset and @layer statements
+
+Generated code of PostCSS transform of file content of src/app/globals.css:
+./src/app/globals.css:1340:8
+  1338 |   }
+  1339 | }
+> 1340 | @import url("https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@300;400;50...
+       |        ^
+  1341 | :root {
+  1342 |   --background: #1A0F0A;
+  1343 |   --foreground: #F5F0E1;
+
+Import trace:
+  Client Component Browser:
+    ./src/app/globals.css [Client Component Browser]
+    ./src/app/layout.tsx [Server Component]
+
+
+    at <unknown> (Error: ./src/app/globals.css:1340:8)
+    at <unknown> (./src/app/globals.css:1340:8)
+    at Object.getCompilationErrors (file://E:\web\web31\node_modules\next\dist\server\dev\hot-reloader-turbopack.js:1186:59)
+    at DevBundlerService.getCompilationError (file://E:\web\web31\node_modules\next\dist\server\lib\dev-bundler-service.js:44:55)
+    at DevServer.getCompilationError (file://E:\web\web31\node_modules\next\dist\server\dev\next-dev-server.js:720:42)
+    at DevServer.findPageComponents (file://E:\web\web31\node_modules\next\dist\server\dev\next-dev-server.js:690:43)
+    at async DevServer.renderErrorToResponseImpl (file://E:\web\web31\node_modules\next\dist\server\base-server.js:1753:26)
+[  120311ms] [ERROR] Failed to load resource: the server responded with a status of 403 (Forbidden) @ http://127.0.0.1:3100/__nextjs_original-stack-frames:0
+[  122402ms] [ERROR] WebSocket connection to 'ws://127.0.0.1:3100/_next/webpack-hmr' failed: Error during WebSocket handshake: net::ERR_INVALID_HTTP_RESPONSE @ http://127.0.0.1:3100/_next/static/chunks/node_modules_next_dist_client_16lnmlo._.js:2351
+[  128353ms] [ERROR] WebSocket connection to 'ws://127.0.0.1:3100/_next/webpack-hmr' failed: Error during WebSocket handshake: net::ERR_INVALID_HTTP_RESPONSE @ http://127.0.0.1:3100/_next/static/chunks/node_modules_next_dist_client_16lnmlo._.js:2351
+[  129370ms] [ERROR] WebSocket connection to 'ws://127.0.0.1:3100/_next/webpack-hmr' failed: Error during WebSocket handshake: net::ERR_INVALID_HTTP_RESPONSE @ http://127.0.0.1:3100/_next/static/chunks/node_modules_next_dist_client_16lnmlo._.js:2351
+[  130378ms] [ERROR] WebSocket connection to 'ws://127.0.0.1:3100/_next/webpack-hmr' failed: Error during WebSocket handshake: net::ERR_INVALID_HTTP_RESPONSE @ http://127.0.0.1:3100/_next/static/chunks/node_modules_next_dist_client_16lnmlo._.js:2351
+[  131383ms] [ERROR] WebSocket connection to 'ws://127.0.0.1:3100/_next/webpack-hmr' failed: Error during WebSocket handshake: net::ERR_INVALID_HTTP_RESPONSE @ http://127.0.0.1:3100/_next/static/chunks/node_modules_next_dist_client_16lnmlo._.js:2351
+[  132394ms] [ERROR] WebSocket connection to 'ws://127.0.0.1:3100/_next/webpack-hmr' failed: Error during WebSocket handshake: net::ERR_INVALID_HTTP_RESPONSE @ http://127.0.0.1:3100/_next/static/chunks/node_modules_next_dist_client_16lnmlo._.js:2351
+[  137415ms] [ERROR] WebSocket connection to 'ws://127.0.0.1:3100/_next/webpack-hmr' failed: Error during WebSocket handshake: net::ERR_INVALID_HTTP_RESPONSE @ http://127.0.0.1:3100/_next/static/chunks/node_modules_next_dist_client_16lnmlo._.js:2351
+[  142433ms] [ERROR] WebSocket connection to 'ws://127.0.0.1:3100/_next/webpack-hmr' failed: Error during WebSocket handshake: net::ERR_INVALID_HTTP_RESPONSE @ http://127.0.0.1:3100/_next/static/chunks/node_modules_next_dist_client_16lnmlo._.js:2351
+[  147454ms] [ERROR] WebSocket connection to 'ws://127.0.0.1:3100/_next/webpack-hmr' failed: Error during WebSocket handshake: net::ERR_INVALID_HTTP_RESPONSE @ http://127.0.0.1:3100/_next/static/chunks/node_modules_next_dist_client_16lnmlo._.js:2351
+[  152478ms] [ERROR] WebSocket connection to 'ws://127.0.0.1:3100/_next/webpack-hmr' failed: Error during WebSocket handshake: net::ERR_INVALID_HTTP_RESPONSE @ http://127.0.0.1:3100/_next/static/chunks/node_modules_next_dist_client_16lnmlo._.js:2351
+[  157521ms] [ERROR] WebSocket connection to 'ws://127.0.0.1:3100/_next/webpack-hmr' failed: Error during WebSocket handshake: net::ERR_INVALID_HTTP_RESPONSE @ http://127.0.0.1:3100/_next/static/chunks/node_modules_next_dist_client_16lnmlo._.js:2351
+[  162569ms] [ERROR] WebSocket connection to 'ws://127.0.0.1:3100/_next/webpack-hmr' failed: Error during WebSocket handshake: net::ERR_INVALID_HTTP_RESPONSE @ http://127.0.0.1:3100/_next/static/chunks/node_modules_next_dist_client_16lnmlo._.js:2351
+[  167614ms] [ERROR] WebSocket connection to 'ws://127.0.0.1:3100/_next/webpack-hmr' failed: Error during WebSocket handshake: net::ERR_INVALID_HTTP_RESPONSE @ http://127.0.0.1:3100/_next/static/chunks/node_modules_next_dist_client_16lnmlo._.js:2351
+[  167795ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://127.0.0.1:3100/:0
+[  167885ms] [INFO] %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold @ http://127.0.0.1:3100/_next/static/chunks/node_modules_react-dom_0kla17-._.js:15305
+[  167906ms] Error: ./src/app/globals.css:1340:8
+Parsing CSS source code failed
+  1338 |   }
+  1339 | }
+> 1340 | @import url("https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@300;400;50...
+       |        ^
+  1341 | :root {
+  1342 |   --background: #1A0F0A;
+  1343 |   --foreground: #F5F0E1;
+
+@import rules must precede all rules aside from @charset and @layer statements
+
+Generated code of PostCSS transform of file content of src/app/globals.css:
+./src/app/globals.css:1340:8
+  1338 |   }
+  1339 | }
+> 1340 | @import url("https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@300;400;50...
+       |        ^
+  1341 | :root {
+  1342 |   --background: #1A0F0A;
+  1343 |   --foreground: #F5F0E1;
+
+Import trace:
+  Client Component Browser:
+    ./src/app/globals.css [Client Component Browser]
+    ./src/app/layout.tsx [Server Component]
+
+
+    at <unknown> (Error: ./src/app/globals.css:1340:8)
+    at <unknown> (./src/app/globals.css:1340:8)
+    at Object.getCompilationErrors (file://E:\web\web31\node_modules\next\dist\server\dev\hot-reloader-turbopack.js:1186:59)
+    at DevBundlerService.getCompilationError (file://E:\web\web31\node_modules\next\dist\server\lib\dev-bundler-service.js:44:55)
+    at DevServer.getCompilationError (file://E:\web\web31\node_modules\next\dist\server\dev\next-dev-server.js:720:42)
+    at DevServer.findPageComponents (file://E:\web\web31\node_modules\next\dist\server\dev\next-dev-server.js:690:43)
+    at async DevServer.renderErrorToResponseImpl (file://E:\web\web31\node_modules\next\dist\server\base-server.js:1753:26)
+[  167965ms] [ERROR] Failed to load resource: the server responded with a status of 403 (Forbidden) @ http://127.0.0.1:3100/__nextjs_original-stack-frames:0
+[  168036ms] [ERROR] WebSocket connection to 'ws://127.0.0.1:3100/_next/webpack-hmr' failed: Error during WebSocket handshake: net::ERR_INVALID_HTTP_RESPONSE @ http://127.0.0.1:3100/_next/static/chunks/node_modules_next_dist_client_16lnmlo._.js:2351
+[  169175ms] [ERROR] WebSocket connection to 'ws://127.0.0.1:3100/_next/webpack-hmr' failed: Error during WebSocket handshake: net::ERR_INVALID_HTTP_RESPONSE @ http://127.0.0.1:3100/_next/static/chunks/node_modules_next_dist_client_16lnmlo._.js:2351
+[  170614ms] [ERROR] WebSocket connection to 'ws://127.0.0.1:3100/_next/webpack-hmr' failed: Error during WebSocket handshake: net::ERR_INVALID_HTTP_RESPONSE @ http://127.0.0.1:3100/_next/static/chunks/node_modules_next_dist_client_16lnmlo._.js:2351
+[  172669ms] [ERROR] WebSocket connection to 'ws://127.0.0.1:3100/_next/webpack-hmr' failed: Error during WebSocket handshake: net::ERR_INVALID_HTTP_RESPONSE @ http://127.0.0.1:3100/_next/static/chunks/node_modules_next_dist_client_16lnmlo._.js:2351
+[  174863ms] [ERROR] WebSocket connection to 'ws://127.0.0.1:3100/_next/webpack-hmr' failed: Error during WebSocket handshake: net::ERR_INVALID_HTTP_RESPONSE @ http://127.0.0.1:3100/_next/static/chunks/node_modules_next_dist_client_16lnmlo._.js:2351
+[  178027ms] [ERROR] WebSocket connection to 'ws://127.0.0.1:3100/_next/webpack-hmr' failed: Error during WebSocket handshake: net::ERR_INVALID_HTTP_RESPONSE @ http://127.0.0.1:3100/_next/static/chunks/node_modules_next_dist_client_16lnmlo._.js:2351
+[  187246ms] [ERROR] WebSocket connection to 'ws://127.0.0.1:3100/_next/webpack-hmr' failed: Error during WebSocket handshake: net::ERR_INVALID_HTTP_RESPONSE @ http://127.0.0.1:3100/_next/static/chunks/node_modules_next_dist_client_16lnmlo._.js:2351
+[  197069ms] [ERROR] WebSocket connection to 'ws://127.0.0.1:3100/_next/webpack-hmr' failed: Error during WebSocket handshake: net::ERR_INVALID_HTTP_RESPONSE @ http://127.0.0.1:3100/_next/static/chunks/node_modules_next_dist_client_16lnmlo._.js:2351
+[  206728ms] [ERROR] WebSocket connection to 'ws://127.0.0.1:3100/_next/webpack-hmr' failed: Error during WebSocket handshake: net::ERR_INVALID_HTTP_RESPONSE @ http://127.0.0.1:3100/_next/static/chunks/node_modules_next_dist_client_16lnmlo._.js:2351
+[  216115ms] [ERROR] WebSocket connection to 'ws://127.0.0.1:3100/_next/webpack-hmr' failed: Error during WebSocket handshake: net::ERR_INVALID_HTTP_RESPONSE @ http://127.0.0.1:3100/_next/static/chunks/node_modules_next_dist_client_16lnmlo._.js:2351
+[  223490ms] [ERROR] WebSocket connection to 'ws://127.0.0.1:3100/_next/webpack-hmr' failed: Error during WebSocket handshake: net::ERR_INVALID_HTTP_RESPONSE @ http://127.0.0.1:3100/_next/static/chunks/node_modules_next_dist_client_16lnmlo._.js:2351
+[  232791ms] [ERROR] WebSocket connection to 'ws://127.0.0.1:3100/_next/webpack-hmr' failed: Error during WebSocket handshake: net::ERR_INVALID_HTTP_RESPONSE @ http://127.0.0.1:3100/_next/static/chunks/node_modules_next_dist_client_16lnmlo._.js:2351
+[  239661ms] [ERROR] WebSocket connection to 'ws://127.0.0.1:3100/_next/webpack-hmr' failed: Error during WebSocket handshake: net::ERR_INVALID_HTTP_RESPONSE @ http://127.0.0.1:3100/_next/static/chunks/node_modules_next_dist_client_16lnmlo._.js:2351
+[  239887ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://127.0.0.1:3100/:0
+[  239969ms] [INFO] %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold @ http://127.0.0.1:3100/_next/static/chunks/node_modules_react-dom_0kla17-._.js:15305
+[  239997ms] Error: ./src/app/globals.css:1340:8
+Parsing CSS source code failed
+  1338 |   }
+  1339 | }
+> 1340 | @import url("https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@300;400;50...
+       |        ^
+  1341 | :root {
+  1342 |   --background: #1A0F0A;
+  1343 |   --foreground: #F5F0E1;
+
+@import rules must precede all rules aside from @charset and @layer statements
+
+Generated code of PostCSS transform of file content of src/app/globals.css:
+./src/app/globals.css:1340:8
+  1338 |   }
+  1339 | }
+> 1340 | @import url("https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@300;400;50...
+       |        ^
+  1341 | :root {
+  1342 |   --background: #1A0F0A;
+  1343 |   --foreground: #F5F0E1;
+
+Import trace:
+  Client Component Browser:
+    ./src/app/globals.css [Client Component Browser]
+    ./src/app/layout.tsx [Server Component]
+
+
+    at <unknown> (Error: ./src/app/globals.css:1340:8)
+    at <unknown> (./src/app/globals.css:1340:8)
+    at Object.getCompilationErrors (file://E:\web\web31\node_modules\next\dist\server\dev\hot-reloader-turbopack.js:1186:59)
+    at DevBundlerService.getCompilationError (file://E:\web\web31\node_modules\next\dist\server\lib\dev-bundler-service.js:44:55)
+    at DevServer.getCompilationError (file://E:\web\web31\node_modules\next\dist\server\dev\next-dev-server.js:720:42)
+    at DevServer.findPageComponents (file://E:\web\web31\node_modules\next\dist\server\dev\next-dev-server.js:690:43)
+    at async DevServer.renderErrorToResponseImpl (file://E:\web\web31\node_modules\next\dist\server\base-server.js:1753:26)
+[  240055ms] [ERROR] Failed to load resource: the server responded with a status of 403 (Forbidden) @ http://127.0.0.1:3100/__nextjs_original-stack-frames:0
+[  242856ms] [ERROR] WebSocket connection to 'ws://127.0.0.1:3100/_next/webpack-hmr' failed: Error during WebSocket handshake: net::ERR_INVALID_HTTP_RESPONSE @ http://127.0.0.1:3100/_next/static/chunks/node_modules_next_dist_client_16lnmlo._.js:2351
+[  246461ms] [ERROR] WebSocket connection to 'ws://127.0.0.1:3100/_next/webpack-hmr' failed: Error during WebSocket handshake: net::ERR_INVALID_HTTP_RESPONSE @ http://127.0.0.1:3100/_next/static/chunks/node_modules_next_dist_client_16lnmlo._.js:2351
+[  251967ms] [ERROR] WebSocket connection to 'ws://127.0.0.1:3100/_next/webpack-hmr' failed: Error during WebSocket handshake: net::ERR_INVALID_HTTP_RESPONSE @ http://127.0.0.1:3100/_next/static/chunks/node_modules_next_dist_client_16lnmlo._.js:2351
+[  254018ms] [ERROR] WebSocket connection to 'ws://127.0.0.1:3100/_next/webpack-hmr' failed: Error during WebSocket handshake: net::ERR_INVALID_HTTP_RESPONSE @ http://127.0.0.1:3100/_next/static/chunks/node_modules_next_dist_client_16lnmlo._.js:2351
+[  256492ms] [ERROR] WebSocket connection to 'ws://127.0.0.1:3100/_next/webpack-hmr' failed: Error during WebSocket handshake: net::ERR_INVALID_HTTP_RESPONSE @ http://127.0.0.1:3100/_next/static/chunks/node_modules_next_dist_client_16lnmlo._.js:2351
+[  259566ms] [ERROR] WebSocket connection to 'ws://127.0.0.1:3100/_next/webpack-hmr' failed: Error during WebSocket handshake: net::ERR_INVALID_HTTP_RESPONSE @ http://127.0.0.1:3100/_next/static/chunks/node_modules_next_dist_client_16lnmlo._.js:2351
+[  268355ms] [ERROR] WebSocket connection to 'ws://127.0.0.1:3100/_next/webpack-hmr' failed: Error during WebSocket handshake: net::ERR_INVALID_HTTP_RESPONSE @ http://127.0.0.1:3100/_next/static/chunks/node_modules_next_dist_client_16lnmlo._.js:2351
+[  276548ms] [ERROR] WebSocket connection to 'ws://127.0.0.1:3100/_next/webpack-hmr' failed: Error during WebSocket handshake: net::ERR_INVALID_HTTP_RESPONSE @ http://127.0.0.1:3100/_next/static/chunks/node_modules_next_dist_client_16lnmlo._.js:2351
+[  282780ms] [ERROR] WebSocket connection to 'ws://127.0.0.1:3100/_next/webpack-hmr' failed: Error during WebSocket handshake: net::ERR_INVALID_HTTP_RESPONSE @ http://127.0.0.1:3100/_next/static/chunks/node_modules_next_dist_client_16lnmlo._.js:2351
+[  292673ms] [ERROR] WebSocket connection to 'ws://127.0.0.1:3100/_next/webpack-hmr' failed: Error during WebSocket handshake: net::ERR_INVALID_HTTP_RESPONSE @ http://127.0.0.1:3100/_next/static/chunks/node_modules_next_dist_client_16lnmlo._.js:2351
+[  301298ms] [ERROR] WebSocket connection to 'ws://127.0.0.1:3100/_next/webpack-hmr' failed: Error during WebSocket handshake: net::ERR_INVALID_HTTP_RESPONSE @ http://127.0.0.1:3100/_next/static/chunks/node_modules_next_dist_client_16lnmlo._.js:2351
+[  311703ms] [ERROR] WebSocket connection to 'ws://127.0.0.1:3100/_next/webpack-hmr' failed: Error during WebSocket handshake: net::ERR_INVALID_HTTP_RESPONSE @ http://127.0.0.1:3100/_next/static/chunks/node_modules_next_dist_client_16lnmlo._.js:2351
+[  321652ms] [ERROR] WebSocket connection to 'ws://127.0.0.1:3100/_next/webpack-hmr' failed: Error during WebSocket handshake: net::ERR_INVALID_HTTP_RESPONSE @ http://127.0.0.1:3100/_next/static/chunks/node_modules_next_dist_client_16lnmlo._.js:2351
+[  325638ms] [INFO] %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold @ http://127.0.0.1:3100/_next/static/chunks/node_modules_next_dist_1ybzpk2._.js:2489

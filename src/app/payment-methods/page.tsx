@@ -1,9 +1,10 @@
 import type { Metadata } from "next";
 import Breadcrumb from "@/components/product/Breadcrumb";
+import PaymentBrands from "@/components/ui/PaymentBrands";
 
 export const metadata: Metadata = {
   title: "Payment Availability",
-  description: "Current payment availability at The Royal Board.",
+  description: "Current payment availability at ZORVAN TRADING.",
 };
 
 export default function PaymentMethodsPage() {
@@ -14,9 +15,10 @@ export default function PaymentMethodsPage() {
       <div className="gold-divider w-24 mb-8" />
 
       <div className="bg-walnut/30 rounded-lg p-6 border border-gold/10 space-y-4 text-ivory/70 leading-relaxed">
-        <p>The Royal Board storefront is currently in preview mode. Live checkout and payment acceptance are not yet enabled.</p>
-        <p>Do not enter payment-card, bank, or wallet details on this site. No payment processor is connected and no transaction will be created.</p>
-        <p>When checkout is launched, this page will list only the payment methods that are actually available and the processors that handle them.</p>
+        <PaymentBrands />
+        <p>Pay securely by Visa, Mastercard, American Express or Discover. All prices and payments are in USD. Other displayed payment logos are for reference and do not indicate an available checkout method.</p>
+        <p>Your payment details are encrypted and processed securely. Our servers do not receive or store your full card number or security code.</p>
+        <p>A payment authorization is not the same as settlement. Your checkout page shows the verified status of your order. For questions, contact <a className="text-gold" href="mailto:support@zorvantrading.com">support@zorvantrading.com</a>.</p>
       </div>
     </div>
   );

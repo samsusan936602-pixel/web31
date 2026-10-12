@@ -1,0 +1,90 @@
+[
+  {
+    "type": "A",
+    "name": "zorvantrading.com",
+    "content": "47.253.4.131",
+    "priority": null,
+    "ttl": 1,
+    "proxied": true
+  },
+  {
+    "type": "CNAME",
+    "name": "brevo1._domainkey.zorvantrading.com",
+    "content": "b1.zorvantrading-com.dkim.brevo.com",
+    "priority": null,
+    "ttl": 1,
+    "proxied": false
+  },
+  {
+    "type": "CNAME",
+    "name": "brevo2._domainkey.zorvantrading.com",
+    "content": "b2.zorvantrading-com.dkim.brevo.com",
+    "priority": null,
+    "ttl": 1,
+    "proxied": false
+  },
+  {
+    "type": "CNAME",
+    "name": "www.zorvantrading.com",
+    "content": "zorvantrading.com",
+    "priority": null,
+    "ttl": 1,
+    "proxied": true
+  },
+  {
+    "type": "MX",
+    "name": "zorvantrading.com",
+    "content": "route3.mx.cloudflare.net",
+    "priority": 73,
+    "ttl": 1,
+    "proxied": false
+  },
+  {
+    "type": "MX",
+    "name": "zorvantrading.com",
+    "content": "route2.mx.cloudflare.net",
+    "priority": 75,
+    "ttl": 1,
+    "proxied": false
+  },
+  {
+    "type": "MX",
+    "name": "zorvantrading.com",
+    "content": "route1.mx.cloudflare.net",
+    "priority": 97,
+    "ttl": 1,
+    "proxied": false
+  },
+  {
+    "type": "TXT",
+    "name": "cf2024-1._domainkey.zorvantrading.com",
+    "content": "\"v=DKIM1; h=sha256; k=rsa; p=MIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEAiweykoi+o48IOGuP7GR3X0MOExCUDY/BCRHoWBnh3rChl7WhdyCxW3jgq1daEjPPqoi7sJvdg5hEQVsgVRQP4DcnQDVjGMbASQtrY4WmB1VebF+RPJB2ECPsEDTpeiI5ZyUAwJaVX7r6bznU67g7LvFq35yIo4sdlmtZGV+i0H4cpYH9+3JJ78k\" \"m4KXwaf9xUJCWF6nxeD+qG6Fyruw1Qlbds2r85U9dkNDVAS3gioCvELryh1TxKGiVTkg4wqHTyHfWsp7KD3WQHYJn0RyfJJu6YEmL77zonn7p2SRMvTMP3ZEXibnC9gz3nnhR6wcYL8Q7zXypKTMD58bTixDSJwIDAQAB\"",
+    "priority": null,
+    "ttl": 1,
+    "proxied": false
+  },
+  {
+    "type": "TXT",
+    "name": "_dmarc.zorvantrading.com",
+    "content": "v=DMARC1; p=none; rua=mailto:rua@dmarc.brevo.com",
+    "priority": null,
+    "ttl": 1,
+    "proxied": false
+  },
+  {
+    "type": "TXT",
+    "name": "zorvantrading.com",
+    "content": "\"v=spf1 include:_spf.mx.cloudflare.net ~all\"",
+    "priority": null,
+    "ttl": 1,
+    "proxied": false
+  },
+  {
+    "type": "TXT",
+    "name": "zorvantrading.com",
+    "content": "brevo-code:d2614e17b0c3e3ad6dcfe1ae30647de3",
+    "priority": null,
+    "ttl": 1,
+    "proxied": false
+  }
+]

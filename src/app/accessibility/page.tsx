@@ -3,14 +3,14 @@ import PolicyLayout from "@/components/layout/PolicyLayout";
 
 export const metadata: Metadata = {
   title: "Accessibility Statement",
-  description: "Accessibility commitment and ADA compliance statement for The Royal Board.",
+  description: "Accessibility commitment and ADA compliance statement for ZORVAN TRADING.",
 };
 
 export default function AccessibilityPage() {
   return (
-    <PolicyLayout title="Accessibility Statement" lastUpdated="July 30, 2026">
-      <p><strong>Effective Date:</strong> July 30, 2026</p>
-      <p>The Royal Board LLC is committed to making our website accessible to everyone, including individuals with disabilities. We strive to comply with the Americans with Disabilities Act (ADA) and the Web Content Accessibility Guidelines (WCAG) 2.1 Level AA.</p>
+    <PolicyLayout title="Accessibility Statement" lastUpdated="September 20, 2026">
+      <p><strong>Effective Date:</strong> September 20, 2026</p>
+      <p>ZORVAN TRADING LLC is committed to making our website accessible to everyone, including individuals with disabilities. We strive to comply with the Americans with Disabilities Act (ADA) and the Web Content Accessibility Guidelines (WCAG) 2.1 Level AA.</p>
 
       <h2>1. Our Commitment</h2>
       <p>We believe that all users should have equal access to our products and services. We are continuously working to improve the accessibility of our website and welcome feedback from our community.</p>
@@ -35,9 +35,8 @@ export default function AccessibilityPage() {
       <h2>5. Feedback</h2>
       <p>If you encounter any accessibility barriers or have suggestions for improvement, please contact us:</p>
       <ul>
-        <li>Email: <a href="mailto:accessibility@theroyalboard.com">accessibility@theroyalboard.com</a></li>
-        <li>Phone: (303) 555-0100</li>
-        <li>Mail: The Royal Board LLC, Attn: ADA Coordinator, 1234 Pearl Street, Denver, CO 80203, USA</li>
+        <li>Email: <a href="mailto:support@zorvantrading.com">support@zorvantrading.com</a></li>
+        <li>Mail: ZORVAN TRADING LLC, Attn: ADA Coordinator, 460 W 50 N STE 100, SALT LAKE CITY, UT 84101, USA</li>
       </ul>
       <p>We aim to respond to accessibility feedback within 3-5 business days.</p>
 

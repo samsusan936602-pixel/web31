@@ -3,8 +3,8 @@ import Breadcrumb from "@/components/product/Breadcrumb";
 import Link from "next/link";
 
 export const metadata: Metadata = {
-  title: "About The Royal Board",
-  description: "Our story — crafting timeless games for modern collectors since 2024.",
+  title: "About ZORVAN TRADING",
+  description: "Our story — crafting timeless games for modern collectors from ZORVAN TRADING LLC.",
 };
 
 export default function AboutPage() {
@@ -21,17 +21,15 @@ export default function AboutPage() {
       {/* Image */}
       <div className="relative h-[400px] rounded-lg overflow-hidden mb-12">
         {/* eslint-disable-next-line @next/next/no-img-element */}
-        <img src="/images/about/workshop.jpg" alt="The Royal Board workshop" className="w-full h-full object-cover" />
+        <img src="/images/about/workshop.jpg" alt="ZORVAN TRADING workshop" className="w-full h-full object-cover" />
         <div className="absolute inset-0 bg-gradient-to-t from-espresso/60 to-transparent" />
       </div>
 
       <div className="prose prose-invert max-w-none text-ivory/70 [&_h2]:text-gold [&_h2]:font-serif [&_h2]:text-2xl [&_h2]:mt-8 [&_h2]:mb-4 [&_p]:leading-relaxed [&_p]:mb-4">
         <h2>The Beginning</h2>
         <p>
-          Founded in Denver, Colorado, The Royal Board was born from a simple belief: that the games we play
-          should be as beautiful as the strategies they inspire. What began as a personal collection of fine
-          chess sets grew into a mission to share exceptional craftsmanship with fellow collectors, enthusiasts,
-          and families who value tradition.
+          ZORVAN TRADING LLC is a Salt Lake City, Utah-based company, registered on September 10, 2026.
+          We curate chess sets, strategy games and accessories for collectors, enthusiasts and families who value thoughtful design.
         </p>
 
         <h2>Our Philosophy</h2>
@@ -52,13 +50,13 @@ export default function AboutPage() {
         <h2>For The Modern Collector</h2>
         <p>
           Whether you are building a collection, creating a strategy room, or searching for the perfect gift,
-          The Royal Board offers curated selections that combine functionality with aesthetic excellence.
+          ZORVAN TRADING offers curated selections that combine functionality with aesthetic excellence.
           Our customers are discerning adults who appreciate fine craftsmanship and timeless design.
         </p>
 
         <h2>Our Commitment</h2>
         <p>
-          Based in Colorado and serving collectors worldwide, we are committed to exceptional customer service,
+          Based in Salt Lake City, Utah and serving collectors worldwide, we are committed to exceptional customer service,
           transparent policies, and products that stand the test of time. Every order is carefully inspected
           before shipping, and we stand behind our products with a comprehensive warranty.
         </p>

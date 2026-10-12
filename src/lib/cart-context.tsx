@@ -2,6 +2,8 @@
 
 import React, { createContext, useContext, useEffect, useState, useCallback } from "react";
 import type { CartItem, Product } from "@/types";
+import catalogue from '@/data/products.json';
+import {cartKey,defaultVariant} from './cart-lines';
 
 interface CartContextValue {
   items: CartItem[];
@@ -18,7 +20,7 @@ interface CartContextValue {
 
 const CartContext = createContext<CartContextValue | undefined>(undefined);
 
-const CART_STORAGE_KEY = "royal-board-cart";
+const CART_STORAGE_KEY = "zorvan-cart-v1";
 
 export function CartProvider({ children }: { children: React.ReactNode }) {
   const [items, setItems] = useState<CartItem[]>([]);
@@ -30,7 +32,12 @@ export function CartProvider({ children }: { children: React.ReactNode }) {
     try {
       const stored = localStorage.getItem(CART_STORAGE_KEY);
       if (stored) {
-        setItems(JSON.parse(stored));
+        const parsed=JSON.parse(stored);
+        if(Array.isArray(parsed))setItems(parsed.flatMap(item=>{
+          const product=catalogue.find(p=>p.id===item?.product?.id) as Product|undefined;
+          if(!product||!Number.isInteger(item.quantity)||item.quantity<1)return [];
+          return [{product,quantity:Math.min(99,item.quantity),selectedVariant:defaultVariant(product,item.selectedVariant)}];
+        }));
       }
     } catch {}
   }, []);
@@ -46,15 +53,17 @@ export function CartProvider({ children }: { children: React.ReactNode }) {
   const addItem = useCallback(
     (product: Product, quantity = 1, selectedVariant?: Record<string, string>) => {
       setItems((prev) => {
-        const existing = prev.find((item) => item.product.id === product.id);
+        const selected=defaultVariant(product,selectedVariant);
+        const key=cartKey({product,selectedVariant:selected});
+        const existing = prev.find((item) => cartKey(item) === key);
         if (existing) {
           return prev.map((item) =>
-            item.product.id === product.id
-              ? { ...item, quantity: item.quantity + quantity }
+            cartKey(item) === key
+              ? { ...item, quantity: Math.min(99,item.quantity + quantity) }
               : item
           );
         }
-        return [...prev, { product, quantity, selectedVariant }];
+        return [...prev, { product, quantity:Math.max(1,Math.min(99,quantity)), selectedVariant:selected }];
       });
       setIsOpen(true);
     },
@@ -62,17 +71,17 @@ export function CartProvider({ children }: { children: React.ReactNode }) {
   );
 
   const removeItem = useCallback((productId: string) => {
-    setItems((prev) => prev.filter((item) => item.product.id !== productId));
+    setItems((prev) => prev.filter((item) => cartKey(item) !== productId));
   }, []);
 
   const updateQuantity = useCallback((productId: string, quantity: number) => {
     if (quantity <= 0) {
-      setItems((prev) => prev.filter((item) => item.product.id !== productId));
+      setItems((prev) => prev.filter((item) => cartKey(item) !== productId));
       return;
     }
     setItems((prev) =>
       prev.map((item) =>
-        item.product.id === productId ? { ...item, quantity } : item
+        cartKey(item) === productId ? { ...item, quantity:Math.min(99,Math.floor(quantity)) } : item
       )
     );
   }, []);

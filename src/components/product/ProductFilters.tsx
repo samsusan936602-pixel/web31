@@ -4,7 +4,6 @@ import { useMemo, useState } from "react";
 import type { Product } from "@/types";
 import ProductCard from "./ProductCard";
 import { formatPrice } from "@/lib/utils";
-import { hasProductMedia } from "@/lib/product-media";
 
 interface ProductFiltersProps {
   products: Product[];
@@ -96,8 +95,8 @@ function FilterControls({
 }
 
 export default function ProductFilters({ products }: ProductFiltersProps) {
-  const mediaReadyProducts = useMemo(() => products.filter(hasProductMedia), [products]);
-  const priceCeiling = Math.max(...mediaReadyProducts.map((product) => product.price), 0);
+  const catalogueProducts = products;
+  const priceCeiling = Math.max(...catalogueProducts.map((product) => product.price), 0);
   const [sortBy, setSortBy] = useState<"price-asc" | "price-desc" | "rating" | "newest">("price-asc");
   const [priceRange, setPriceRange] = useState<[number, number]>([0, priceCeiling]);
   const [selectedTags, setSelectedTags] = useState<string[]>([]);
@@ -105,18 +104,18 @@ export default function ProductFilters({ products }: ProductFiltersProps) {
 
   const allTags = useMemo(() => {
     const tags = new Set<string>();
-    mediaReadyProducts.forEach((product) => product.tags.forEach((tag) => tags.add(tag)));
+    catalogueProducts.forEach((product) => product.tags.filter(tag => !/migrated|default category/i.test(tag)).forEach((tag) => tags.add(tag)));
     return Array.from(tags).slice(0, 10);
-  }, [mediaReadyProducts]);
+  }, [catalogueProducts]);
 
   const filtered = useMemo(() => {
-    let result = mediaReadyProducts.filter((product) => product.price >= priceRange[0] && product.price <= priceRange[1]);
+    let result = catalogueProducts.filter((product) => product.price >= priceRange[0] && product.price <= priceRange[1]);
     if (selectedTags.length > 0) result = result.filter((product) => product.tags.some((tag) => selectedTags.includes(tag)));
     if (sortBy === "price-asc") result = [...result].sort((a, b) => a.price - b.price);
     else if (sortBy === "price-desc") result = [...result].sort((a, b) => b.price - a.price);
     else if (sortBy === "rating") result = [...result].sort((a, b) => (b.rating || 0) - (a.rating || 0));
     return result;
-  }, [mediaReadyProducts, priceRange, selectedTags, sortBy]);
+  }, [catalogueProducts, priceRange, selectedTags, sortBy]);
 
   const controls = {
     allTags,

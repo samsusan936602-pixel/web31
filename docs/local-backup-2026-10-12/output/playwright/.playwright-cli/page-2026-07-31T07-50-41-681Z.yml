@@ -1,0 +1,229 @@
+- generic [active] [ref=e1]:
+  - generic [ref=e2]: Free Shipping on Orders Over $150 — Handcrafted For Generations
+  - banner [ref=e3]:
+    - generic [ref=e5]:
+      - link "The Royal Board" [ref=e6] [cursor=pointer]:
+        - /url: /
+        - generic [ref=e7]: The Royal
+        - generic [ref=e8]: Board
+      - navigation [ref=e9]:
+        - link "Chess Sets" [ref=e10] [cursor=pointer]:
+          - /url: /shop/chess-sets/
+        - link "Premium Games" [ref=e11] [cursor=pointer]:
+          - /url: /shop/strategy-games/
+        - link "Accessories" [ref=e12] [cursor=pointer]:
+          - /url: /shop/accessories/
+        - link "Display" [ref=e13] [cursor=pointer]:
+          - /url: /shop/display/
+        - link "Game Room" [ref=e14] [cursor=pointer]:
+          - /url: /shop/game-room/
+        - link "Gifts" [ref=e15] [cursor=pointer]:
+          - /url: /shop/gifts/
+        - link "Learn" [ref=e16] [cursor=pointer]:
+          - /url: /learn/
+        - link "About" [ref=e17] [cursor=pointer]:
+          - /url: /about/
+      - generic [ref=e18]:
+        - link "Search" [ref=e19] [cursor=pointer]:
+          - /url: /search/
+        - link "Account" [ref=e23] [cursor=pointer]:
+          - /url: /auth/login/
+        - button "Cart" [ref=e27]
+  - main [ref=e31]:
+    - generic [ref=e36]:
+      - paragraph [ref=e37]: Luxury Strategy Games & Accessories
+      - heading "Strategy Meets" [level=1] [ref=e38]
+      - heading "Craftsmanship" [level=1] [ref=e39]
+      - paragraph [ref=e40]: Premium chess sets, accessories, and collectible games for the modern collector. Handcrafted for generations.
+      - generic [ref=e41]:
+        - link "Explore Collection" [ref=e42] [cursor=pointer]:
+          - /url: /shop/chess-sets/
+        - link "Our Story" [ref=e43] [cursor=pointer]:
+          - /url: /about/
+    - generic [ref=e47]:
+      - img "Luxury study room with chess board" [ref=e49]
+      - generic [ref=e51]:
+        - paragraph [ref=e52]: Our Heritage
+        - heading "Timeless Games. Crafted For Generations." [level=2] [ref=e53]: Timeless Games.Crafted For Generations.
+        - paragraph [ref=e54]: Born from a passion for strategy and a reverence for craftsmanship, The Royal Board curates premium chess sets and collectible games for those who appreciate the finer things in life.
+        - paragraph [ref=e55]: Each piece in our collection is selected for its quality materials, artisan construction, and timeless design. From hand-turned wooden chess pieces to marble tournament sets, we source only the finest games for the modern collector.
+        - link "Discover Our Story →" [ref=e56] [cursor=pointer]:
+          - /url: /about/
+    - generic [ref=e57]:
+      - generic [ref=e58]:
+        - paragraph [ref=e59]: Explore Our Collection
+        - heading "Curated For The Discerning Player" [level=2] [ref=e60]
+      - generic [ref=e62]:
+        - link [ref=e64] [cursor=pointer]:
+          - /url: /shop/chess-sets/
+          - img "Chess Sets" [ref=e65]
+          - generic [ref=e68]:
+            - heading "Chess Sets" [level=3] [ref=e69]
+            - paragraph [ref=e70]: Handcrafted wooden & luxury chess sets
+            - text: Shop Now →
+        - link [ref=e72] [cursor=pointer]:
+          - /url: /shop/accessories/
+          - img "Accessories" [ref=e73]
+          - generic [ref=e76]:
+            - heading "Accessories" [level=3] [ref=e77]
+            - paragraph [ref=e78]: Storage, care kits & chess clocks
+            - text: Shop Now →
+        - link [ref=e80] [cursor=pointer]:
+          - /url: /shop/display/
+          - img "Display & Storage" [ref=e81]
+          - generic [ref=e84]:
+            - heading "Display & Storage" [level=3] [ref=e85]
+            - paragraph [ref=e86]: Showcase your collection in style
+            - text: Shop Now →
+        - link [ref=e88] [cursor=pointer]:
+          - /url: /shop/game-room/
+          - img "Game Room" [ref=e89]
+          - generic [ref=e92]:
+            - heading "Game Room" [level=3] [ref=e93]
+            - paragraph [ref=e94]: Create your strategy room
+            - text: Shop Now →
+    - generic [ref=e96]:
+      - paragraph [ref=e97]: Handpicked For You
+      - heading "Featured Collection" [level=2] [ref=e98]
+    - generic [ref=e108]:
+      - paragraph [ref=e109]: The Perfect Gift
+      - heading "A Gift That Spans Generations" [level=2] [ref=e110]
+      - paragraph [ref=e111]: Whether for Father's Day, an anniversary, or retirement, a handcrafted chess set is more than a gift — it's a tradition. Explore our curated gift bundles.
+      - link "Shop Gifts" [ref=e113] [cursor=pointer]:
+        - /url: /shop/gifts/
+    - generic [ref=e115]:
+      - generic [ref=e116]:
+        - paragraph [ref=e117]: Create Your Space
+        - heading "Build Your Strategy Room" [level=2] [ref=e118]: Build YourStrategy Room
+        - paragraph [ref=e119]: Transform your study, office, or library into a refined game room. From chess table accessories to wall displays, we help you create a space worthy of your collection.
+        - paragraph [ref=e120]: Discover display stands, storage solutions, and decor that elevate the art of play.
+        - link "Explore Game Room →" [ref=e121] [cursor=pointer]:
+          - /url: /shop/game-room/
+      - img "Luxury game room with chess board" [ref=e123]
+    - generic [ref=e126]:
+      - generic [ref=e127]:
+        - paragraph [ref=e128]: What Our Collectors Say
+        - heading "Trusted By Discerning Players" [level=2] [ref=e129]
+      - generic [ref=e131]:
+        - generic [ref=e132]:
+          - paragraph [ref=e144]: “The craftsmanship of my walnut chess set is extraordinary. It has become the centerpiece of my study — a true heirloom piece.”
+          - generic [ref=e145]:
+            - paragraph [ref=e146]: Richard M.
+            - paragraph [ref=e147]: Collector, New York
+        - generic [ref=e148]:
+          - paragraph [ref=e160]: “I bought this as a retirement gift to myself. Now my grandchildren and I play every Sunday. It's more than a chess set — it's a tradition.”
+          - generic [ref=e161]:
+            - paragraph [ref=e162]: James T.
+            - paragraph [ref=e163]: Father & Grandfather, Colorado
+        - generic [ref=e164]:
+          - paragraph [ref=e176]: “I source pieces for my clients' libraries and game rooms. The Royal Board consistently delivers museum-quality sets that impress.”
+          - generic [ref=e177]:
+            - paragraph [ref=e178]: David K.
+            - paragraph [ref=e179]: Interior Designer, California
+  - contentinfo [ref=e180]:
+    - generic [ref=e183]:
+      - generic [ref=e184]:
+        - heading "Join The Royal Circle" [level=3] [ref=e185]
+        - paragraph [ref=e186]: Exclusive offers, new arrivals, and collector insights.
+      - generic [ref=e187]:
+        - textbox "Your email address" [ref=e188]
+        - button "Subscribe" [ref=e189]
+    - generic [ref=e191]:
+      - generic [ref=e192]:
+        - link "The Royal Board" [ref=e193] [cursor=pointer]:
+          - /url: /
+          - generic [ref=e194]: The Royal
+          - generic [ref=e195]: Board
+        - paragraph [ref=e196]: Timeless Games. Crafted For Generations.
+        - paragraph [ref=e197]:
+          - text: The Royal Board LLC1234 Pearl StreetDenver, CO 80203, USA
+          - link "hello@theroyalboard.com" [ref=e198] [cursor=pointer]:
+            - /url: mailto:hello@theroyalboard.com
+      - generic [ref=e199]:
+        - heading "Shop" [level=4] [ref=e200]
+        - list [ref=e201]:
+          - listitem [ref=e202]:
+            - link "Chess Sets" [ref=e203] [cursor=pointer]:
+              - /url: /shop/chess-sets/
+          - listitem [ref=e204]:
+            - link "Accessories" [ref=e205] [cursor=pointer]:
+              - /url: /shop/accessories/
+          - listitem [ref=e206]:
+            - link "Display & Storage" [ref=e207] [cursor=pointer]:
+              - /url: /shop/display/
+          - listitem [ref=e208]:
+            - link "Premium Games" [ref=e209] [cursor=pointer]:
+              - /url: /shop/strategy-games/
+          - listitem [ref=e210]:
+            - link "Game Room" [ref=e211] [cursor=pointer]:
+              - /url: /shop/game-room/
+          - listitem [ref=e212]:
+            - link "Gifts" [ref=e213] [cursor=pointer]:
+              - /url: /shop/gifts/
+      - generic [ref=e214]:
+        - heading "Learn" [level=4] [ref=e215]
+        - list [ref=e216]:
+          - listitem [ref=e217]:
+            - link "Chess Guide" [ref=e218] [cursor=pointer]:
+              - /url: /learn/chess-guide/
+          - listitem [ref=e219]:
+            - link "Care Guide" [ref=e220] [cursor=pointer]:
+              - /url: /learn/care-guide/
+          - listitem [ref=e221]:
+            - link "Collection Ideas" [ref=e222] [cursor=pointer]:
+              - /url: /learn/collection-ideas/
+          - listitem [ref=e223]:
+            - link "About Us" [ref=e224] [cursor=pointer]:
+              - /url: /about/
+          - listitem [ref=e225]:
+            - link "FAQ" [ref=e226] [cursor=pointer]:
+              - /url: /faq/
+      - generic [ref=e227]:
+        - heading "Customer Service" [level=4] [ref=e228]
+        - list [ref=e229]:
+          - listitem [ref=e230]:
+            - link "Contact Us" [ref=e231] [cursor=pointer]:
+              - /url: /contact/
+          - listitem [ref=e232]:
+            - link "Track Your Order" [ref=e233] [cursor=pointer]:
+              - /url: /track-order/
+          - listitem [ref=e234]:
+            - link "Shipping Policy" [ref=e235] [cursor=pointer]:
+              - /url: /shipping-policy/
+          - listitem [ref=e236]:
+            - link "Return Policy" [ref=e237] [cursor=pointer]:
+              - /url: /return-policy/
+          - listitem [ref=e238]:
+            - link "Warranty" [ref=e239] [cursor=pointer]:
+              - /url: /warranty/
+          - listitem [ref=e240]:
+            - link "Payment Methods" [ref=e241] [cursor=pointer]:
+              - /url: /payment-methods/
+      - generic [ref=e242]:
+        - heading "Legal" [level=4] [ref=e243]
+        - list [ref=e244]:
+          - listitem [ref=e245]:
+            - link "Privacy Policy" [ref=e246] [cursor=pointer]:
+              - /url: /privacy-policy/
+          - listitem [ref=e247]:
+            - link "Terms of Service" [ref=e248] [cursor=pointer]:
+              - /url: /terms-of-service/
+          - listitem [ref=e249]:
+            - link "Cookie Policy" [ref=e250] [cursor=pointer]:
+              - /url: /cookie-policy/
+          - listitem [ref=e251]:
+            - link "Accessibility" [ref=e252] [cursor=pointer]:
+              - /url: /accessibility/
+    - generic [ref=e255]:
+      - paragraph [ref=e256]: © 2026 The Royal Board LLC. All rights reserved.
+      - generic [ref=e257]:
+        - img "Visa" [ref=e259]
+        - img "Mastercard" [ref=e263]
+        - img "American Express" [ref=e269]
+        - img "Discover" [ref=e273]:
+          - generic [ref=e276]: DISCOVER
+        - img "PayPal" [ref=e278]
+        - img "Apple Pay" [ref=e283]:
+          - generic [ref=e286]: Pay
+        - img "Google Pay" [ref=e288]:
+          - generic [ref=e292]: Pay

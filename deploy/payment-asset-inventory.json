@@ -1,0 +1,42 @@
+{
+  "otherResources": [
+    {
+      "purpose": "Fonts only",
+      "url": "https://fonts.googleapis.com/",
+      "id": "google-font-css",
+      "handlesCardData": false
+    },
+    {
+      "purpose": "Fonts only",
+      "url": "https://fonts.gstatic.com/",
+      "id": "google-font-files",
+      "handlesCardData": false
+    },
+    {
+      "location": "Same-origin local images and inline SVG",
+      "id": "product-images-and-payment-icons",
+      "handlesCardData": false
+    }
+  ],
+  "assets": [
+    {
+      "url": "https://js.authorize.net/v1/Accept.js",
+      "id": "accept-sdk",
+      "purpose": "Browser card-data tokenization",
+      "transport": "HTTPS",
+      "handlesCardData": true,
+      "sha256": "9f4501c6e024ec5ecc8ec86d5a09b9e603e226ab83149c8f481708bffcbd3f8e",
+      "observedAt": "2026-10-12T11:20:57.3228049Z"
+    },
+    {
+      "url": "https://js.authorize.net/v1/AcceptCore.js",
+      "purpose": "Provider SDK dependency and tokenization transport",
+      "id": "accept-core",
+      "sha256": "79ec52f0ce86fb27c47d1f860ba62d34ad5fe6cd3778ee0952ac698f52096e81",
+      "observedAt": "2026-10-12T11:17:18.5163585Z",
+      "transport": "HTTPS",
+      "handlesCardData": true
+    }
+  ],
+  "reviewDate": "2026-10-12"
+}

@@ -32,7 +32,7 @@ export const productService = {
       }
       return await apiClient<Product[]>(`/api/products?${params.toString()}`);
     } catch {
-      // Mock mode — filter locally
+      // The local catalogue is the source of truth for this static deployment.
       let products = loadProductsFromJson();
       if (filters?.category) {
         products = products.filter((p) => p.category === filters.category);

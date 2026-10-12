@@ -1,0 +1,234 @@
+
+> web31@0.1.0 dev
+> next dev --port 3100
+
+▲ Next.js 16.2.12 (Turbopack)
+- Local:         http://localhost:3100
+- Network:       http://172.28.0.1:3100
+✓ Ready in 2.9s
+
+⨯ ./src/app/globals.css:1340:8
+Parsing CSS source code failed
+  [90m1338 |[0m   }
+  [90m1339 |[0m }
+[31m[1m>[0m [90m1340 |[0m @[36mimport[0m url([32m"https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@300;400;50...[0m
+  [90m     |[0m        [31m[1m^[0m
+  [90m1341 |[0m :root {
+  [90m1342 |[0m   --background: #[35m1[0m[33mA0F0A[0m;
+  [90m1343 |[0m   --foreground: #[33mF5F0E1[0m;
+
+@import rules must precede all rules aside from @charset and @layer statements
+
+Generated code of PostCSS transform of file content of src/app/globals.css:
+./src/app/globals.css:1340:8
+  [90m1338 |[0m   }
+  [90m1339 |[0m }
+[31m[1m>[0m [90m1340 |[0m @[36mimport[0m url([32m"https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@300;400;50...[0m
+  [90m     |[0m        [31m[1m^[0m
+  [90m1341 |[0m :root {
+  [90m1342 |[0m   --background: #[35m1[0m[33mA0F0A[0m;
+  [90m1343 |[0m   --foreground: #[33mF5F0E1[0m;
+
+Import trace:
+  Client Component Browser:
+    ./src/app/globals.css [Client Component Browser]
+    ./src/app/layout.tsx [Server Component]
+
+
+○ Compiling /_error ...
+ GET / 500 in 7.4s (next.js: 6.8s, application-code: 576ms)
+⚠ Blocked cross-origin request to Next.js dev resource /_next/webpack-hmr from "127.0.0.1".
+Cross-origin access to Next.js dev resources is blocked by default for safety.
+
+To allow this host in development, add it to "allowedDevOrigins" in next.config.js and restart the dev server:
+
+// next.config.js
+module.exports = {
+  allowedDevOrigins: ['127.0.0.1'],
+}
+
+Read more: https://nextjs.org/docs/app/api-reference/config/next-config-js/allowedDevOrigins
+⚠ Blocked cross-origin request to Next.js dev resource /__nextjs_original-stack-frames from "127.0.0.1".
+Cross-origin access to Next.js dev resources is blocked by default for safety.
+
+To allow this host in development, add it to "allowedDevOrigins" in next.config.js and restart the dev server:
+
+// next.config.js
+module.exports = {
+  allowedDevOrigins: ['127.0.0.1'],
+}
+
+Read more: https://nextjs.org/docs/app/api-reference/config/next-config-js/allowedDevOrigins
+⨯ ./src/app/globals.css:1340:8
+Parsing CSS source code failed
+  [90m1338 |[0m   }
+  [90m1339 |[0m }
+[31m[1m>[0m [90m1340 |[0m @[36mimport[0m url([32m"https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@300;400;50...[0m
+  [90m     |[0m        [31m[1m^[0m
+  [90m1341 |[0m :root {
+  [90m1342 |[0m   --background: #[35m1[0m[33mA0F0A[0m;
+  [90m1343 |[0m   --foreground: #[33mF5F0E1[0m;
+
+@import rules must precede all rules aside from @charset and @layer statements
+
+Generated code of PostCSS transform of file content of src/app/globals.css:
+./src/app/globals.css:1340:8
+  [90m1338 |[0m   }
+  [90m1339 |[0m }
+[31m[1m>[0m [90m1340 |[0m @[36mimport[0m url([32m"https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@300;400;50...[0m
+  [90m     |[0m        [31m[1m^[0m
+  [90m1341 |[0m :root {
+  [90m1342 |[0m   --background: #[35m1[0m[33mA0F0A[0m;
+  [90m1343 |[0m   --foreground: #[33mF5F0E1[0m;
+
+Import trace:
+  Client Component Browser:
+    ./src/app/globals.css [Client Component Browser]
+    ./src/app/layout.tsx [Server Component]
+
+
+ GET / 500 in 565ms (next.js: 516ms, application-code: 49ms)
+⨯ ./src/app/globals.css:1340:8
+Parsing CSS source code failed
+  [90m1338 |[0m   }
+  [90m1339 |[0m }
+[31m[1m>[0m [90m1340 |[0m @[36mimport[0m url([32m"https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@300;400;50...[0m
+  [90m     |[0m        [31m[1m^[0m
+  [90m1341 |[0m :root {
+  [90m1342 |[0m   --background: #[35m1[0m[33mA0F0A[0m;
+  [90m1343 |[0m   --foreground: #[33mF5F0E1[0m;
+
+@import rules must precede all rules aside from @charset and @layer statements
+
+Generated code of PostCSS transform of file content of src/app/globals.css:
+./src/app/globals.css:1340:8
+  [90m1338 |[0m   }
+  [90m1339 |[0m }
+[31m[1m>[0m [90m1340 |[0m @[36mimport[0m url([32m"https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@300;400;50...[0m
+  [90m     |[0m        [31m[1m^[0m
+  [90m1341 |[0m :root {
+  [90m1342 |[0m   --background: #[35m1[0m[33mA0F0A[0m;
+  [90m1343 |[0m   --foreground: #[33mF5F0E1[0m;
+
+Import trace:
+  Client Component Browser:
+    ./src/app/globals.css [Client Component Browser]
+    ./src/app/layout.tsx [Server Component]
+
+
+ GET / 500 in 532ms (next.js: 298ms, application-code: 234ms)
+⨯ ./src/app/globals.css:1340:8
+Parsing CSS source code failed
+  [90m1338 |[0m   }
+  [90m1339 |[0m }
+[31m[1m>[0m [90m1340 |[0m @[36mimport[0m url([32m"https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@300;400;50...[0m
+  [90m     |[0m        [31m[1m^[0m
+  [90m1341 |[0m :root {
+  [90m1342 |[0m   --background: #[35m1[0m[33mA0F0A[0m;
+  [90m1343 |[0m   --foreground: #[33mF5F0E1[0m;
+
+@import rules must precede all rules aside from @charset and @layer statements
+
+Generated code of PostCSS transform of file content of src/app/globals.css:
+./src/app/globals.css:1340:8
+  [90m1338 |[0m   }
+  [90m1339 |[0m }
+[31m[1m>[0m [90m1340 |[0m @[36mimport[0m url([32m"https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@300;400;50...[0m
+  [90m     |[0m        [31m[1m^[0m
+  [90m1341 |[0m :root {
+  [90m1342 |[0m   --background: #[35m1[0m[33mA0F0A[0m;
+  [90m1343 |[0m   --foreground: #[33mF5F0E1[0m;
+
+Import trace:
+  Client Component Browser:
+    ./src/app/globals.css [Client Component Browser]
+    ./src/app/layout.tsx [Server Component]
+
+
+ GET / 500 in 156ms (next.js: 106ms, application-code: 50ms)
+⨯ ./src/app/globals.css:1340:8
+Parsing CSS source code failed
+  [90m1338 |[0m   }
+  [90m1339 |[0m }
+[31m[1m>[0m [90m1340 |[0m @[36mimport[0m url([32m"https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@300;400;50...[0m
+  [90m     |[0m        [31m[1m^[0m
+  [90m1341 |[0m :root {
+  [90m1342 |[0m   --background: #[35m1[0m[33mA0F0A[0m;
+  [90m1343 |[0m   --foreground: #[33mF5F0E1[0m;
+
+@import rules must precede all rules aside from @charset and @layer statements
+
+Generated code of PostCSS transform of file content of src/app/globals.css:
+./src/app/globals.css:1340:8
+  [90m1338 |[0m   }
+  [90m1339 |[0m }
+[31m[1m>[0m [90m1340 |[0m @[36mimport[0m url([32m"https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@300;400;50...[0m
+  [90m     |[0m        [31m[1m^[0m
+  [90m1341 |[0m :root {
+  [90m1342 |[0m   --background: #[35m1[0m[33mA0F0A[0m;
+  [90m1343 |[0m   --foreground: #[33mF5F0E1[0m;
+
+Import trace:
+  Client Component Browser:
+    ./src/app/globals.css [Client Component Browser]
+    ./src/app/layout.tsx [Server Component]
+
+
+ GET / 500 in 192ms (next.js: 106ms, application-code: 86ms)
+✓ Compiled in 821ms
+ GET / 200 in 2.9s (next.js: 1539ms, application-code: 1351ms)
+ GET / 200 in 468ms (next.js: 25ms, application-code: 443ms)
+ GET / 200 in 808ms (next.js: 12ms, application-code: 797ms)
+ GET /images/products/RB-CS-S008-1.jpg 404 in 2.7s (next.js: 655ms, application-code: 1995ms)
+ GET /images/products/RB-CS-S002-1.jpg 404 in 2.7s (next.js: 448ms, application-code: 2.2s)
+ GET /images/products/RB-CS-S001-1.jpg 404 in 2.7s (next.js: 173ms, application-code: 2.5s)
+ GET /images/products/RB-CS-S009-1.jpg 404 in 2.7s (next.js: 1876ms, application-code: 802ms)
+○ Compiling /shop ...
+ GET /images/products/RB-SG-S005-1.jpg 404 in 573ms (next.js: 37ms, application-code: 537ms)
+ GET /images/products/RB-SG-S004-1.jpg 404 in 457ms (next.js: 39ms, application-code: 418ms)
+ GET /images/products/RB-SG-S003-1.jpg 404 in 252ms (next.js: 47ms, application-code: 204ms)
+ GET /shop/ 200 in 5.9s (next.js: 3.6s, application-code: 2.3s)
+ GET /images/products/RB-CS-S011-3.jpg 404 in 2.1s (next.js: 30ms, application-code: 2.0s)
+ GET /images/products/RB-GR-S005-1.jpg 404 in 2.2s (next.js: 50ms, application-code: 2.1s)
+ GET /images/products/RB-A-S015-1.jpg 404 in 2.6s (next.js: 484ms, application-code: 2.1s)
+ GET /images/products/RB-GR-S004-1.jpg 404 in 2.7s (next.js: 1022ms, application-code: 1636ms)
+ GET /images/products/RB-D-S001-1.jpg 404 in 929ms (next.js: 146ms, application-code: 783ms)
+ GET /images/products/RB-CS-S010-1.jpg 404 in 1199ms (next.js: 308ms, application-code: 891ms)
+ GET /images/products/RB-A-S014-1.jpg 404 in 692ms (next.js: 70ms, application-code: 622ms)
+ GET /images/products/RB-CS-S009-1.jpg 404 in 2.5s (next.js: 154ms, application-code: 2.3s)
+ GET /images/products/RB-A-S013-1.jpg 404 in 2.5s (next.js: 751ms, application-code: 1712ms)
+ GET /images/products/RB-G-005-1.jpg 404 in 3.6s (next.js: 234ms, application-code: 3.4s)
+[browser] Encountered two children with the same key, `RB-CS-S014`. Keys should be unique so that components maintain their identity across updates. Non-unique keys may cause children to be duplicated and/or omitted — the behavior is unsupported and could change in a future version. 
+[browser] Encountered two children with the same key, `RB-CS-S015`. Keys should be unique so that components maintain their identity across updates. Non-unique keys may cause children to be duplicated and/or omitted — the behavior is unsupported and could change in a future version. 
+ GET /images/products/RB-CS-S008-1.jpg 404 in 3.2s (next.js: 81ms, application-code: 3.1s)
+ GET /images/products/RB-A-S012-1.jpg 404 in 3.2s (next.js: 1685ms, application-code: 1533ms)
+ GET /images/products/RB-G-002-1.jpg 404 in 1622ms (next.js: 142ms, application-code: 1480ms)
+ GET /images/products/RB-CS-S007-1.jpg 404 in 1878ms (next.js: 546ms, application-code: 1332ms)
+ GET /images/products/RB-A-S011-1.jpg 404 in 921ms (next.js: 169ms, application-code: 751ms)
+ GET /images/products/RB-CS-S006-1.jpg 404 in 1997ms (next.js: 363ms, application-code: 1634ms)
+ GET /images/products/RB-A-S010-1.jpg 404 in 2.0s (next.js: 284ms, application-code: 1723ms)
+ GET /images/products/RB-G-001-1.jpg 404 in 2.0s (next.js: 117ms, application-code: 1902ms)
+ GET /images/products/RB-SG-S002-1.jpg 404 in 2.0s (next.js: 921ms, application-code: 1094ms)
+ GET /images/products/RB-A-S009-1.jpg 404 in 1981ms (next.js: 1089ms, application-code: 892ms)
+ GET /images/products/RB-CS-S005-1.jpg 404 in 1073ms (next.js: 518ms, application-code: 555ms)
+ GET /images/products/RB-A-S008-1.jpg 404 in 2.2s (next.js: 193ms, application-code: 1990ms)
+ GET /images/products/RB-G-003-1.jpg 404 in 2.2s (next.js: 74ms, application-code: 2.1s)
+ GET /images/products/RB-SG-S001-1.jpg 404 in 2.2s (next.js: 314ms, application-code: 1908ms)
+ GET /images/products/RB-GR-S003-1.jpg 404 in 634ms (next.js: 158ms, application-code: 476ms)
+ GET /images/products/RB-G-004-1.jpg 404 in 2.2s (next.js: 111ms, application-code: 2.1s)
+ GET /images/products/RB-CS-S004-1.jpg 404 in 2.2s (next.js: 443ms, application-code: 1771ms)
+ GET /images/products/RB-A-S007-1.jpg 404 in 2.2s (next.js: 312ms, application-code: 1915ms)
+ GET /images/products/RB-A-S006-1.jpg 404 in 1984ms (next.js: 1112ms, application-code: 872ms)
+ GET /images/products/RB-G-006-1.jpg 404 in 1276ms (next.js: 459ms, application-code: 817ms)
+ GET /images/products/RB-A-S001-1.jpg 404 in 2.3s (next.js: 94ms, application-code: 2.2s)
+ GET /images/products/RB-GR-S002-1.jpg 404 in 2.7s (next.js: 372ms, application-code: 2.3s)
+ GET /images/products/RB-CS-S001-1.jpg 404 in 2.7s (next.js: 890ms, application-code: 1769ms)
+ GET /images/products/RB-A-S005-1.jpg 404 in 2.7s (next.js: 791ms, application-code: 1886ms)
+ GET /images/products/RB-CS-S003-1.jpg 404 in 2.2s (next.js: 986ms, application-code: 1205ms)
+ GET /images/products/RB-A-S004-1.jpg 404 in 744ms (next.js: 192ms, application-code: 552ms)
+ GET /images/products/RB-CS-S002-1.jpg 404 in 3.9s (next.js: 373ms, application-code: 3.5s)
+ GET /images/products/RB-A-S003-1.jpg 404 in 3.9s (next.js: 98ms, application-code: 3.8s)
+ GET /images/products/RB-A-S002-1.jpg 404 in 3.9s (next.js: 1595ms, application-code: 2.3s)
+ GET /images/products/RB-G-S001-1.jpg 404 in 3.9s (next.js: 1364ms, application-code: 2.6s)
+ GET /images/products/RB-GR-S001-1.jpg 404 in 3.6s (next.js: 2.9s, application-code: 768ms)
+[?25h

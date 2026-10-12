@@ -1,0 +1,218 @@
+- generic [active] [ref=e1]:
+  - generic [ref=e2]: Free Shipping on Orders Over $150 — Handcrafted For Generations
+  - banner [ref=e3]:
+    - generic [ref=e5]:
+      - button "Menu" [ref=e6]
+      - link "The Royal Board" [ref=e8] [cursor=pointer]:
+        - /url: /
+        - generic [ref=e9]: The Royal
+        - generic [ref=e10]: Board
+      - button "Cart" [ref=e12]
+  - main [ref=e16]:
+    - generic [ref=e817]:
+      - navigation [ref=e818]:
+        - link "Home" [ref=e820] [cursor=pointer]:
+          - /url: /
+        - link "chess-sets" [ref=e824] [cursor=pointer]:
+          - /url: /shop/chess-sets/
+        - generic [ref=e827]: "DEAL ITEM: 20\" Tournament No 6 Chess Set with Double Queens"
+      - generic [ref=e829]:
+        - 'img "DEAL ITEM: 20\" Tournament No 6 Chess Set with Double Queens" [ref=e832]'
+        - generic [ref=e833]:
+          - generic [ref=e834]: 4.4 (5 reviews)
+          - 'heading "DEAL ITEM: 20\" Tournament No 6 Chess Set with Double Queens" [level=1] [ref=e847]'
+          - generic [ref=e848]: $89.00
+          - paragraph [ref=e850]: "Hinges slightly loose. Otherwise very nice condition. About Deal Items: Deal items are products that may be new, slightly used, or in some way not suitable as a regular price product. Products may become deal items for any reason, box damage, not regular stock, imperfect, or very slight damage. Some"
+          - generic [ref=e851]:
+            - paragraph [ref=e852]: Edition
+            - generic [ref=e853]:
+              - button "Standard" [ref=e854]
+              - button "Collector" [ref=e855]
+          - generic [ref=e856]:
+            - generic [ref=e857]:
+              - button [ref=e858]
+              - generic [ref=e860]: "1"
+              - button [ref=e861]
+            - button "Add to Cart" [ref=e863]
+          - generic [ref=e867]:
+            - heading "Specifications" [level=3] [ref=e868]
+            - generic [ref=e869]:
+              - generic [ref=e870]:
+                - term [ref=e871]: Material
+                - definition [ref=e872]: Open Box
+              - generic [ref=e873]:
+                - term [ref=e874]: Dimensions
+                - definition [ref=e875]: 20 x 20 x 0.75 inches (Tournament Size)
+              - generic [ref=e876]:
+                - term [ref=e877]: Weight
+                - definition [ref=e878]: 3-6 lbs
+              - generic [ref=e879]:
+                - term [ref=e880]: Wood Type
+                - definition [ref=e881]: N/A
+              - generic [ref=e882]:
+                - term [ref=e883]: Color
+                - definition [ref=e884]: As shown
+              - generic [ref=e885]:
+                - term [ref=e886]: Piece Count
+                - definition [ref=e887]: "32"
+          - generic [ref=e888]:
+            - generic [ref=e889]:
+              - paragraph [ref=e890]: Shipping
+              - paragraph [ref=e891]: Free over $150
+            - generic [ref=e892]:
+              - paragraph [ref=e893]: Returns
+              - paragraph [ref=e894]: 7-day policy
+            - generic [ref=e895]:
+              - paragraph [ref=e896]: Warranty
+              - paragraph [ref=e897]: 1-year limited
+      - generic [ref=e898]:
+        - heading "You May Also Like" [level=2] [ref=e899]
+        - generic [ref=e901]:
+          - generic [ref=e902]:
+            - link "Sale Featured" [ref=e903] [cursor=pointer]:
+              - /url: /product/the-2026-sinquefield-cup-official-series-chess-pieces-dgt-enabled/
+              - generic [ref=e904]: Sale
+              - generic [ref=e905]: Featured
+            - generic [ref=e906]:
+              - generic [ref=e907]: (28)
+              - link [ref=e920] [cursor=pointer]:
+                - /url: /product/the-2026-sinquefield-cup-official-series-chess-pieces-dgt-enabled/
+                - heading "The 2026 Sinquefield Cup Official Series Chess Pieces - DGT-Enabled" [level=3] [ref=e921]
+              - generic [ref=e922]:
+                - generic [ref=e923]: $749.00$899.00
+                - button "Add to cart" [ref=e924]
+          - generic [ref=e928]:
+            - 'link "The Natural - Sydney Gruber Painted 20\" Large Kings Chess Set #15 Sale Featured" [ref=e929] [cursor=pointer]':
+              - /url: /product/the-natural-sydney-gruber-painted-20-large-kings-chess-set-15/
+              - 'img "The Natural - Sydney Gruber Painted 20\" Large Kings Chess Set #15" [ref=e930]'
+              - generic [ref=e931]: Sale
+              - generic [ref=e932]: Featured
+            - generic [ref=e933]:
+              - generic [ref=e934]: (60)
+              - link [ref=e947] [cursor=pointer]:
+                - /url: /product/the-natural-sydney-gruber-painted-20-large-kings-chess-set-15/
+                - 'heading "The Natural - Sydney Gruber Painted 20\" Large Kings Chess Set #15" [level=3] [ref=e948]'
+              - generic [ref=e949]:
+                - generic [ref=e950]: $970.00$1,164.00
+                - button "Add to cart" [ref=e951]
+          - generic [ref=e955]:
+            - link "Chess Set Stainless Steel CHICAGO Edition with Chicago Wood Map Board Sale" [ref=e956] [cursor=pointer]:
+              - /url: /product/chess-set-stainless-steel-chicago-edition-with-chicago-wood-map-board/
+              - img "Chess Set Stainless Steel CHICAGO Edition with Chicago Wood Map Board" [ref=e957]
+              - generic [ref=e958]: Sale
+            - generic [ref=e959]:
+              - generic [ref=e960]: (8)
+              - link [ref=e973] [cursor=pointer]:
+                - /url: /product/chess-set-stainless-steel-chicago-edition-with-chicago-wood-map-board/
+                - heading "Chess Set Stainless Steel CHICAGO Edition with Chicago Wood Map Board" [level=3] [ref=e974]
+              - generic [ref=e975]:
+                - generic [ref=e976]: $775.00$930.00
+                - button "Add to cart" [ref=e977]
+          - generic [ref=e981]:
+            - link "Sale" [ref=e982] [cursor=pointer]:
+              - /url: /product/the-2026-sinquefield-cup-players-edition-series-chess-pieces/
+            - generic [ref=e984]:
+              - generic [ref=e985]: (9)
+              - link [ref=e998] [cursor=pointer]:
+                - /url: /product/the-2026-sinquefield-cup-players-edition-series-chess-pieces/
+                - heading "The 2026 Sinquefield Cup Player's Edition Series Chess Pieces" [level=3] [ref=e999]
+              - generic [ref=e1000]:
+                - generic [ref=e1001]: $519.00$623.00
+                - button "Add to cart" [ref=e1002]
+  - contentinfo [ref=e740]:
+    - generic [ref=e743]:
+      - generic [ref=e744]:
+        - heading "Join The Royal Circle" [level=3] [ref=e745]
+        - paragraph [ref=e746]: Collector news and new arrivals, coming with our email service.
+      - paragraph [ref=e747]: Newsletter enrollment will open with our email service.
+    - generic [ref=e749]:
+      - generic [ref=e750]:
+        - link "The Royal Board" [ref=e751] [cursor=pointer]:
+          - /url: /
+          - generic [ref=e752]: The Royal
+          - generic [ref=e753]: Board
+        - paragraph [ref=e754]: Timeless Games. Crafted For Generations.
+        - paragraph [ref=e755]:
+          - text: The Royal Board LLC1234 Pearl StreetDenver, CO 80203, USA
+          - link "hello@theroyalboard.com" [ref=e756] [cursor=pointer]:
+            - /url: mailto:hello@theroyalboard.com
+      - generic [ref=e757]:
+        - heading "Shop" [level=4] [ref=e758]
+        - list [ref=e759]:
+          - listitem [ref=e760]:
+            - link "Chess Sets" [ref=e761] [cursor=pointer]:
+              - /url: /shop/chess-sets/
+          - listitem [ref=e762]:
+            - link "Accessories" [ref=e763] [cursor=pointer]:
+              - /url: /shop/accessories/
+          - listitem [ref=e764]:
+            - link "Display & Storage" [ref=e765] [cursor=pointer]:
+              - /url: /shop/display/
+          - listitem [ref=e766]:
+            - link "Premium Games" [ref=e767] [cursor=pointer]:
+              - /url: /shop/strategy-games/
+          - listitem [ref=e768]:
+            - link "Game Room" [ref=e769] [cursor=pointer]:
+              - /url: /shop/game-room/
+          - listitem [ref=e770]:
+            - link "Gifts" [ref=e771] [cursor=pointer]:
+              - /url: /shop/gifts/
+      - generic [ref=e772]:
+        - heading "Learn" [level=4] [ref=e773]
+        - list [ref=e774]:
+          - listitem [ref=e775]:
+            - link "Chess Guide" [ref=e776] [cursor=pointer]:
+              - /url: /learn/chess-guide/
+          - listitem [ref=e777]:
+            - link "Care Guide" [ref=e778] [cursor=pointer]:
+              - /url: /learn/care-guide/
+          - listitem [ref=e779]:
+            - link "Collection Ideas" [ref=e780] [cursor=pointer]:
+              - /url: /learn/collection-ideas/
+          - listitem [ref=e781]:
+            - link "About Us" [ref=e782] [cursor=pointer]:
+              - /url: /about/
+          - listitem [ref=e783]:
+            - link "FAQ" [ref=e784] [cursor=pointer]:
+              - /url: /faq/
+      - generic [ref=e785]:
+        - heading "Customer Service" [level=4] [ref=e786]
+        - list [ref=e787]:
+          - listitem [ref=e788]:
+            - link "Contact Us" [ref=e789] [cursor=pointer]:
+              - /url: /contact/
+          - listitem [ref=e790]:
+            - link "Track Your Order" [ref=e791] [cursor=pointer]:
+              - /url: /track-order/
+          - listitem [ref=e792]:
+            - link "Shipping Policy" [ref=e793] [cursor=pointer]:
+              - /url: /shipping-policy/
+          - listitem [ref=e794]:
+            - link "Return Policy" [ref=e795] [cursor=pointer]:
+              - /url: /return-policy/
+          - listitem [ref=e796]:
+            - link "Warranty" [ref=e797] [cursor=pointer]:
+              - /url: /warranty/
+          - listitem [ref=e798]:
+            - link "Payment Methods" [ref=e799] [cursor=pointer]:
+              - /url: /payment-methods/
+      - generic [ref=e800]:
+        - heading "Legal" [level=4] [ref=e801]
+        - list [ref=e802]:
+          - listitem [ref=e803]:
+            - link "Privacy Policy" [ref=e804] [cursor=pointer]:
+              - /url: /privacy-policy/
+          - listitem [ref=e805]:
+            - link "Terms of Service" [ref=e806] [cursor=pointer]:
+              - /url: /terms-of-service/
+          - listitem [ref=e807]:
+            - link "Cookie Policy" [ref=e808] [cursor=pointer]:
+              - /url: /cookie-policy/
+          - listitem [ref=e809]:
+            - link "Accessibility" [ref=e810] [cursor=pointer]:
+              - /url: /accessibility/
+    - generic [ref=e813]:
+      - paragraph [ref=e814]: © 2026 The Royal Board LLC. All rights reserved.
+      - link "Payment availability" [ref=e815] [cursor=pointer]:
+        - /url: /payment-methods/
+  - alert [ref=e816]: "DEAL ITEM: 20\" Tournament No 6 Chess Set with Double Queens | The Royal Board"

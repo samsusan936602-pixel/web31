@@ -1,0 +1,4 @@
+[    2373ms] [ERROR] Failed to load resource: the server responded with a status of 404 (Not Found) @ http://localhost:4173/shop/chess-sets/__next.shop.chess-sets.txt?_rsc=FE5D7KPrE2Yr4-OC:0
+[    2621ms] [ERROR] Failed to load resource: the server responded with a status of 404 (Not Found) @ http://localhost:4173/shop/chess-sets/__next.shop.chess-sets.__PAGE__.txt?_rsc=mHg4UOsYBQLJyk3I:0
+[    2853ms] [ERROR] Failed to load resource: the server responded with a status of 404 (Not Found) @ http://localhost:4173/product/deal-item-20-tournament-no-6-chess-set-with-double-queens/__next.product.$d$slug.txt?_rsc=5BmBK0_W3N0L6xAL:0
+[    2853ms] [ERROR] Failed to load resource: the server responded with a status of 404 (Not Found) @ http://localhost:4173/product/deal-item-20-tournament-no-6-chess-set-with-double-queens/__next.product.$d$slug.__PAGE__.txt?_rsc=DLjoyCY5wePOybW1:0

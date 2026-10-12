@@ -4,7 +4,7 @@ import ProductFilters from "@/components/product/ProductFilters";
 import Breadcrumb from "@/components/product/Breadcrumb";
 
 export const metadata: Metadata = {
-  title: "The Collection — The Royal Board",
+  title: "The Collection — ZORVAN TRADING",
   description: "Browse our photographed selection of premium chess sets, accessories, and collectible games.",
 };
 

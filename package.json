@@ -6,12 +6,13 @@
     "dev": "next dev",
     "build": "next build",
     "start": "next start",
-    "test": "node scripts/verify-product-filter-defaults.mjs && node scripts/verify-product-media.mjs && node scripts/verify-public-media.mjs"
+    "test": "node scripts/verify-product-filter-defaults.mjs && node scripts/verify-product-media.mjs && node scripts/verify-public-media.mjs && node scripts/verify-commerce-boundaries.mjs && npm run test:payments",
+    "test:payments": "node --experimental-strip-types --test scripts/payments.test.ts"
   },
   "dependencies": {
     "clsx": "^2.1.1",
     "framer-motion": "^12.43.0",
-    "next": "16.2.12",
+    "next": "16.4.0",
     "react": "19.2.4",
     "react-dom": "19.2.4",
     "simple-icons": "^16.27.1",
@@ -19,7 +20,7 @@
   },
   "devDependencies": {
     "@tailwindcss/postcss": "^4",
-    "@types/node": "^20",
+    "@types/node": "^24.19.1",
     "@types/react": "^19",
     "@types/react-dom": "^19",
     "tailwindcss": "^4",

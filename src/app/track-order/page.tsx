@@ -10,7 +10,7 @@ export default function TrackOrderPage() {
       <div className="bg-walnut/30 rounded-lg p-8 border border-gold/10 text-center">
         <Package className="text-gold mx-auto mb-4" size={32} />
         <h2 className="text-xl font-serif text-gold mb-3">Live tracking is not available</h2>
-        <p className="text-ivory/60 text-sm leading-relaxed">This storefront is not yet creating live orders, so there is no tracking data to look up. Tracking will be enabled only after fulfillment services are connected.</p>
+        <p className="text-ivory/60 text-sm leading-relaxed">For delivery updates, email support@zorvantrading.com with your order reference. Automated carrier tracking is not available on this page.</p>
       </div>
     </div>
   );

@@ -27,6 +27,7 @@ export default function ProductCard({ product }: { product: Product }) {
             className="h-full w-full object-contain"
           />
         )}
+        {!image && <div className="flex h-full items-center justify-center px-6 text-center"><p className="text-sm text-ivory/50">Product photography coming soon</p></div>}
         {product.compareAtPrice && (
           <span className="absolute top-3 left-3 bg-burgundy text-ivory text-xs px-2 py-1 rounded">
             Sale

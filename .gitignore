@@ -49,3 +49,6 @@ next-env.d.ts
 /CLAUDE.md
 /HANDOFF.md
 /HANDOFF_PROMPT.md
+
+# Local deployment access retained after cleanup
+/local-access/

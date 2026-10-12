@@ -1,0 +1,20 @@
+[Unit]
+Description=Verify ZORVAN payment events and reconcile pending transactions
+After=network-online.target
+
+[Service]
+Type=oneshot
+User=zorvantrading
+Group=zorvantrading
+WorkingDirectory=/opt/zorvantrading/current
+EnvironmentFile=/etc/zorvantrading/payment.env
+ExecStart=/opt/zorvantrading/node/bin/node --disable-warning=MODULE_TYPELESS_PACKAGE_JSON --max-old-space-size=96 scripts/payment-worker.ts
+TimeoutStartSec=900
+UMask=0077
+NoNewPrivileges=true
+PrivateTmp=true
+ProtectSystem=strict
+ProtectHome=true
+ReadWritePaths=/var/lib/zorvantrading
+MemoryMax=180M
+CPUQuota=30%

@@ -3,6 +3,7 @@
 import { AnimatePresence, motion } from "framer-motion";
 import { X, ShoppingBag, Plus, Minus, Trash2 } from "@/components/ui/Icons";
 import Link from "next/link";
+import { cartKey } from "@/lib/cart-lines";
 import { useCart } from "@/lib/cart-context";
 import { formatPrice } from "@/lib/utils";
 
@@ -62,7 +63,7 @@ export default function CartDrawer() {
                 <div className="space-y-4">
                   {items.map((item) => (
                     <div
-                      key={item.product.id}
+                      key={cartKey(item)}
                       className="flex gap-4 border-b border-gold/5 pb-4"
                     >
                       {/* Image */}
@@ -94,7 +95,7 @@ export default function CartDrawer() {
                         <div className="flex items-center gap-3 mt-2">
                           <div className="flex items-center border border-gold/20 rounded">
                             <button
-                              onClick={() => updateQuantity(item.product.id, item.quantity - 1)}
+                              onClick={() => updateQuantity(cartKey(item), item.quantity - 1)}
                               className="px-2 py-1 text-ivory/60 hover:text-gold transition-colors"
                             >
                               <Minus size={14} />
@@ -103,14 +104,14 @@ export default function CartDrawer() {
                               {item.quantity}
                             </span>
                             <button
-                              onClick={() => updateQuantity(item.product.id, item.quantity + 1)}
+                              onClick={() => updateQuantity(cartKey(item), item.quantity + 1)}
                               className="px-2 py-1 text-ivory/60 hover:text-gold transition-colors"
                             >
                               <Plus size={14} />
                             </button>
                           </div>
                           <button
-                            onClick={() => removeItem(item.product.id)}
+                            onClick={() => removeItem(cartKey(item))}
                             className="text-ivory/40 hover:text-burgundy transition-colors"
                           >
                             <Trash2 size={16} />
@@ -142,13 +143,13 @@ export default function CartDrawer() {
                 <p className="text-xs text-ivory/40">
                   Shipping and taxes calculated at checkout.
                 </p>
-                <Link
+                <a
                   href="/checkout"
                   onClick={closeCart}
                   className="btn-gold w-full rounded py-3 text-center text-sm font-medium tracking-wide block"
                 >
                   Proceed to Checkout
-                </Link>
+                </a>
                 <Link
                   href="/cart"
                   onClick={closeCart}

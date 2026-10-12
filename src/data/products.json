@@ -7,7 +7,9 @@
     "category": "chess-sets",
     "price": 749,
     "compareAtPrice": 899,
-    "images": [],
+    "images": [
+      "/images/products/RB-CS-S001-primary.jpg"
+    ],
     "sourceUrl": "https://www.houseofstaunton.com/products/the-2026-sinquefield-cup-official-series-chess-pieces-dgt-enabled",
     "sourceSite": "houseofstaunton",
     "specifications": {
@@ -131,7 +133,9 @@
     "category": "chess-sets",
     "price": 519,
     "compareAtPrice": 623,
-    "images": [],
+    "images": [
+      "/images/products/RB-CS-S004-primary.jpg"
+    ],
     "sourceUrl": "https://www.houseofstaunton.com/products/the-2026-sinquefield-cup-players-edition-series-chess-pieces",
     "sourceSite": "houseofstaunton",
     "specifications": {
@@ -386,7 +390,9 @@
     "description": "Premium chess product from houseofstaunton. Tap N Set Pro - Touch – Silver with Blue",
     "category": "chess-sets",
     "price": 119.95,
-    "images": [],
+    "images": [
+      "/images/products/RB-CS-S010-primary.png"
+    ],
     "sourceUrl": "https://www.houseofstaunton.com/products/tap-n-set-pro-touch-silver-with-blue",
     "sourceSite": "houseofstaunton",
     "specifications": {
@@ -465,7 +471,9 @@
     "category": "accessories",
     "price": 599,
     "compareAtPrice": 719,
-    "images": [],
+    "images": [
+      "/images/products/RB-A-S001-primary.png"
+    ],
     "sourceUrl": "https://www.houseofstaunton.com/products/striped-ebony-antiqued-boxwood",
     "sourceSite": "houseofstaunton",
     "specifications": {
@@ -597,7 +605,9 @@
     "category": "accessories",
     "price": 799,
     "compareAtPrice": 959,
-    "images": [],
+    "images": [
+      "/images/products/RB-A-S004-primary.jpg"
+    ],
     "sourceUrl": "https://www.houseofstaunton.com/products/genuine-ebony-and-antiqued-boxwood-1",
     "sourceSite": "houseofstaunton",
     "specifications": {
@@ -946,7 +956,9 @@
     "category": "accessories",
     "price": 249,
     "compareAtPrice": 299,
-    "images": [],
+    "images": [
+      "/images/products/RB-A-S012-primary.png"
+    ],
     "sourceUrl": "https://www.houseofstaunton.com/products/the-zagreb-series-chess-set-3875-king-pieces-purpleheart",
     "sourceSite": "houseofstaunton",
     "specifications": {
@@ -1154,7 +1166,9 @@
     "category": "game-room",
     "price": 599.95,
     "compareAtPrice": 720,
-    "images": [],
+    "images": [
+      "/images/products/RB-GR-S002-primary.jpg"
+    ],
     "sourceUrl": "https://www.houseofstaunton.com/products/the-large-classical-staunton-series-chess-set-box-board-combination-34545",
     "sourceSite": "houseofstaunton",
     "specifications": {
@@ -1399,7 +1413,7 @@
     "title": "10.5\" Wooden Travel Chess and Backgammon Game",
     "description": "Bring along timeless fun to your travels with this economic 10.5\" Wooden Travel Chess and Backgammon Game. Simple, yet stylish presentation, this set includes 3 classic games – chess, backgammon and draughts/checkers – to keep you entertained wherever you are. Perfect as a gift for any occasion. Kin",
     "category": "strategy-games",
-    "price": 35,
+    "price": 79,
     "images": [
       "/images/products/RB-SG-S003-primary.jpg"
     ],
@@ -1437,7 +1451,7 @@
     "title": "Backgammon Dice Set - Marbled",
     "description": "These beautiful dice are made of uria stone with engraved and painted dots. It will really make your next backgammon game POP! Dice size: 5/8\" (7/8\" Cube)",
     "category": "strategy-games",
-    "price": 34,
+    "price": 75,
     "images": [
       "/images/products/RB-SG-S004-primary.jpg"
     ],

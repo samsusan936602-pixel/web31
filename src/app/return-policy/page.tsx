@@ -3,14 +3,14 @@ import PolicyLayout from "@/components/layout/PolicyLayout";
 
 export const metadata: Metadata = {
   title: "Return & Refund Policy — 7-Day Returns",
-  description: "The Royal Board offers a 7-day return policy. See conditions, process, and exclusions.",
+  description: "ZORVAN TRADING offers a 7-day return policy. See conditions, process, and exclusions.",
 };
 
 export default function ReturnPolicyPage() {
   return (
-    <PolicyLayout title="Return & Refund Policy" lastUpdated="July 30, 2026">
-      <p><strong>Effective Date:</strong> July 30, 2026</p>
-      <p><strong>Current status:</strong> This policy applies once live commerce is enabled. The static storefront preview is not currently creating orders.</p>
+    <PolicyLayout title="Return & Refund Policy" lastUpdated="September 20, 2026">
+      <p><strong>Effective Date:</strong> September 20, 2026</p>
+      <p>This policy applies to purchases from ZORVAN TRADING LLC. Contact support with your order reference before returning an item.</p>
       <p>We want you to love your purchase. If you&apos;re not completely satisfied, we offer a <strong>7-day return policy</strong> from the date of delivery.</p>
 
       <h2>1. Return Window</h2>
@@ -34,10 +34,10 @@ export default function ReturnPolicyPage() {
 
       <h2>4. Return Process</h2>
       <ol className="list-decimal pl-6 space-y-2 text-ivory/60 mb-4">
-        <li>Email <a href="mailto:returns@theroyalboard.com">returns@theroyalboard.com</a> within 7 days of delivery with your order number and reason for return.</li>
+        <li>Email <a href="mailto:support@zorvantrading.com">support@zorvantrading.com</a> within 7 days of delivery with your order number and reason for return.</li>
         <li>We will review your request and issue a Return Merchandise Authorization (RMA) number within 1-2 business days.</li>
         <li>Pack the item securely with the RMA number clearly marked on the package.</li>
-        <li>Ship the package to: The Royal Board LLC, Returns Department, 1234 Pearl Street, Denver, CO 80203, USA.</li>
+        <li>Contact support@zorvantrading.com for return authorization and the appropriate return shipping address before sending a package.</li>
         <li>We will process your refund within 3-5 business days of receiving the returned item.</li>
       </ol>
 
@@ -58,10 +58,10 @@ export default function ReturnPolicyPage() {
       <p>If your item arrives damaged or defective, please notify us within <strong>48 hours</strong> of delivery with photos of the damage. We will arrange a free replacement or full refund.</p>
 
       <h2>9. Order Cancellation</h2>
-      <p>Orders can be cancelled before shipping. Once shipped, the order is subject to the return policy. Contact us immediately at <a href="mailto:orders@theroyalboard.com">orders@theroyalboard.com</a> to cancel.</p>
+      <p>Orders can be cancelled before shipping. Once shipped, the order is subject to the return policy. Contact us immediately at <a href="mailto:support@zorvantrading.com">support@zorvantrading.com</a> to cancel.</p>
 
       <h2>10. Contact</h2>
-      <p>The Royal Board LLC<br />1234 Pearl Street, Denver, CO 80203, USA<br />Email: <a href="mailto:returns@theroyalboard.com">returns@theroyalboard.com</a></p>
+      <p>ZORVAN TRADING LLC<br />460 W 50 N STE 100, SALT LAKE CITY, UT 84101, USA<br />Email: <a href="mailto:support@zorvantrading.com">support@zorvantrading.com</a></p>
     </PolicyLayout>
   );
 }

@@ -33,7 +33,7 @@ export default function Header() {
     <>
       {/* Announcement bar */}
       <div className="bg-black text-ivory/80 text-xs tracking-widest uppercase text-center py-2 px-4">
-        Free Shipping on Orders Over $150 — Handcrafted For Generations
+        Free Shipping on Orders $70+ — Handcrafted For Generations
       </div>
 
       <header
@@ -61,10 +61,10 @@ export default function Header() {
               className="flex items-center gap-2 group"
             >
               <span className="text-2xl font-serif font-light tracking-wide text-ivory group-hover:text-gold transition-colors">
-                The Royal
+                ZORVAN
               </span>
               <span className="text-2xl font-serif font-semibold tracking-wide text-gold-gradient">
-                Board
+                TRADING
               </span>
             </Link>
 

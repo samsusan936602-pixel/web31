@@ -1,0 +1,110 @@
+[
+  {
+    "host": "scan.zorvantrading.com",
+    "networkTarget": "47.253.4.131",
+    "requested": "TLS1.0",
+    "vantage": "external Windows client, authenticated TLS through its network path",
+    "accepted": false,
+    "errorType": "SSLError",
+    "detail": "[SSL: TLSV1_ALERT_PROTOCOL_VERSION] tlsv1 alert protocol version (_ssl.c:1081)"
+  },
+  {
+    "host": "scan.zorvantrading.com",
+    "networkTarget": "47.253.4.131",
+    "requested": "TLS1.1",
+    "vantage": "external Windows client, authenticated TLS through its network path",
+    "accepted": false,
+    "errorType": "SSLError",
+    "detail": "[SSL: TLSV1_ALERT_PROTOCOL_VERSION] tlsv1 alert protocol version (_ssl.c:1081)"
+  },
+  {
+    "host": "scan.zorvantrading.com",
+    "networkTarget": "47.253.4.131",
+    "requested": "TLS1.2",
+    "vantage": "external Windows client, authenticated TLS through its network path",
+    "accepted": true,
+    "negotiated": "TLSv1.2",
+    "cipher": "ECDHE-ECDSA-AES128-GCM-SHA256",
+    "certificateSAN": [
+      [
+        "DNS",
+        "scan.zorvantrading.com"
+      ]
+    ],
+    "certificateExpires": "Jan 10 10:05:51 2027 GMT"
+  },
+  {
+    "host": "scan.zorvantrading.com",
+    "networkTarget": "47.253.4.131",
+    "requested": "TLS1.3",
+    "vantage": "external Windows client, authenticated TLS through its network path",
+    "accepted": true,
+    "negotiated": "TLSv1.3",
+    "cipher": "TLS_AES_256_GCM_SHA384",
+    "certificateSAN": [
+      [
+        "DNS",
+        "scan.zorvantrading.com"
+      ]
+    ],
+    "certificateExpires": "Jan 10 10:05:51 2027 GMT"
+  },
+  {
+    "host": "zorvantrading.com",
+    "networkTarget": "zorvantrading.com",
+    "requested": "TLS1.0",
+    "vantage": "external Windows client, authenticated TLS through its network path",
+    "accepted": false,
+    "errorType": "SSLError",
+    "detail": "[SSL: TLSV1_ALERT_PROTOCOL_VERSION] tlsv1 alert protocol version (_ssl.c:1081)"
+  },
+  {
+    "host": "zorvantrading.com",
+    "networkTarget": "zorvantrading.com",
+    "requested": "TLS1.1",
+    "vantage": "external Windows client, authenticated TLS through its network path",
+    "accepted": false,
+    "errorType": "SSLError",
+    "detail": "[SSL: TLSV1_ALERT_PROTOCOL_VERSION] tlsv1 alert protocol version (_ssl.c:1081)"
+  },
+  {
+    "host": "zorvantrading.com",
+    "networkTarget": "zorvantrading.com",
+    "requested": "TLS1.2",
+    "vantage": "external Windows client, authenticated TLS through its network path",
+    "accepted": true,
+    "negotiated": "TLSv1.2",
+    "cipher": "ECDHE-ECDSA-CHACHA20-POLY1305",
+    "certificateSAN": [
+      [
+        "DNS",
+        "*.zorvantrading.com"
+      ],
+      [
+        "DNS",
+        "zorvantrading.com"
+      ]
+    ],
+    "certificateExpires": "Dec 19 04:48:41 2026 GMT"
+  },
+  {
+    "host": "zorvantrading.com",
+    "networkTarget": "zorvantrading.com",
+    "requested": "TLS1.3",
+    "vantage": "external Windows client, authenticated TLS through its network path",
+    "accepted": true,
+    "negotiated": "TLSv1.3",
+    "cipher": "TLS_AES_256_GCM_SHA384",
+    "certificateSAN": [
+      [
+        "DNS",
+        "*.zorvantrading.com"
+      ],
+      [
+        "DNS",
+        "zorvantrading.com"
+      ]
+    ],
+    "certificateExpires": "Dec 19 04:48:41 2026 GMT"
+  }
+]

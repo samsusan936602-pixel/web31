@@ -1,0 +1,7 @@
+[zorvan-nginx-stable]
+name=Official nginx stable packages for EL8-compatible systems
+baseurl=https://nginx.org/packages/centos/8/$basearch/
+enabled=1
+gpgcheck=1
+gpgkey=https://nginx.org/keys/nginx_signing.key
+module_hotfixes=true

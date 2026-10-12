@@ -1,0 +1,162 @@
+- generic [active] [ref=e1]:
+  - generic [ref=e2]: Free Shipping on Orders Over $150 — Handcrafted For Generations
+  - banner [ref=e3]:
+    - generic [ref=e5]:
+      - button "Menu" [ref=e6]
+      - link "The Royal Board" [ref=e8] [cursor=pointer]:
+        - /url: /
+        - generic [ref=e9]: The Royal
+        - generic [ref=e10]: Board
+      - button "Cart" [ref=e12]
+  - main [ref=e16]:
+    - generic [ref=e17]:
+      - navigation [ref=e18]:
+        - link "Home" [ref=e20] [cursor=pointer]:
+          - /url: /
+        - generic [ref=e23]: Payment Methods
+      - heading "Payment Methods" [level=1] [ref=e25]
+      - paragraph [ref=e27]: We accept the following payment methods. All transactions are encrypted and processed through PCI DSS compliant payment gateways.
+      - generic [ref=e28]:
+        - generic [ref=e29]:
+          - img "Visa" [ref=e31]
+          - generic [ref=e33]:
+            - heading "Visa" [level=3] [ref=e34]
+            - paragraph [ref=e35]: Credit and debit cards accepted worldwide.
+        - generic [ref=e36]:
+          - img "MasterCard" [ref=e38]
+          - generic [ref=e40]:
+            - heading "Mastercard" [level=3] [ref=e41]
+            - paragraph [ref=e42]: Credit and debit cards accepted worldwide.
+        - generic [ref=e43]:
+          - img "American Express" [ref=e45]
+          - generic [ref=e47]:
+            - heading "American Express" [level=3] [ref=e48]
+            - paragraph [ref=e49]: Credit cards for premium purchases.
+        - generic [ref=e50]:
+          - img "Discover" [ref=e52]
+          - generic [ref=e54]:
+            - heading "Discover" [level=3] [ref=e55]
+            - paragraph [ref=e56]: Credit cards accepted in the US.
+        - generic [ref=e57]:
+          - img "PayPal" [ref=e59]
+          - generic [ref=e61]:
+            - heading "PayPal" [level=3] [ref=e62]
+            - paragraph [ref=e63]: Secure online payments with buyer protection.
+        - generic [ref=e64]:
+          - img "Apple Pay" [ref=e66]
+          - generic [ref=e68]:
+            - heading "Apple Pay" [level=3] [ref=e69]
+            - paragraph [ref=e70]: Fast, secure payments on Apple devices.
+        - generic [ref=e71]:
+          - img "Google Pay" [ref=e73]
+          - generic [ref=e75]:
+            - heading "Google Pay" [level=3] [ref=e76]
+            - paragraph [ref=e77]: Quick checkout on Android and web.
+      - generic [ref=e78]:
+        - heading "Payment Security" [level=2] [ref=e79]
+        - paragraph [ref=e80]: Your payment information is encrypted using industry-standard SSL (Secure Sockets Layer) technology. We comply with the Payment Card Industry Data Security Standard (PCI DSS). We never store your full credit card number on our servers — all payment data is handled by our certified payment processors (Stripe, PayPal).
+  - contentinfo [ref=e81]:
+    - generic [ref=e84]:
+      - generic [ref=e85]:
+        - heading "Join The Royal Circle" [level=3] [ref=e86]
+        - paragraph [ref=e87]: Exclusive offers, new arrivals, and collector insights.
+      - generic [ref=e88]:
+        - textbox "Your email address" [ref=e89]
+        - button "Subscribe" [ref=e90]
+    - generic [ref=e92]:
+      - generic [ref=e93]:
+        - link "The Royal Board" [ref=e94] [cursor=pointer]:
+          - /url: /
+          - generic [ref=e95]: The Royal
+          - generic [ref=e96]: Board
+        - paragraph [ref=e97]: Timeless Games. Crafted For Generations.
+        - paragraph [ref=e98]:
+          - text: The Royal Board LLC1234 Pearl StreetDenver, CO 80203, USA
+          - link "hello@theroyalboard.com" [ref=e99] [cursor=pointer]:
+            - /url: mailto:hello@theroyalboard.com
+      - generic [ref=e100]:
+        - heading "Shop" [level=4] [ref=e101]
+        - list [ref=e102]:
+          - listitem [ref=e103]:
+            - link "Chess Sets" [ref=e104] [cursor=pointer]:
+              - /url: /shop/chess-sets/
+          - listitem [ref=e105]:
+            - link "Accessories" [ref=e106] [cursor=pointer]:
+              - /url: /shop/accessories/
+          - listitem [ref=e107]:
+            - link "Display & Storage" [ref=e108] [cursor=pointer]:
+              - /url: /shop/display/
+          - listitem [ref=e109]:
+            - link "Premium Games" [ref=e110] [cursor=pointer]:
+              - /url: /shop/strategy-games/
+          - listitem [ref=e111]:
+            - link "Game Room" [ref=e112] [cursor=pointer]:
+              - /url: /shop/game-room/
+          - listitem [ref=e113]:
+            - link "Gifts" [ref=e114] [cursor=pointer]:
+              - /url: /shop/gifts/
+      - generic [ref=e115]:
+        - heading "Learn" [level=4] [ref=e116]
+        - list [ref=e117]:
+          - listitem [ref=e118]:
+            - link "Chess Guide" [ref=e119] [cursor=pointer]:
+              - /url: /learn/chess-guide/
+          - listitem [ref=e120]:
+            - link "Care Guide" [ref=e121] [cursor=pointer]:
+              - /url: /learn/care-guide/
+          - listitem [ref=e122]:
+            - link "Collection Ideas" [ref=e123] [cursor=pointer]:
+              - /url: /learn/collection-ideas/
+          - listitem [ref=e124]:
+            - link "About Us" [ref=e125] [cursor=pointer]:
+              - /url: /about/
+          - listitem [ref=e126]:
+            - link "FAQ" [ref=e127] [cursor=pointer]:
+              - /url: /faq/
+      - generic [ref=e128]:
+        - heading "Customer Service" [level=4] [ref=e129]
+        - list [ref=e130]:
+          - listitem [ref=e131]:
+            - link "Contact Us" [ref=e132] [cursor=pointer]:
+              - /url: /contact/
+          - listitem [ref=e133]:
+            - link "Track Your Order" [ref=e134] [cursor=pointer]:
+              - /url: /track-order/
+          - listitem [ref=e135]:
+            - link "Shipping Policy" [ref=e136] [cursor=pointer]:
+              - /url: /shipping-policy/
+          - listitem [ref=e137]:
+            - link "Return Policy" [ref=e138] [cursor=pointer]:
+              - /url: /return-policy/
+          - listitem [ref=e139]:
+            - link "Warranty" [ref=e140] [cursor=pointer]:
+              - /url: /warranty/
+          - listitem [ref=e141]:
+            - link "Payment Methods" [ref=e142] [cursor=pointer]:
+              - /url: /payment-methods/
+      - generic [ref=e143]:
+        - heading "Legal" [level=4] [ref=e144]
+        - list [ref=e145]:
+          - listitem [ref=e146]:
+            - link "Privacy Policy" [ref=e147] [cursor=pointer]:
+              - /url: /privacy-policy/
+          - listitem [ref=e148]:
+            - link "Terms of Service" [ref=e149] [cursor=pointer]:
+              - /url: /terms-of-service/
+          - listitem [ref=e150]:
+            - link "Cookie Policy" [ref=e151] [cursor=pointer]:
+              - /url: /cookie-policy/
+          - listitem [ref=e152]:
+            - link "Accessibility" [ref=e153] [cursor=pointer]:
+              - /url: /accessibility/
+    - generic [ref=e156]:
+      - paragraph [ref=e157]: © 2026 The Royal Board LLC. All rights reserved.
+      - generic [ref=e158]:
+        - img "Visa" [ref=e160]
+        - img "MasterCard" [ref=e163]
+        - img "American Express" [ref=e166]
+        - img "Discover" [ref=e169]
+        - img "PayPal" [ref=e172]
+        - img "Apple Pay" [ref=e175]
+        - img "Google Pay" [ref=e178]
+  - button "Open Next.js Dev Tools" [ref=e185] [cursor=pointer]

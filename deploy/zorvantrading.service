@@ -1,0 +1,27 @@
+[Unit]
+Description=ZORVAN TRADING storefront and payment API
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+Type=simple
+User=zorvantrading
+Group=zorvantrading
+WorkingDirectory=/opt/zorvantrading/current
+EnvironmentFile=/etc/zorvantrading/payment.env
+ExecStart=/opt/zorvantrading/node/bin/node --max-old-space-size=256 server.js
+Restart=on-failure
+RestartSec=5
+UMask=0077
+NoNewPrivileges=true
+PrivateTmp=true
+ProtectSystem=strict
+ProtectHome=true
+ReadWritePaths=/var/lib/zorvantrading
+MemoryHigh=350M
+MemoryMax=450M
+CPUQuota=80%
+LimitNOFILE=4096
+
+[Install]
+WantedBy=multi-user.target

@@ -1,9 +1,8 @@
 import type { Product } from "@/types";
 
 /**
- * A product card needs an actual, localized primary photograph.  Products that
- * are still awaiting photography remain reachable by URL, but are not shown
- * as empty catalogue tiles.
+ * Curated image-led sections may prefer photographed products. The full
+ * catalogue always lists every product, including those awaiting photography.
  */
 export function hasProductMedia(product: Product) {
   return product.images.some((image) => image.trim().length > 0);

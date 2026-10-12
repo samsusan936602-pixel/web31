@@ -22,7 +22,7 @@ const TESTIMONIALS = [
     name: "David K.",
     role: "Interior Designer, California",
     quote:
-      "I source pieces for my clients' libraries and game rooms. The Royal Board consistently delivers museum-quality sets that impress.",
+      "I source pieces for my clients' libraries and game rooms. ZORVAN TRADING consistently delivers museum-quality sets that impress.",
     rating: 5,
   },
 ];

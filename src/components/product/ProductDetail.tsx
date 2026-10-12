@@ -9,6 +9,7 @@ import Link from "next/link";
 import ProductGallery from "./ProductGallery";
 import Breadcrumb from "./Breadcrumb";
 import ProductCard from "./ProductCard";
+import {defaultVariant} from '@/lib/cart-lines';
 
 export default function ProductDetail({
   product,
@@ -19,7 +20,7 @@ export default function ProductDetail({
 }) {
   const { addItem } = useCart();
   const [quantity, setQuantity] = useState(1);
-  const [selectedVariants, setSelectedVariants] = useState<Record<string, string>>({});
+  const [selectedVariants, setSelectedVariants] = useState<Record<string, string>>(()=>defaultVariant(product));
   const [added, setAdded] = useState(false);
 
   const handleAdd = () => {
@@ -178,7 +179,7 @@ export default function ProductDetail({
           <div className="grid grid-cols-3 gap-4 text-center">
             <div className="border border-gold/10 rounded p-3">
               <p className="text-xs text-gold uppercase tracking-wide mb-1">Shipping</p>
-              <p className="text-xs text-ivory/50">Free over $150</p>
+              <p className="text-xs text-ivory/50">$5 · Free at $70+</p>
             </div>
             <div className="border border-gold/10 rounded p-3">
               <p className="text-xs text-gold uppercase tracking-wide mb-1">Returns</p>

@@ -1,0 +1,633 @@
+- generic [active] [ref=e1]:
+  - generic [ref=e2]: Free Shipping on Orders Over $150 — Handcrafted For Generations
+  - banner [ref=e3]:
+    - generic [ref=e5]:
+      - button "Menu" [ref=e6]
+      - link "The Royal Board" [ref=e8] [cursor=pointer]:
+        - /url: /
+        - generic [ref=e9]: The Royal
+        - generic [ref=e10]: Board
+      - button "Cart" [ref=e12]
+  - main [ref=e16]:
+    - generic [ref=e17]:
+      - navigation [ref=e18]:
+        - link "Home" [ref=e20] [cursor=pointer]:
+          - /url: /
+        - generic [ref=e23]: Shop
+      - generic [ref=e25]:
+        - heading "All Products" [level=1] [ref=e26]
+        - paragraph [ref=e27]: Browse our complete collection of premium chess sets, accessories, and collectible games.
+      - generic [ref=e29]:
+        - button "Filter & sort +" [ref=e31]:
+          - generic [ref=e32]: Filter & sort
+          - generic [ref=e33]: +
+        - generic [ref=e35]:
+          - generic [ref=e36]:
+            - link [ref=e37] [cursor=pointer]:
+              - /url: /product/backgammon-dice-set-solid/
+              - img "Backgammon Dice Set - Solid" [ref=e38]
+            - generic [ref=e39]:
+              - generic [ref=e40]: (56)
+              - link [ref=e52] [cursor=pointer]:
+                - /url: /product/backgammon-dice-set-solid/
+                - heading "Backgammon Dice Set - Solid" [level=3] [ref=e53]
+              - generic [ref=e54]:
+                - generic [ref=e55]: $12.00
+                - button "Add to cart" [ref=e56]
+          - generic [ref=e60]:
+            - link [ref=e61] [cursor=pointer]:
+              - /url: /product/105-wooden-travel-chess-and-backgammon-game/
+              - img "10.5\" Wooden Travel Chess and Backgammon Game" [ref=e62]
+            - generic [ref=e63]:
+              - generic [ref=e64]: (3)
+              - link [ref=e76] [cursor=pointer]:
+                - /url: /product/105-wooden-travel-chess-and-backgammon-game/
+                - heading "10.5\" Wooden Travel Chess and Backgammon Game" [level=3] [ref=e77]
+              - generic [ref=e78]:
+                - generic [ref=e79]: $35.00
+                - button "Add to cart" [ref=e80]
+          - generic [ref=e84]:
+            - link [ref=e85] [cursor=pointer]:
+              - /url: /product/wooden-mancala-strategy-game/
+              - img "Wooden Mancala Strategy Game" [ref=e86]
+            - generic [ref=e87]:
+              - generic [ref=e88]: (64)
+              - link [ref=e100] [cursor=pointer]:
+                - /url: /product/wooden-mancala-strategy-game/
+                - heading "Wooden Mancala Strategy Game" [level=3] [ref=e101]
+              - generic [ref=e102]:
+                - generic [ref=e103]: $49.00
+                - button "Add to cart" [ref=e104]
+          - generic [ref=e108]:
+            - link [ref=e109] [cursor=pointer]:
+              - /url: /product/chess-piece-display-riser/
+              - img "Chess Piece Display Riser" [ref=e110]
+            - generic [ref=e111]:
+              - generic [ref=e112]: (58)
+              - link [ref=e124] [cursor=pointer]:
+                - /url: /product/chess-piece-display-riser/
+                - heading "Chess Piece Display Riser" [level=3] [ref=e125]
+              - generic [ref=e126]:
+                - generic [ref=e127]: $59.00
+                - button "Add to cart" [ref=e128]
+          - generic [ref=e132]:
+            - link [ref=e133] [cursor=pointer]:
+              - /url: /product/classic-wooden-checkers-set/
+              - img "Classic Wooden Checkers Set" [ref=e134]
+            - generic [ref=e135]:
+              - generic [ref=e136]: (46)
+              - link [ref=e148] [cursor=pointer]:
+                - /url: /product/classic-wooden-checkers-set/
+                - heading "Classic Wooden Checkers Set" [level=3] [ref=e149]
+              - generic [ref=e150]:
+                - generic [ref=e151]: $59.00
+                - button "Add to cart" [ref=e152]
+          - generic [ref=e156]:
+            - link [ref=e157] [cursor=pointer]:
+              - /url: /product/floating-wall-shelf-for-chess-display/
+              - img "Floating Wall Shelf for Chess Display" [ref=e158]
+            - generic [ref=e159]:
+              - generic [ref=e160]: (51)
+              - link [ref=e172] [cursor=pointer]:
+                - /url: /product/floating-wall-shelf-for-chess-display/
+                - heading "Floating Wall Shelf for Chess Display" [level=3] [ref=e173]
+              - generic [ref=e174]:
+                - generic [ref=e175]: $79.00
+                - button "Add to cart" [ref=e176]
+          - generic [ref=e180]:
+            - link [ref=e181] [cursor=pointer]:
+              - /url: /product/deal-item-20-tournament-no-6-chess-set-with-double-queens/
+              - 'img "DEAL ITEM: 20\" Tournament No 6 Chess Set with Double Queens" [ref=e182]'
+            - generic [ref=e183]:
+              - generic [ref=e184]: (5)
+              - link [ref=e196] [cursor=pointer]:
+                - /url: /product/deal-item-20-tournament-no-6-chess-set-with-double-queens/
+                - 'heading "DEAL ITEM: 20\" Tournament No 6 Chess Set with Double Queens" [level=3] [ref=e197]'
+              - generic [ref=e198]:
+                - generic [ref=e199]: $89.00
+                - button "Add to cart" [ref=e200]
+          - generic [ref=e204]:
+            - link "Wooden Chess Board Display Stand Featured" [ref=e205] [cursor=pointer]:
+              - /url: /product/wooden-chess-board-display-stand/
+              - img "Wooden Chess Board Display Stand" [ref=e206]
+              - generic [ref=e207]: Featured
+            - generic [ref=e208]:
+              - generic [ref=e209]: (37)
+              - link [ref=e221] [cursor=pointer]:
+                - /url: /product/wooden-chess-board-display-stand/
+                - heading "Wooden Chess Board Display Stand" [level=3] [ref=e222]
+              - generic [ref=e223]:
+                - generic [ref=e224]: $89.00
+                - button "Add to cart" [ref=e225]
+          - generic [ref=e229]:
+            - link [ref=e230] [cursor=pointer]:
+              - /url: /product/chess-pieces-in-black-white-painted-boxwood-35-king-slightly-imperfect/
+              - img "Chess Pieces in Black & White Painted Boxwood (3.5\" King) - Slightly Imperfect" [ref=e231]
+            - generic [ref=e232]:
+              - generic [ref=e233]: (32)
+              - link [ref=e245] [cursor=pointer]:
+                - /url: /product/chess-pieces-in-black-white-painted-boxwood-35-king-slightly-imperfect/
+                - heading "Chess Pieces in Black & White Painted Boxwood (3.5\" King) - Slightly Imperfect" [level=3] [ref=e246]
+              - generic [ref=e247]:
+                - generic [ref=e248]: $99.00
+                - button "Add to cart" [ref=e249]
+          - generic [ref=e253]:
+            - link [ref=e254] [cursor=pointer]:
+              - /url: /product/dgt-smart-board-home-use-connection-materials/
+              - img "DGT Smart Board Home Use Connection Materials" [ref=e255]
+            - generic [ref=e256]:
+              - generic [ref=e257]: (15)
+              - link [ref=e269] [cursor=pointer]:
+                - /url: /product/dgt-smart-board-home-use-connection-materials/
+                - heading "DGT Smart Board Home Use Connection Materials" [level=3] [ref=e270]
+              - generic [ref=e271]:
+                - generic [ref=e272]: $99.00
+                - button "Add to cart" [ref=e273]
+          - generic [ref=e277]:
+            - link "Tap N Set Pro - Touch – Silver with Blue Featured" [ref=e278] [cursor=pointer]:
+              - /url: /product/tap-n-set-pro-touch-silver-with-blue/
+              - img "Tap N Set Pro - Touch – Silver with Blue" [ref=e279]
+              - generic [ref=e280]: Featured
+            - generic [ref=e281]:
+              - generic [ref=e282]: (4)
+              - link [ref=e294] [cursor=pointer]:
+                - /url: /product/tap-n-set-pro-touch-silver-with-blue/
+                - heading "Tap N Set Pro - Touch – Silver with Blue" [level=3] [ref=e295]
+              - generic [ref=e296]:
+                - generic [ref=e297]: $119.95
+                - button "Add to cart" [ref=e298]
+          - generic [ref=e302]:
+            - link [ref=e303] [cursor=pointer]:
+              - /url: /product/wall-mounted-chess-board-display-shelf/
+              - img "Wall-Mounted Chess Board Display Shelf" [ref=e304]
+            - generic [ref=e305]:
+              - generic [ref=e306]: (61)
+              - link [ref=e318] [cursor=pointer]:
+                - /url: /product/wall-mounted-chess-board-display-shelf/
+                - heading "Wall-Mounted Chess Board Display Shelf" [level=3] [ref=e319]
+              - generic [ref=e320]:
+                - generic [ref=e321]: $129.00
+                - button "Add to cart" [ref=e322]
+          - generic [ref=e326]:
+            - link [ref=e327] [cursor=pointer]:
+              - /url: /product/leatherette-storage-box-for-chess-pieces-3-to-4-king/
+              - img "Leatherette Storage Box for Chess Pieces 3\" to 4\" King" [ref=e328]
+            - generic [ref=e329]:
+              - generic [ref=e330]: (26)
+              - link [ref=e342] [cursor=pointer]:
+                - /url: /product/leatherette-storage-box-for-chess-pieces-3-to-4-king/
+                - heading "Leatherette Storage Box for Chess Pieces 3\" to 4\" King" [level=3] [ref=e343]
+              - generic [ref=e344]:
+                - generic [ref=e345]: $134.99
+                - button "Add to cart" [ref=e346]
+          - generic [ref=e350]:
+            - link "Acrylic Chess Display Case Featured" [ref=e351] [cursor=pointer]:
+              - /url: /product/acrylic-chess-display-case/
+              - img "Acrylic Chess Display Case" [ref=e352]
+              - generic [ref=e353]: Featured
+            - generic [ref=e354]:
+              - generic [ref=e355]: (55)
+              - link [ref=e367] [cursor=pointer]:
+                - /url: /product/acrylic-chess-display-case/
+                - heading "Acrylic Chess Display Case" [level=3] [ref=e368]
+              - generic [ref=e369]:
+                - generic [ref=e370]: $149.00
+                - button "Add to cart" [ref=e371]
+          - generic [ref=e375]:
+            - link "Professional Go Board Game Set Sale Featured" [ref=e376] [cursor=pointer]:
+              - /url: /product/professional-go-board-game-set/
+              - img "Professional Go Board Game Set" [ref=e377]
+              - generic [ref=e378]: Sale
+              - generic [ref=e379]: Featured
+            - generic [ref=e380]:
+              - generic [ref=e381]: (32)
+              - link [ref=e393] [cursor=pointer]:
+                - /url: /product/professional-go-board-game-set/
+                - heading "Professional Go Board Game Set" [level=3] [ref=e394]
+              - generic [ref=e395]:
+                - generic [ref=e396]: $189.00$217.00
+                - button "Add to cart" [ref=e397]
+          - generic [ref=e401]:
+            - link "Glass Chess Display Dome Sale" [ref=e402] [cursor=pointer]:
+              - /url: /product/glass-chess-display-dome/
+              - img "Glass Chess Display Dome" [ref=e403]
+              - generic [ref=e404]: Sale
+            - generic [ref=e405]:
+              - generic [ref=e406]: (78)
+              - link [ref=e418] [cursor=pointer]:
+                - /url: /product/glass-chess-display-dome/
+                - heading "Glass Chess Display Dome" [level=3] [ref=e419]
+              - generic [ref=e420]:
+                - generic [ref=e421]: $199.00$229.00
+                - button "Add to cart" [ref=e422]
+          - generic [ref=e426]:
+            - link "LED-Lit Chess Display Case Sale Featured" [ref=e427] [cursor=pointer]:
+              - /url: /product/led-lit-chess-display-case/
+              - img "LED-Lit Chess Display Case" [ref=e428]
+              - generic [ref=e429]: Sale
+              - generic [ref=e430]: Featured
+            - generic [ref=e431]:
+              - generic [ref=e432]: (25)
+              - link [ref=e444] [cursor=pointer]:
+                - /url: /product/led-lit-chess-display-case/
+                - heading "LED-Lit Chess Display Case" [level=3] [ref=e445]
+              - generic [ref=e446]:
+                - generic [ref=e447]: $249.00$311.00
+                - button "Add to cart" [ref=e448]
+          - generic [ref=e452]:
+            - link "Luxury Backgammon Set — Walnut Sale Featured" [ref=e453] [cursor=pointer]:
+              - /url: /product/luxury-backgammon-set-walnut/
+              - img "Luxury Backgammon Set — Walnut" [ref=e454]
+              - generic [ref=e455]: Sale
+              - generic [ref=e456]: Featured
+            - generic [ref=e457]:
+              - generic [ref=e458]: (17)
+              - link [ref=e470] [cursor=pointer]:
+                - /url: /product/luxury-backgammon-set-walnut/
+                - heading "Luxury Backgammon Set — Walnut" [level=3] [ref=e471]
+              - generic [ref=e472]:
+                - generic [ref=e473]: $249.00$311.00
+                - button "Add to cart" [ref=e474]
+          - generic [ref=e478]:
+            - link "Winchester Series Luxury 4\" Staunton Chess set in Golden Rosewood Sale" [ref=e479] [cursor=pointer]:
+              - /url: /product/winchester-series-luxury-4-staunton-chess-set-in-golden-rosewood/
+              - img "Winchester Series Luxury 4\" Staunton Chess set in Golden Rosewood" [ref=e480]
+              - generic [ref=e481]: Sale
+            - generic [ref=e482]:
+              - generic [ref=e483]: (62)
+              - link [ref=e495] [cursor=pointer]:
+                - /url: /product/winchester-series-luxury-4-staunton-chess-set-in-golden-rosewood/
+                - heading "Winchester Series Luxury 4\" Staunton Chess set in Golden Rosewood" [level=3] [ref=e496]
+              - generic [ref=e497]:
+                - generic [ref=e498]: $260.00$312.00
+                - button "Add to cart" [ref=e499]
+          - generic [ref=e503]:
+            - link "Chess Board square size 2\" X 2\" in Stripped Ebony in Matt Finish for 3.25\" to 3.75\" Chess Set Sale" [ref=e504] [cursor=pointer]:
+              - /url: /product/chess-board-square-size-2-x-2-in-stripped-ebony-in-matt-finish-for-325-to-375-ch/
+              - img "Chess Board square size 2\" X 2\" in Stripped Ebony in Matt Finish for 3.25\" to 3.75\" Chess Set" [ref=e505]
+              - generic [ref=e506]: Sale
+            - generic [ref=e507]:
+              - generic [ref=e508]: (63)
+              - link [ref=e520] [cursor=pointer]:
+                - /url: /product/chess-board-square-size-2-x-2-in-stripped-ebony-in-matt-finish-for-325-to-375-ch/
+                - heading "Chess Board square size 2\" X 2\" in Stripped Ebony in Matt Finish for 3.25\" to 3.75\" Chess Set" [level=3] [ref=e521]
+              - generic [ref=e522]:
+                - generic [ref=e523]: $269.00$323.00
+                - button "Add to cart" [ref=e524]
+          - generic [ref=e528]:
+            - link "Chess Board square size 2.25\" X 2.25\" in Burl Padouk and Burl Maple Wood Look for 4\" to 4.125\" Chess Set Sale" [ref=e529] [cursor=pointer]:
+              - /url: /product/chess-board-square-size-225-x-225-in-burl-padouk-and-burl-maple-wood-look-for-4-/
+              - img "Chess Board square size 2.25\" X 2.25\" in Burl Padouk and Burl Maple Wood Look for 4\" to 4.125\" Chess Set" [ref=e530]
+              - generic [ref=e531]: Sale
+            - generic [ref=e532]:
+              - generic [ref=e533]: (47)
+              - link [ref=e545] [cursor=pointer]:
+                - /url: /product/chess-board-square-size-225-x-225-in-burl-padouk-and-burl-maple-wood-look-for-4-/
+                - heading "Chess Board square size 2.25\" X 2.25\" in Burl Padouk and Burl Maple Wood Look for 4\" to 4.125\" Chess Set" [level=3] [ref=e546]
+              - generic [ref=e547]:
+                - generic [ref=e548]: $280.00$336.00
+                - button "Add to cart" [ref=e549]
+          - generic [ref=e553]:
+            - link "Artistry Chess Board Square size 2.25\" X 2.25\" Black and White in Glossy Finish for 4\" to 4.25\" Chess Set Sale" [ref=e554] [cursor=pointer]:
+              - /url: /product/artistry-chess-board-square-size-225-x-225-black-and-white-in-glossy-finish-for-/
+              - img "Artistry Chess Board Square size 2.25\" X 2.25\" Black and White in Glossy Finish for 4\" to 4.25\" Chess Set" [ref=e555]
+              - generic [ref=e556]: Sale
+            - generic [ref=e557]:
+              - generic [ref=e558]: (11)
+              - link [ref=e570] [cursor=pointer]:
+                - /url: /product/artistry-chess-board-square-size-225-x-225-black-and-white-in-glossy-finish-for-/
+                - heading "Artistry Chess Board Square size 2.25\" X 2.25\" Black and White in Glossy Finish for 4\" to 4.25\" Chess Set" [level=3] [ref=e571]
+              - generic [ref=e572]:
+                - generic [ref=e573]: $281.00$337.00
+                - button "Add to cart" [ref=e574]
+          - generic [ref=e578]:
+            - link "Artistry Chess Board Square size 2.25\" X 2.25\" Black and White in Matte Finish for 4\" to 4.25\" Chess Set Sale" [ref=e579] [cursor=pointer]:
+              - /url: /product/artistry-chess-board-square-size-225-x-225-black-and-white-in-matte-finish-for-4/
+              - img "Artistry Chess Board Square size 2.25\" X 2.25\" Black and White in Matte Finish for 4\" to 4.25\" Chess Set" [ref=e580]
+              - generic [ref=e581]: Sale
+            - generic [ref=e582]:
+              - generic [ref=e583]: (24)
+              - link [ref=e595] [cursor=pointer]:
+                - /url: /product/artistry-chess-board-square-size-225-x-225-black-and-white-in-matte-finish-for-4/
+                - heading "Artistry Chess Board Square size 2.25\" X 2.25\" Black and White in Matte Finish for 4\" to 4.25\" Chess Set" [level=3] [ref=e596]
+              - generic [ref=e597]:
+                - generic [ref=e598]: $281.00$337.00
+                - button "Add to cart" [ref=e599]
+          - generic [ref=e603]:
+            - link "Chess Board square size 2.5\" X 2.5\" in Burl Padouk and Burl Maple Wood Look for 4.25\" to 4.5\" Chess Set Sale" [ref=e604] [cursor=pointer]:
+              - /url: /product/chess-board-square-size-25-x-25-in-burl-padouk-and-burl-maple-wood-look-for-425-/
+              - img "Chess Board square size 2.5\" X 2.5\" in Burl Padouk and Burl Maple Wood Look for 4.25\" to 4.5\" Chess Set" [ref=e605]
+              - generic [ref=e606]: Sale
+            - generic [ref=e607]:
+              - generic [ref=e608]: (17)
+              - link [ref=e620] [cursor=pointer]:
+                - /url: /product/chess-board-square-size-25-x-25-in-burl-padouk-and-burl-maple-wood-look-for-425-/
+                - heading "Chess Board square size 2.5\" X 2.5\" in Burl Padouk and Burl Maple Wood Look for 4.25\" to 4.5\" Chess Set" [level=3] [ref=e621]
+              - generic [ref=e622]:
+                - generic [ref=e623]: $290.00$348.00
+                - button "Add to cart" [ref=e624]
+          - generic [ref=e628]:
+            - link "Artistry Chess Board Square size 2.5\" X 2.5\" Black and White in Matte Finish for 4.25\" to 4.5\" Chess Set Sale" [ref=e629] [cursor=pointer]:
+              - /url: /product/artistry-chess-board-square-size-25-x-25-black-and-white-in-matte-finish-for-425/
+              - img "Artistry Chess Board Square size 2.5\" X 2.5\" Black and White in Matte Finish for 4.25\" to 4.5\" Chess Set" [ref=e630]
+              - generic [ref=e631]: Sale
+            - generic [ref=e632]:
+              - generic [ref=e633]: (5)
+              - link [ref=e645] [cursor=pointer]:
+                - /url: /product/artistry-chess-board-square-size-25-x-25-black-and-white-in-matte-finish-for-425/
+                - heading "Artistry Chess Board Square size 2.5\" X 2.5\" Black and White in Matte Finish for 4.25\" to 4.5\" Chess Set" [level=3] [ref=e646]
+              - generic [ref=e647]:
+                - generic [ref=e648]: $293.00$352.00
+                - button "Add to cart" [ref=e649]
+          - generic [ref=e653]:
+            - link "Artistry Chess Board Square size 2.5\" X 2.5\" Black and White in Glossy Finish for 4.25\" to 4.5\" Chess Set Sale" [ref=e654] [cursor=pointer]:
+              - /url: /product/artistry-chess-board-square-size-25-x-25-black-and-white-in-glossy-finish-for-42/
+              - img "Artistry Chess Board Square size 2.5\" X 2.5\" Black and White in Glossy Finish for 4.25\" to 4.5\" Chess Set" [ref=e655]
+              - generic [ref=e656]: Sale
+            - generic [ref=e657]:
+              - generic [ref=e658]: (32)
+              - link [ref=e670] [cursor=pointer]:
+                - /url: /product/artistry-chess-board-square-size-25-x-25-black-and-white-in-glossy-finish-for-42/
+                - heading "Artistry Chess Board Square size 2.5\" X 2.5\" Black and White in Glossy Finish for 4.25\" to 4.5\" Chess Set" [level=3] [ref=e671]
+              - generic [ref=e672]:
+                - generic [ref=e673]: $293.00$352.00
+                - button "Add to cart" [ref=e674]
+          - generic [ref=e678]:
+            - link "Collector Chess Display Cabinet Sale" [ref=e679] [cursor=pointer]:
+              - /url: /product/collector-chess-display-cabinet/
+              - img "Collector Chess Display Cabinet" [ref=e680]
+              - generic [ref=e681]: Sale
+            - generic [ref=e682]:
+              - generic [ref=e683]: (36)
+              - link [ref=e695] [cursor=pointer]:
+                - /url: /product/collector-chess-display-cabinet/
+                - heading "Collector Chess Display Cabinet" [level=3] [ref=e696]
+              - generic [ref=e697]:
+                - generic [ref=e698]: $299.00$374.00
+                - button "Add to cart" [ref=e699]
+          - generic [ref=e703]:
+            - link "Mahjong Set — Premium Bone and Bamboo Sale" [ref=e704] [cursor=pointer]:
+              - /url: /product/mahjong-set-premium-bone-and-bamboo/
+              - img "Mahjong Set — Premium Bone and Bamboo" [ref=e705]
+              - generic [ref=e706]: Sale
+            - generic [ref=e707]:
+              - generic [ref=e708]: (30)
+              - link [ref=e720] [cursor=pointer]:
+                - /url: /product/mahjong-set-premium-bone-and-bamboo/
+                - heading "Mahjong Set — Premium Bone and Bamboo" [level=3] [ref=e721]
+              - generic [ref=e722]:
+                - generic [ref=e723]: $299.00$374.00
+                - button "Add to cart" [ref=e724]
+          - generic [ref=e728]:
+            - link "Classic Chess Set 15.6\" with Backgammon by Artist Ohanyan Sale Featured" [ref=e729] [cursor=pointer]:
+              - /url: /product/classic-chess-set-156-with-backgammon-by-artist-ohanyan/
+              - img "Classic Chess Set 15.6\" with Backgammon by Artist Ohanyan" [ref=e730]
+              - generic [ref=e731]: Sale
+              - generic [ref=e732]: Featured
+            - generic [ref=e733]:
+              - generic [ref=e734]: (56)
+              - link [ref=e746] [cursor=pointer]:
+                - /url: /product/classic-chess-set-156-with-backgammon-by-artist-ohanyan/
+                - heading "Classic Chess Set 15.6\" with Backgammon by Artist Ohanyan" [level=3] [ref=e747]
+              - generic [ref=e748]:
+                - generic [ref=e749]: $329.00$395.00
+                - button "Add to cart" [ref=e750]
+          - generic [ref=e754]:
+            - link "1950s Soviet Latvian Chess Pieces Bud Rosewood & Boxwood 4.1\" King Sale" [ref=e755] [cursor=pointer]:
+              - /url: /product/1950s-soviet-latvian-chess-pieces-bud-rosewood-boxwood-41-king/
+              - img "1950s Soviet Latvian Chess Pieces Bud Rosewood & Boxwood 4.1\" King" [ref=e756]
+              - generic [ref=e757]: Sale
+            - generic [ref=e758]:
+              - generic [ref=e759]: (52)
+              - link [ref=e771] [cursor=pointer]:
+                - /url: /product/1950s-soviet-latvian-chess-pieces-bud-rosewood-boxwood-41-king/
+                - heading "1950s Soviet Latvian Chess Pieces Bud Rosewood & Boxwood 4.1\" King" [level=3] [ref=e772]
+              - generic [ref=e773]:
+                - generic [ref=e774]: $399.99$480.00
+                - button "Add to cart" [ref=e775]
+          - generic [ref=e779]:
+            - link "Old Vienna Style Coffee House 1900 Reproduction 4.5\" Distressed /Mahogany Stained Chess set Sale" [ref=e780] [cursor=pointer]:
+              - /url: /product/old-vienna-style-coffee-house-1900-reproduction-45-distressed-mahogany-stained-c/
+              - img "Old Vienna Style Coffee House 1900 Reproduction 4.5\" Distressed /Mahogany Stained Chess set" [ref=e781]
+              - generic [ref=e782]: Sale
+            - generic [ref=e783]:
+              - generic [ref=e784]: (16)
+              - link [ref=e796] [cursor=pointer]:
+                - /url: /product/old-vienna-style-coffee-house-1900-reproduction-45-distressed-mahogany-stained-c/
+                - heading "Old Vienna Style Coffee House 1900 Reproduction 4.5\" Distressed /Mahogany Stained Chess set" [level=3] [ref=e797]
+              - generic [ref=e798]:
+                - generic [ref=e799]: $412.00$494.00
+                - button "Add to cart" [ref=e800]
+          - generic [ref=e804]:
+            - link "Early Old Vienna Style Coffee House 1900 Reproduction 4.5\" Distressed /Mahogany Stained Chess set Sale" [ref=e805] [cursor=pointer]:
+              - /url: /product/early-old-vienna-style-coffee-house-1900-reproduction-45-distressed-mahogany-sta/
+              - img "Early Old Vienna Style Coffee House 1900 Reproduction 4.5\" Distressed /Mahogany Stained Chess set" [ref=e806]
+              - generic [ref=e807]: Sale
+            - generic [ref=e808]:
+              - generic [ref=e809]: (27)
+              - link [ref=e821] [cursor=pointer]:
+                - /url: /product/early-old-vienna-style-coffee-house-1900-reproduction-45-distressed-mahogany-sta/
+                - heading "Early Old Vienna Style Coffee House 1900 Reproduction 4.5\" Distressed /Mahogany Stained Chess set" [level=3] [ref=e822]
+              - generic [ref=e823]:
+                - generic [ref=e824]: $420.00$504.00
+                - button "Add to cart" [ref=e825]
+          - generic [ref=e829]:
+            - link "Nathaniel 1849 Antique Reproduction Vintage 4.4\" Distressed/Mahogany Wood Chess Pieces Sale" [ref=e830] [cursor=pointer]:
+              - /url: /product/nathaniel-1849-antique-reproduction-vintage-44-distressedmahogany-wood-chess-pie/
+              - img "Nathaniel 1849 Antique Reproduction Vintage 4.4\" Distressed/Mahogany Wood Chess Pieces" [ref=e831]
+              - generic [ref=e832]: Sale
+            - generic [ref=e833]:
+              - generic [ref=e834]: (11)
+              - link [ref=e846] [cursor=pointer]:
+                - /url: /product/nathaniel-1849-antique-reproduction-vintage-44-distressedmahogany-wood-chess-pie/
+                - heading "Nathaniel 1849 Antique Reproduction Vintage 4.4\" Distressed/Mahogany Wood Chess Pieces" [level=3] [ref=e847]
+              - generic [ref=e848]:
+                - generic [ref=e849]: $492.00$590.00
+                - button "Add to cart" [ref=e850]
+          - generic [ref=e854]:
+            - link "Striped Ebony & Antiqued Boxwood Sale Featured" [ref=e855] [cursor=pointer]:
+              - /url: /product/striped-ebony-antiqued-boxwood/
+              - img "Striped Ebony & Antiqued Boxwood" [ref=e856]
+              - generic [ref=e857]: Sale
+              - generic [ref=e858]: Featured
+            - generic [ref=e859]:
+              - generic [ref=e860]: (23)
+              - link [ref=e872] [cursor=pointer]:
+                - /url: /product/striped-ebony-antiqued-boxwood/
+                - heading "Striped Ebony & Antiqued Boxwood" [level=3] [ref=e873]
+              - generic [ref=e874]:
+                - generic [ref=e875]: $599.00$719.00
+                - button "Add to cart" [ref=e876]
+          - generic [ref=e880]:
+            - link "The Carton-Pierre Staunton Series Chess Set, Casket, & Board Combination Sale Featured" [ref=e881] [cursor=pointer]:
+              - /url: /product/the-carton-pierre-staunton-series-chess-set-casket-board-combination/
+              - img "The Carton-Pierre Staunton Series Chess Set, Casket, & Board Combination" [ref=e882]
+              - generic [ref=e883]: Sale
+              - generic [ref=e884]: Featured
+            - generic [ref=e885]:
+              - generic [ref=e886]: (56)
+              - link [ref=e898] [cursor=pointer]:
+                - /url: /product/the-carton-pierre-staunton-series-chess-set-casket-board-combination/
+                - heading "The Carton-Pierre Staunton Series Chess Set, Casket, & Board Combination" [level=3] [ref=e899]
+              - generic [ref=e900]:
+                - generic [ref=e901]: $599.95$720.00
+                - button "Add to cart" [ref=e902]
+          - generic [ref=e906]:
+            - link "Genuine Ebony and Antiqued Boxwood Sale" [ref=e907] [cursor=pointer]:
+              - /url: /product/genuine-ebony-and-antiqued-boxwood/
+              - img "Genuine Ebony and Antiqued Boxwood" [ref=e908]
+              - generic [ref=e909]: Sale
+            - generic [ref=e910]:
+              - generic [ref=e911]: (47)
+              - link [ref=e923] [cursor=pointer]:
+                - /url: /product/genuine-ebony-and-antiqued-boxwood/
+                - heading "Genuine Ebony and Antiqued Boxwood" [level=3] [ref=e924]
+              - generic [ref=e925]:
+                - generic [ref=e926]: $799.00$959.00
+                - button "Add to cart" [ref=e927]
+          - generic [ref=e931]:
+            - link "CB Red Rum Luxury Chess Pieces in Ebony/Boxwood with Box - 4.4\" King Sale" [ref=e932] [cursor=pointer]:
+              - /url: /product/cb-red-rum-luxury-chess-pieces-in-ebonyboxwood-with-box-44-king/
+              - img "CB Red Rum Luxury Chess Pieces in Ebony/Boxwood with Box - 4.4\" King" [ref=e933]
+              - generic [ref=e934]: Sale
+            - generic [ref=e935]:
+              - generic [ref=e936]: (29)
+              - link [ref=e948] [cursor=pointer]:
+                - /url: /product/cb-red-rum-luxury-chess-pieces-in-ebonyboxwood-with-box-44-king/
+                - heading "CB Red Rum Luxury Chess Pieces in Ebony/Boxwood with Box - 4.4\" King" [level=3] [ref=e949]
+              - generic [ref=e950]:
+                - generic [ref=e951]: $854.98$1,026.00
+                - button "Add to cart" [ref=e952]
+          - generic [ref=e956]:
+            - 'link "The Gifted Natural - Sydney Gruber Painted 21\" Ambassador Chess Set #16 Sale Featured" [ref=e957] [cursor=pointer]':
+              - /url: /product/the-gifted-natural-sydney-gruber-painted-21-ambassador-chess-set-16/
+              - 'img "The Gifted Natural - Sydney Gruber Painted 21\" Ambassador Chess Set #16" [ref=e958]'
+              - generic [ref=e959]: Sale
+              - generic [ref=e960]: Featured
+            - generic [ref=e961]:
+              - generic [ref=e962]: (24)
+              - link [ref=e974] [cursor=pointer]:
+                - /url: /product/the-gifted-natural-sydney-gruber-painted-21-ambassador-chess-set-16/
+                - 'heading "The Gifted Natural - Sydney Gruber Painted 21\" Ambassador Chess Set #16" [level=3] [ref=e975]'
+              - generic [ref=e976]:
+                - generic [ref=e977]: $970.00$1,164.00
+                - button "Add to cart" [ref=e978]
+          - generic [ref=e982]:
+            - link "The Northern Traditional Art Collector Edition Carved King & Queen Face Chess Pieces in Ebonized & Boxwood – 5.1” King Sale Featured" [ref=e983] [cursor=pointer]:
+              - /url: /product/the-northern-traditional-art-collector-edition-carved-king-queen-face-chess-piec/
+              - img "The Northern Traditional Art Collector Edition Carved King & Queen Face Chess Pieces in Ebonized & Boxwood – 5.1” King" [ref=e984]
+              - generic [ref=e985]: Sale
+              - generic [ref=e986]: Featured
+            - generic [ref=e987]:
+              - generic [ref=e988]: (59)
+              - link [ref=e1000] [cursor=pointer]:
+                - /url: /product/the-northern-traditional-art-collector-edition-carved-king-queen-face-chess-piec/
+                - heading "The Northern Traditional Art Collector Edition Carved King & Queen Face Chess Pieces in Ebonized & Boxwood – 5.1” King" [level=3] [ref=e1001]
+              - generic [ref=e1002]:
+                - generic [ref=e1003]: $979.99$1,176.00
+                - button "Add to cart" [ref=e1004]
+  - contentinfo [ref=e1008]:
+    - generic [ref=e1011]:
+      - generic [ref=e1012]:
+        - heading "Join The Royal Circle" [level=3] [ref=e1013]
+        - paragraph [ref=e1014]: Exclusive offers, new arrivals, and collector insights.
+      - generic [ref=e1015]:
+        - textbox "Your email address" [ref=e1016]
+        - button "Subscribe" [ref=e1017]
+    - generic [ref=e1019]:
+      - generic [ref=e1020]:
+        - link "The Royal Board" [ref=e1021] [cursor=pointer]:
+          - /url: /
+          - generic [ref=e1022]: The Royal
+          - generic [ref=e1023]: Board
+        - paragraph [ref=e1024]: Timeless Games. Crafted For Generations.
+        - paragraph [ref=e1025]:
+          - text: The Royal Board LLC1234 Pearl StreetDenver, CO 80203, USA
+          - link "hello@theroyalboard.com" [ref=e1026] [cursor=pointer]:
+            - /url: mailto:hello@theroyalboard.com
+      - generic [ref=e1027]:
+        - heading "Shop" [level=4] [ref=e1028]
+        - list [ref=e1029]:
+          - listitem [ref=e1030]:
+            - link "Chess Sets" [ref=e1031] [cursor=pointer]:
+              - /url: /shop/chess-sets/
+          - listitem [ref=e1032]:
+            - link "Accessories" [ref=e1033] [cursor=pointer]:
+              - /url: /shop/accessories/
+          - listitem [ref=e1034]:
+            - link "Display & Storage" [ref=e1035] [cursor=pointer]:
+              - /url: /shop/display/
+          - listitem [ref=e1036]:
+            - link "Premium Games" [ref=e1037] [cursor=pointer]:
+              - /url: /shop/strategy-games/
+          - listitem [ref=e1038]:
+            - link "Game Room" [ref=e1039] [cursor=pointer]:
+              - /url: /shop/game-room/
+          - listitem [ref=e1040]:
+            - link "Gifts" [ref=e1041] [cursor=pointer]:
+              - /url: /shop/gifts/
+      - generic [ref=e1042]:
+        - heading "Learn" [level=4] [ref=e1043]
+        - list [ref=e1044]:
+          - listitem [ref=e1045]:
+            - link "Chess Guide" [ref=e1046] [cursor=pointer]:
+              - /url: /learn/chess-guide/
+          - listitem [ref=e1047]:
+            - link "Care Guide" [ref=e1048] [cursor=pointer]:
+              - /url: /learn/care-guide/
+          - listitem [ref=e1049]:
+            - link "Collection Ideas" [ref=e1050] [cursor=pointer]:
+              - /url: /learn/collection-ideas/
+          - listitem [ref=e1051]:
+            - link "About Us" [ref=e1052] [cursor=pointer]:
+              - /url: /about/
+          - listitem [ref=e1053]:
+            - link "FAQ" [ref=e1054] [cursor=pointer]:
+              - /url: /faq/
+      - generic [ref=e1055]:
+        - heading "Customer Service" [level=4] [ref=e1056]
+        - list [ref=e1057]:
+          - listitem [ref=e1058]:
+            - link "Contact Us" [ref=e1059] [cursor=pointer]:
+              - /url: /contact/
+          - listitem [ref=e1060]:
+            - link "Track Your Order" [ref=e1061] [cursor=pointer]:
+              - /url: /track-order/
+          - listitem [ref=e1062]:
+            - link "Shipping Policy" [ref=e1063] [cursor=pointer]:
+              - /url: /shipping-policy/
+          - listitem [ref=e1064]:
+            - link "Return Policy" [ref=e1065] [cursor=pointer]:
+              - /url: /return-policy/
+          - listitem [ref=e1066]:
+            - link "Warranty" [ref=e1067] [cursor=pointer]:
+              - /url: /warranty/
+          - listitem [ref=e1068]:
+            - link "Payment Methods" [ref=e1069] [cursor=pointer]:
+              - /url: /payment-methods/
+      - generic [ref=e1070]:
+        - heading "Legal" [level=4] [ref=e1071]
+        - list [ref=e1072]:
+          - listitem [ref=e1073]:
+            - link "Privacy Policy" [ref=e1074] [cursor=pointer]:
+              - /url: /privacy-policy/
+          - listitem [ref=e1075]:
+            - link "Terms of Service" [ref=e1076] [cursor=pointer]:
+              - /url: /terms-of-service/
+          - listitem [ref=e1077]:
+            - link "Cookie Policy" [ref=e1078] [cursor=pointer]:
+              - /url: /cookie-policy/
+          - listitem [ref=e1079]:
+            - link "Accessibility" [ref=e1080] [cursor=pointer]:
+              - /url: /accessibility/
+    - generic [ref=e1083]:
+      - paragraph [ref=e1084]: © 2026 The Royal Board LLC. All rights reserved.
+      - generic [ref=e1085]:
+        - img "Visa" [ref=e1087]
+        - img "MasterCard" [ref=e1090]
+        - img "American Express" [ref=e1093]
+        - img "Discover" [ref=e1096]
+        - img "PayPal" [ref=e1099]
+        - img "Apple Pay" [ref=e1102]
+        - img "Google Pay" [ref=e1105]
+  - button "Open Next.js Dev Tools" [ref=e1112] [cursor=pointer]
